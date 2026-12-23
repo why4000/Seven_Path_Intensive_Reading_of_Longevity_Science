@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>吃什么 · 吃多少 · 什么时候吃 — 决策树与矩阵</title>
+<style>
+:root{--ink:#1d232b;--muted:#5b6673;--line:#d8dee6;--bg:#f6f7f9;--accent:#2f6f5e;--warn:#8a5a1f}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+header{padding:28px 20px 18px;background:#fff;border-bottom:1px solid var(--line)}
+h1{margin:0 0 6px;font-size:24px}
+header p{margin:0;color:var(--muted);font-size:14px}
+main{max-width:920px;margin:0 auto;padding:20px 18px 60px}
+section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0}
+h2{font-size:19px;margin:0 0 12px;padding-bottom:8px;border-bottom:1px dashed var(--line)}
+h3{font-size:16px;margin:16px 0 8px;color:var(--accent)}
+button{font:inherit;padding:8px 14px;margin:6px 8px 6px 0;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:8px;cursor:pointer}
+button:hover{background:var(--accent);color:#fff}
+.btn-ghost{border-color:var(--line);color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eef2f0}
+.src{display:none;font-size:12px;color:var(--warn);background:#fdf7ee;border-left:3px solid #e0b877;padding:4px 8px;margin-top:6px}
+body.show-src .src{display:block}
+.node{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:10px 0;background:#fbfcfd}
+.result{border-left:4px solid var(--accent);background:#f2f8f5}
+.muted{color:var(--muted);font-size:13px}
+label.q{display:block;margin:8px 0 4px;font-weight:600;font-size:14px}
+input[type=number],select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;width:140px}
+#state{font-size:13px;color:var(--muted);margin-top:8px}
+.qa{border-top:1px dashed var(--line);padding:10px 0}
+.qa p{margin:6px 0}
+.ans{display:none;color:var(--accent)}
+.qa.open .ans{display:block}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+</style>
+</head>
+<body data-route="R3">
+<header>
+  <h1>吃什么 · 吃多少 · 什么时候吃</h1>
+  <p>《The Path to Longevity》第4、5、7、9、10 章的决策工具 · 每块内容都标出处，可关闭</p>
+</header>
+<main>
+
+<section>
+  <h2>使用说明</h2>
+  <p>本页把书里的三条主线压成两个工具：<strong>决策树</strong>回答「我该用哪种吃法」，<strong>矩阵</strong>回答「这类食物一周吃几次、一次多少」。所有数值来自原书，标注在第 N 章；本书为英文原著，无印刷页码。</p>
+  <p class="muted">工具不构成医疗建议。已有疾病、服药、孕期、青少年请按第6章的边界另行处理。</p>
+  <button id="srcToggle" class="btn-ghost" type="button">显示出处</button>
+  <div id="state" data-source="第9章·第1节 使用边界">尚未选择。</div>
+</section>
+
+<section>
+  <h2>一、决策树：先量，再定量，再定时</h2>
+
+  <div class="node">
+    <label class="q" for="waist">第一步：你的腰围（cm）</label>
+    <input type="number" id="waist" min="40" max="200" step="1" placeholder="例如 92">
+    <label class="q" for="goal">第二步：你的主要目标</label>
+    <select id="goal">
+      <option value="fat">减少腹部脂肪</option>
+      <option value="hold">维持现状不反弹</option>
+      <option value="muscle">在减脂同时保住肌肉</option>
+    </select>
+    <label class="q" for="window">第三步：你能接受的最短进食窗口</label>
+    <select id="window">
+      <option value="8">8 小时（较严格）</option>
+      <option value="10">10 小时（推荐起点）</option>
+      <option value="12">12 小时（保守）</option>
+      <option value="free">不限制</option>
+    </select>
+    <button id="run" type="button">生成方案</button>
+    <div id="treeOut" class="node result" data-source="第4章·第6节；第5章·第10—12节">
+      <p>结果将显示在这里。</p>
+    </div>
+  </div>
+
+  <p class="muted" data-source="第4章·第6节 腰围阈值分地区">腰围阈值：北美男性 &lt;102 cm、女性 &lt;88 cm；欧澳男性 &lt;94 cm、女性 &lt;80 cm；中国与南亚男性 &lt;90 cm、女性 &lt;80 cm。</p>
+</section>
+
+<section>
+  <h2>二、矩阵：吃什么、一周几次、一次多少</h2>
+  <table>
+    <thead><tr><th>食物类别</th><th>频率</th><th>单次份量</th><th>关键约束</th></tr></thead>
+    <tbody>
+      <tr><td>彩色蔬菜（含十字花科）</td><td>每日，占最大份量</td><td>每餐 1—2 捧</td><td>蒸 2—3 分钟配芥末；每月 &gt;13 类</td></tr>
+      <tr><td>豆类与全谷物</td><td>每日</td><td>熟豆半杯；全谷物 1 份</td><td>豆＋谷互补；避免精制粉</td></tr>
+      <tr><td>坚果与种子</td><td>每日或每周 ≥5 次</td><td>30 g（约 20 粒杏仁）</td><td>按粒数不按把数</td></tr>
+      <tr><td>初榨橄榄油</td><td>每日作调味</td><td>1 汤匙 ≈ 120 kcal</td><td>酸度 &lt;0.8%，12—14 个月内用完</td></tr>
+      <tr><td>鱼与贝类</td><td>每周 2—3 次</td><td>110—140 g</td><td>烘烤优于油炸</td></tr>
+      <tr><td>蛋与奶酪</td><td>每周 1—2 次</td><td>1 个 / 30 g</td><td>奶酪是高钠高饱和脂肪来源</td></tr>
+      <tr><td>红肉</td><td>每周 ≤350—500 g</td><td>一掌心</td><td>加工肉尽量为零</td></tr>
+      <tr><td>甜食与含糖饮料</td><td>偶尔 / 避免</td><td>—</td><td>果汁按含糖饮料处理</td></tr>
+      <tr><td>超加工食品</td><td>清除</td><td>—</td><td>每多一份死亡风险 +18%</td></tr>
+    </tbody>
+  </table>
+  <p class="muted" data-source="第9章·第3节 Figure 14；第10章·第2、6节">矩阵按现代长寿食物金字塔的频率设计；「每多一份超加工食品死亡风险 +18%」来自第10章引用的队列研究。</p>
+</section>
+
+<section>
+  <h2>三、什么时候吃：三种窗口的取舍</h2>
+  <table>
+    <thead><tr><th>方案</th><th>怎么做</th><th>适合谁</th><th>代价</th></tr></thead>
+    <tbody>
+      <tr><td>八分饱</td><td>进食中停在「开始满足但还没饱」</td><td>不愿改作息的人</td><td>无法量化，需配合减慢进食速度</td></tr>
+      <tr><td>16:8 限时</td><td>进食窗口如 7:00—14:00，晚餐改沙拉或汤</td><td>晚餐社交少的人</td><td>晚间社交受限；初期易饿</td></tr>
+      <tr><td>蔬菜禁食（每周 2—3 次）</td><td>禁食日只吃非淀粉蔬菜＋1 汤匙橄榄油（≤约 500 kcal），排除谷物、水果、动物蛋白</td><td>能自己备餐的人</td><td>需烹饪能力；作者数据为初步结果</td></tr>
+    </tbody>
+  </table>
+  <p class="muted" data-source="第5章·第8、10、11节">三种方案都指向同一目标：把周热量压到约 −20%。作者提醒不要在禁食后的日子补偿性进食。</p>
+</section>
+
+<section>
+  <h2>四、自检题（6 题）</h2>
+  <div class="qa" data-source="第4章·第5节">
+    <p><strong>1. 两位男性 BMI 都是 24，一位体脂 15%、一位腰围 102 cm，谁的风险更高？</strong></p>
+    <button type="button" class="btn-ghost" onclick="toggleAnswer(this)">显示答案</button>
+    <p class="ans">腰围 102 cm 者。作者引用研究：BMI 正常但腹部脂肪多的人，心血管与癌症死亡风险与肥胖者相当。</p>
+  </div>
+  <div class="qa" data-source="第4章·第8节">
+    <p><strong>2. 8—10% 的体重下降大约能减少多少内脏脂肪？</strong></p>
+    <button type="button" class="btn-ghost" onclick="toggleAnswer(this)">显示答案</button>
+    <p class="ans">37—39%（MRI 测量，48 名中年超重者，为期一年）。</p>
+  </div>
+  <div class="qa" data-source="第5章·第10节">
+    <p><strong>3. 作者的蔬菜禁食与流行的 5:2 有什么关键差别？</strong></p>
+    <button type="button" class="btn-ghost" onclick="toggleAnswer(this)">显示答案</button>
+    <p class="ans">差别在食物种类而非热量：禁食日排除动物蛋白、谷物与水果，理由是强力关闭 insulin/IGF-1/mTOR 通路。</p>
+  </div>
+  <div class="qa" data-source="第7章·第3节">
+    <p><strong>4. 单餐吃 60 g 蛋白会比 30 g 长更多肌肉吗？</strong></p>
+    <button type="button" class="btn-ghost" onclick="toggleAnswer(this)">显示答案</button>
+    <p class="ans">不会。肌肉蛋白合成在单餐约 30 g 达到平台，超出部分被氧化并激活促衰老通路。肌肉增长主要来自抗阻训练。</p>
+  </div>
+  <div class="qa" data-source="第10章·第2节">
+    <p><strong>5. 两套饮食的热量、糖、钠、纤维完全一样，只差加工程度，结果会不同吗？</strong></p>
+    <button type="button" class="btn-ghost" onclick="toggleAnswer(this)">显示答案</button>
+    <p class="ans">会。NIH 住院交叉试验中，超加工饮食组每天自发多吃约 510 kcal，两周增重约 1 kg；未加工组减重约 1 kg。</p>
+  </div>
+  <div class="qa" data-source="第10章·第6节">
+    <p><strong>6. 红肉与加工肉的安全量分别是多少？</strong></p>
+    <button type="button" class="btn-ghost" onclick="toggleAnswer(this)">显示答案</button>
+    <p class="ans">红肉每周 ≤350—500 g；加工肉尽量为零。每 100 g 红肉使结肠癌风险约 +17%，每 50 g 加工肉约 +18%。</p>
+  </div>
+  <p class="muted" data-source="第9章·第1节">六题覆盖测量、剂量、禁食、蛋白、加工度与肉类限量；答错三题以上建议回到分章页重读第4、5、7、10 章。</p>
+</section>
+
+<section>
+  <h2>五、把结果写下来</h2>
+  <p>用一句话记录你的选择，例如「腰围 92，欧澳阈值 94，先做 10 小时窗口＋每周两次蔬菜禁食，三个月复测」。作者给出的维持判据是：两年内体重回升 &lt;3 kg，且腰围下降 ≥4 cm。</p>
+  <p class="muted" data-source="第4章·第9节 维持标准">维持标准出自第4章；未达标的处理方式是修改方案，而非加倍努力。</p>
+</section>
+
+</main>
+<footer>内容来自《The Path to Longevity》（2020）第4、5、7、9、10 章。单文件页面，不依赖外部资源。</footer>
+
+<script>
+var srcBtn = document.getElementById("srcToggle");
+function toggleSource() {
+  var on = document.body.className.indexOf("show-src") >= 0;
+  document.body.className = on ? "" : "show-src";
+  srcBtn.textContent = on ? "显示出处" : "隐藏出处";
+}
+srcBtn.onclick = function () { toggleSource(); };
+
+function toggleAnswer(btn) {
+  var box = btn.parentNode;
+  var open = box.className.indexOf("open") >= 0;
+  box.className = open ? "qa" : "qa open";
+  btn.textContent = open ? "显示答案" : "收起答案";
+}
+
+function pickFatPlan(waist, windowChoice) {
+  var lines = [];
+  if (waist >= 94) {
+    lines.push("腰围 " + waist + " cm 已超过欧澳男性阈值 94 cm（女性阈值为 80 cm），属于需要行动的一侧。");
+    lines.push("第一步不是节食，而是清掉超加工食品与含糖饮料：同等热量下它们会让你每天多吃约 510 kcal。");
+  } else {
+    lines.push("腰围 " + waist + " cm 未超过欧澳阈值，重点转向增重史：算出 18 岁以来的增重量，每增 1 kg 与健康长寿概率下降约 5% 相关。");
+  }
+  if (windowChoice === "free") {
+    lines.push("不限制窗口时，用八分饱加高纤维体积来控制总量，纤维目标 30 至 45 g。");
+  } else {
+    lines.push("把进食压缩到 " + windowChoice + " 小时，例如 7 点至 17 点；晚餐改为沙拉或汤。");
+  }
+  lines.push("每周安排两次蔬菜禁食，禁食日不超过约 500 kcal，只吃非淀粉蔬菜加一汤匙橄榄油。");
+  return lines;
+}
+
+function pickHoldPlan(waist) {
+  var lines = [];
+  lines.push("维持期的关键不是继续减，而是不让 GLUT4 与 T3 掉下来：每隔一天运动，耐力加抗阻。");
+  lines.push("两年维持判据：体重回升小于 3 kg，腰围比起点下降 4 cm 以上。当前腰围 " + waist + " cm。");
+  lines.push("每季度复测腰围与体重，每年加测空腹胰岛素、IGF-1、维生素 D、B12 与 CRP。");
+  return lines;
+}
+
+function pickMusclePlan(waist) {
+  var lines = [];
+  lines.push("保肌的前提是蛋白够用：每天 0.83 g 每公斤体重，分三餐，每餐不超过约 30 g。");
+  lines.push("每周两到三次抗阻，间隔 48 小时；四十到六十的强度做十二到十六次，用于健康目标。");
+  lines.push("腰围 " + waist + " cm 若继续下降，需同时盯住瘦体质量；附录把瘦体质量列在越高越好一栏。");
+  return lines;
+}
+
+function renderTree() {
+  var waist = parseInt(document.getElementById("waist").value, 10);
+  var goal = document.getElementById("goal").value;
+  var win = document.getElementById("window").value;
+  var out = document.getElementById("treeOut");
+  if (isNaN(waist) || waist < 40) {
+    out.innerHTML = "<p>请先填一个合理腰围，再生成方案。</p>";
+    document.getElementById("state").textContent = "尚未选择。";
+    return;
+  }
+  var lines = [];
+  if (goal === "fat") {
+    lines = pickFatPlan(waist, win);
+  } else if (goal === "hold") {
+    lines = pickHoldPlan(waist);
+  } else {
+    lines = pickMusclePlan(waist);
+  }
+  var html = "<ul>";
+  for (var i = 0; i < lines.length; i++) {
+    html += "<li>" + lines[i] + "</li>";
+  }
+  html += "</ul>";
+  html += "<p class=src>" + "依据：第4章 腰围与剂量、第5章 禁食与八分饱、第7章 蛋白阈值、第9章 金字塔、第10章 超加工食品。" + "</p>";
+  out.innerHTML = html;
+  document.getElementById("state").textContent = "已生成：腰围 " + waist + " cm，目标 " + goal + "，窗口 " + win + "。";
+}
+
+document.getElementById("run").onclick = function () { renderTree(); };
+</script>
+</body>
+</html>

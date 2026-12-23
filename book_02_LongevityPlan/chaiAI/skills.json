@@ -1,0 +1,55 @@
+{
+  "book": "Manual of Healthy Longevity & Wellbeing",
+  "slug": "book_02_LongevityPlan",
+  "source": "Luigi Fontana, 第一步营养 p.13–141 / 第二步运动 p.143–207 / 第三步福祉 p.209–222",
+  "skills": [
+    {
+      "slug": "ten-percent-weight-goal",
+      "name": "10% 体重目标分 6–12 个月",
+      "action": "以现体重 10% 为目标，6–12 个月达成，维持 6 个月再设下一个目标",
+      "anchor": "第1步·约p.016",
+      "boundary": "未给来源文献与不同基数的调整规则；孕期、进食障碍史者不适用",
+      "file": "skills/ten-percent-weight-goal/SKILL.md"
+    },
+    {
+      "slug": "no-snack-eating-window",
+      "name": "取消零食位，只留进食窗口",
+      "action": "把零食从日程删除；用 16:8（7:00–15:00）或 5:2 重新分配进食时间",
+      "anchor": "第1步·约p.018",
+      "boundary": "无禁忌人群名单；窗口法在外食与社交多的生活里难维持",
+      "file": "skills/no-snack-eating-window/SKILL.md"
+    },
+    {
+      "slug": "salt-half-teaspoon",
+      "name": "盐每天约半茶匙，碘另外补",
+      "action": "每天半茶匙碘盐（烹饪与调味合计），碘靠干海藻、海产或少量乳制品补",
+      "anchor": "第1步·约p.029",
+      "boundary": "外食无法核算；甲状腺疾病需遵医嘱；海藻碘含量差异大",
+      "file": "skills/salt-half-teaspoon/SKILL.md"
+    },
+    {
+      "slug": "red-meat-weekly-cap",
+      "name": "红肉每周 350–500 克，买前过三问",
+      "action": "红肉合计每周 350–500g（约一块中等菲力），加工肉清零，买前自问三句",
+      "anchor": "第1步·约p.028",
+      "boundary": "未区分生重熟重与饲养方式；上限为群体级建议，缺铁者需医生判断",
+      "file": "skills/red-meat-weekly-cap/SKILL.md"
+    },
+    {
+      "slug": "strength-8week-progression",
+      "name": "抗阻训练每 8 周进阶一档",
+      "action": "24 周分三段：12–15 次（前 8 周）→10–12 次→10–12 次，动作同步变难；每周 2 次、间隔 48 小时",
+      "anchor": "第2步·约p.173",
+      "boundary": "未给负重递增与平台期规则；到疲劳与姿势良好会冲突",
+      "file": "skills/strength-8week-progression/SKILL.md"
+    },
+    {
+      "slug": "aerobic-three-stage-dose",
+      "name": "有氧三阶段：适应、提高、维持",
+      "action": "4–6 周适应（隔天 15–20 分钟）→4–5 月提高（每 2–3 周加一项）→6 月维持（150–300 分钟/周）",
+      "anchor": "第2步·约p.166",
+      "boundary": "未给年龄或心率安全上限；未处理停药期与平台期",
+      "file": "skills/aerobic-three-stage-dose/SKILL.md"
+    }
+  ]
+}

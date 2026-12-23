@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "routes": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "root": "D:\\CODE\\SKL01-书籍阅读\\READ_FINISHED\\20261223-健康长寿科学七路精读\\book_01_PathToLongevity",
+    "routes": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "chapters": 10,
+    "ch01.html": {
+      "chars": 5318,
+      "anchors": 10,
+      "typed_anchors": 10
+    },
+    "ch02.html": {
+      "chars": 4833,
+      "anchors": 12,
+      "typed_anchors": 12
+    },
+    "ch03.html": {
+      "chars": 4901,
+      "anchors": 9,
+      "typed_anchors": 9
+    },
+    "ch04.html": {
+      "chars": 4965,
+      "anchors": 10,
+      "typed_anchors": 10
+    },
+    "ch05.html": {
+      "chars": 4943,
+      "anchors": 11,
+      "typed_anchors": 11
+    },
+    "ch06.html": {
+      "chars": 5083,
+      "anchors": 9,
+      "typed_anchors": 9
+    },
+    "ch07.html": {
+      "chars": 5690,
+      "anchors": 10,
+      "typed_anchors": 10
+    },
+    "ch08.html": {
+      "chars": 5418,
+      "anchors": 9,
+      "typed_anchors": 9
+    },
+    "ch09.html": {
+      "chars": 5361,
+      "anchors": 8,
+      "typed_anchors": 8
+    },
+    "ch10.html": {
+      "chars": 5006,
+      "anchors": 7,
+      "typed_anchors": 7
+    },
+    "adler": {
+      "chars": 4087,
+      "critiques": 12
+    },
+    "interact": 1,
+    "xray": {
+      "chars": 3554
+    },
+    "distill_pages": 1,
+    "distill_tabs": 5,
+    "perspectives": 3,
+    "anchors_total": 30,
+    "anchors_divergent": 0,
+    "hub_missing": [],
+    "dead_links": 0,
+    "placeholders": 0,
+    "praise_hits": 0
+  }
+}

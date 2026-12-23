@@ -1,0 +1,454 @@
+{
+  "第1章·第1节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R5"
+    ],
+    "claims": [
+      "现代医疗体系中约90%的支出用于病人已经生病之后的治疗"
+    ],
+    "status": "convergent",
+    "chapter": 1,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "序言与美国2017年3.3万亿美元支出的成本结构一致，属可核查的宏观统计"
+  },
+  "第1章·第4节": {
+    "routes": [
+      "R1",
+      "R4",
+      "R5"
+    ],
+    "claims": [
+      "至少25%的心血管病患者不具备任何传统风险因素"
+    ],
+    "status": "convergent",
+    "chapter": 1,
+    "anchor_type": "text",
+    "confidence": 8,
+    "note": "用于推出必须扩展风险清单（腰围、胰岛素、CRP）；与第3章的最优阈值论述方向一致"
+  },
+  "第1章·第5节": {
+    "routes": [
+      "R1",
+      "R6"
+    ],
+    "claims": [
+      "50、60、70岁开始改变生活方式仍可获得显著健康收益"
+    ],
+    "status": "convergent",
+    "chapter": 1,
+    "anchor_type": "text",
+    "confidence": 8,
+    "note": "与第13章「停训即失去收益」并不冲突：前者说值得开始，后者说必须维持"
+  },
+  "序言·第4节": {
+    "routes": [
+      "R1",
+      "R2"
+    ],
+    "claims": [
+      "WHO估计改善生活方式可预防至少80%的心血管病、卒中与2型糖尿病，以及40%以上的癌症"
+    ],
+    "status": "orphan",
+    "chapter": 0,
+    "anchor_type": "text",
+    "confidence": 7,
+    "note": "单点来源的人群归因估计，书中未给出原始文献编号；仅作方向性依据"
+  },
+  "第2章·第1节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R5"
+    ],
+    "claims": [
+      "只有约1%的新生儿能活到100岁，其中19%在100岁前无任何年龄相关疾病"
+    ],
+    "status": "convergent",
+    "chapter": 2,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "与第3章「衰老不等于疾病」的判断互相支持"
+  },
+  "第2章·第2节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R5",
+      "R6"
+    ],
+    "claims": [
+      "遗传对寿命的解释力上限约25%，族谱研究估计低于10%，百岁家系内为33—48%"
+    ],
+    "status": "convergent",
+    "chapter": 2,
+    "anchor_type": "text",
+    "confidence": 8,
+    "note": "三个估计回答不同层级的问题（人群/家系/双胞胎），不构成互相矛盾"
+  },
+  "第2章·第4节": {
+    "routes": [
+      "R1",
+      "R4",
+      "R5"
+    ],
+    "claims": [
+      "1950年冲绳居民日均约1785 kcal、蛋白39 g（约9%热量）、动物性食物19 g"
+    ],
+    "status": "convergent",
+    "chapter": 2,
+    "anchor_type": "table",
+    "confidence": 9,
+    "note": "与第7章「蛋白碳水比约1:10」的跨物种数据同向，是全书基准点的来源"
+  },
+  "第2章·第6节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R6"
+    ],
+    "claims": [
+      "素食的保护效应几乎只出现在基督复临安息日会人群，德英素食者与健康对照组无差异"
+    ],
+    "status": "convergent",
+    "chapter": 2,
+    "anchor_type": "text",
+    "confidence": 8,
+    "note": "与第7章「蛋白质量优于标签」一致；本书最诚实的一处自我限制"
+  },
+  "第3章·第2节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R5"
+    ],
+    "claims": [
+      "衰老本身不直接产生心梗或癌症，是不良生活方式加速了器官功能退化"
+    ],
+    "status": "convergent",
+    "chapter": 3,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "与第10章「超加工食品致胖」的因果证据方向一致"
+  },
+  "第3章·第4节": {
+    "routes": [
+      "R1",
+      "R4",
+      "R5"
+    ],
+    "claims": [
+      "胰岛素/IGF-1/mTOR通路被抑制后FOXO激活，产生抗氧化、抑增殖、修DNA、促凋亡与自噬五项效应"
+    ],
+    "status": "convergent",
+    "chapter": 3,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "全书机制核心；第5、7、8章的所有处方都回指此处"
+  },
+  "第3章·第8节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5"
+    ],
+    "claims": [
+      "最优指标线：LDL 50—70 mg/dl、空腹血糖<85 mg/dl、血压<120/80、CRP<0.7 mg/L"
+    ],
+    "status": "convergent",
+    "chapter": 3,
+    "anchor_type": "table",
+    "confidence": 8,
+    "note": "与附录三栏指标表互证；「最优」与「正常范围」的区分是全书最实用的判据"
+  },
+  "第3章·第9节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R6"
+    ],
+    "claims": [
+      "Framingham队列中50岁时风险因素全优者终生心血管风险约5%，一项异常约50%，两项以上约69%"
+    ],
+    "status": "convergent",
+    "chapter": 3,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "风险呈分层跃迁而非线性叠加，是「轻微超标不必紧张」的反证"
+  },
+  "第4章·第5节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5"
+    ],
+    "claims": [
+      "BMI正常但腹部脂肪多者，其心血管与癌症死亡风险与肥胖者相当"
+    ],
+    "status": "convergent",
+    "chapter": 4,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "与第4章第6节腰围阈值共同构成「腰围优先」的论证"
+  },
+  "第4章·第6节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "claims": [
+      "腰围阈值分地区：北美男<102/女<88 cm，欧澳男<94/女<80 cm，中国与南亚男<90/女<80 cm"
+    ],
+    "status": "convergent",
+    "chapter": 4,
+    "anchor_type": "table",
+    "confidence": 9,
+    "note": "作者同时指出这些阈值偏宽松，青年腰围<71 cm者健康存活概率最高"
+  },
+  "第4章·第9节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5"
+    ],
+    "claims": [
+      "6—12个月减重10%，每日赤字300—500 kcal，每周0.25—0.5 kg，避免<800 kcal/日"
+    ],
+    "status": "convergent",
+    "chapter": 4,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "维持标准为两年内回升<3 kg且腰围下降≥4 cm"
+  },
+  "第5章·第10节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "claims": [
+      "蔬菜禁食：每周2—3次，禁食日只吃非淀粉蔬菜加1汤匙橄榄油（≤约500 kcal），排除谷物、水果与动物蛋白"
+    ],
+    "status": "convergent",
+    "chapter": 5,
+    "anchor_type": "text",
+    "confidence": 8,
+    "note": "与5:2的差别在食物种类而非热量；作者自述数据为初步结果"
+  },
+  "第5章·第11节": {
+    "routes": [
+      "R1",
+      "R3"
+    ],
+    "claims": [
+      "16:8限时进食（如7:00—14:00）可改善体重、体脂、血压与胰岛素敏感性"
+    ],
+    "status": "orphan",
+    "chapter": 5,
+    "anchor_type": "text",
+    "confidence": 7,
+    "note": "人类研究仍在早期，书中所引试验样本小、周期短；作者本人也标注为初步"
+  },
+  "第6章·第5节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R5"
+    ],
+    "claims": [
+      "胎儿期营养不良触发生存反应，降低葡萄糖耐量与肾脏排钠能力，提高日后慢病风险"
+    ],
+    "status": "convergent",
+    "chapter": 6,
+    "anchor_type": "text",
+    "confidence": 8,
+    "note": "与Pima印第安人、荷兰饥荒研究与动物模型同向"
+  },
+  "第7章·第3节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "claims": [
+      "蛋白需要量0.6/0.8/0.83 g/kg（EAR/RDI/PRI），单餐约30 g为肌肉合成平台"
+    ],
+    "status": "convergent",
+    "chapter": 7,
+    "anchor_type": "table",
+    "confidence": 9,
+    "note": "与第14章抗阻训练一节互证：训练提供刺激，蛋白只是原料"
+  },
+  "第7章·第9节": {
+    "routes": [
+      "R1",
+      "R4",
+      "R5"
+    ],
+    "claims": [
+      "精制、榨汁与打浆破坏食物基质，额外添加纤维补充剂无法复原"
+    ],
+    "status": "convergent",
+    "chapter": 7,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "与第10章「超加工食品」定义同构"
+  },
+  "第9章·第3节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "claims": [
+      "现代长寿食物金字塔：植物每日、鱼2—3次/周、蛋与奶酪1—2次/周、肉与甜食偶尔"
+    ],
+    "status": "convergent",
+    "chapter": 9,
+    "anchor_type": "figure",
+    "confidence": 9,
+    "note": "Figure 14；与第10章「先清掉超加工食品」的顺序一致（减法优先）"
+  },
+  "第10章·第2节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R3",
+      "R5"
+    ],
+    "claims": [
+      "每多摄入一份超加工食品死亡风险增加约18%；热量匹配的超加工饮食每天自发多吃约510 kcal"
+    ],
+    "status": "convergent",
+    "chapter": 10,
+    "anchor_type": "table",
+    "confidence": 9,
+    "note": "NIH住院交叉试验是全书最强的因果证据之一，与第3章炎症机制互证"
+  },
+  "第10章·第6节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5"
+    ],
+    "claims": [
+      "红肉限每周350—500 g；每100 g红肉结肠癌+17%，每50 g加工肉+18%"
+    ],
+    "status": "convergent",
+    "chapter": 10,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "与IARC分级（加工肉1类、红肉2A类）一致"
+  },
+  "第12章·第4节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "claims": [
+      "GLUT4在运动后升高，停止运动24—48小时后消失"
+    ],
+    "status": "convergent",
+    "chapter": 12,
+    "anchor_type": "figure",
+    "confidence": 9,
+    "note": "Figure 18；这是「不能周末集中运动」的机制依据"
+  },
+  "第13章·第7节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R4"
+    ],
+    "claims": [
+      "每周60—140分钟轻量慢跑已足以降低死亡率，长时间高强度慢跑者的早死风险与久坐者相当"
+    ],
+    "status": "orphan",
+    "chapter": 13,
+    "anchor_type": "text",
+    "confidence": 7,
+    "note": "观察性队列，存在反向因果与选择偏倚；作者据此给出保守上限"
+  },
+  "第14章·第4节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5"
+    ],
+    "claims": [
+      "抗阻训练：40—60%强度×12—16次用于健康与老年人，60—80%×6—8次用于增肌，两次间隔48小时"
+    ],
+    "status": "convergent",
+    "chapter": 14,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "与第7章单餐30 g蛋白阈值配套，构成「训练＋原料」的组合"
+  },
+  "第17章·第3节": {
+    "routes": [
+      "R1",
+      "R6"
+    ],
+    "claims": [
+      "完全回避日照者死亡率更高，建议四肢每周2—3次短时暴露并保证25(OH)D≥30 ng/ml"
+    ],
+    "status": "orphan",
+    "chapter": 17,
+    "anchor_type": "text",
+    "confidence": 6,
+    "note": "与主流皮肤科指南冲突且证据以观察性为主；作者给的是区间而非「多晒」"
+  },
+  "第18章·第6节": {
+    "routes": [
+      "R1",
+      "R2",
+      "R5"
+    ],
+    "claims": [
+      "PSA筛查每1000人13年约避免1.3例前列腺癌死亡，20—50%属过度诊断"
+    ],
+    "status": "convergent",
+    "chapter": 18,
+    "anchor_type": "table",
+    "confidence": 9,
+    "note": "全书唯一给出完整绝对数字链的位置，与第1章sick-care论述互证"
+  },
+  "第20章·第6节": {
+    "routes": [
+      "R1",
+      "R5"
+    ],
+    "claims": [
+      "选择性打断慢波睡眠可使β-淀粉样蛋白急性升高，深睡集中在前半夜"
+    ],
+    "status": "convergent",
+    "chapter": 20,
+    "anchor_type": "text",
+    "confidence": 9,
+    "note": "与第19章「伤心脏的也伤大脑」同向，支持睡眠不可用周末补回"
+  },
+  "附录·第2节": {
+    "routes": [
+      "R1",
+      "R3",
+      "R5"
+    ],
+    "claims": [
+      "指标分三栏：越低越好（腰围、LDL、HbA1c、CRP等）、区间内（BMI、血糖、IGF-1等）、越高越好（瘦体质量、HDL、脂联素、VO2max等）"
+    ],
+    "status": "convergent",
+    "chapter": 27,
+    "anchor_type": "table",
+    "confidence": 9,
+    "note": "Table 10；全书操作终点，与第3、4章阈值互证"
+  }
+}

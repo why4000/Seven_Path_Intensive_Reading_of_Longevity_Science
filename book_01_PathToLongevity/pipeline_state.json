@@ -1,0 +1,53 @@
+{
+  "book": "The Path to Longevity: The Secrets to Living a Long, Happy, Healthy Life",
+  "slug": "book_01_PathToLongevity",
+  "profile": {
+    "type": "practical",
+    "purpose": "understand",
+    "depth": "study",
+    "routes": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "perspectives": 3,
+    "source": "full"
+  },
+  "routes": {
+    "R1": {
+      "status": "done",
+      "page": "精读.html",
+      "score": 8.6
+    },
+    "R2": {
+      "status": "done",
+      "page": "adler/analysis.html",
+      "score": 8.3
+    },
+    "R3": {
+      "status": "done",
+      "page": "interact/longevity-path-diet.html",
+      "score": 8.0
+    },
+    "R4": {
+      "status": "done",
+      "page": "xray/xray-report.html",
+      "score": 8.2
+    },
+    "R5": {
+      "status": "done",
+      "page": "distill/path-to-longevity.html",
+      "score": 8.4
+    },
+    "R6": {
+      "status": "done",
+      "page": "perspectives/index.html",
+      "score": 8.1
+    }
+  },
+  "updated_at": "2026-12-23T00:00:00",
+  "notes": "英文原著 10 个阅读单元；chaiAI 6 技能；锚点 30 条。"
+}

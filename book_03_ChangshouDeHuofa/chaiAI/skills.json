@@ -1,0 +1,75 @@
+{
+  "book": "长寿的活法",
+  "original": "The Path to Longevity",
+  "author": "Luigi Fontana",
+  "translator": "吕燕妮、索析",
+  "source_limit": "扫描版无文字层；R 片段据英文原著同章重述，非中译本原文；页码取自译本目录（章级）。",
+  "skills": [
+    {
+      "slug": "shu-cai-jin-shi",
+      "name": "蔬菜禁食",
+      "en": "Vegetable Fasting",
+      "trigger": "想减重但不想算热量 / 想尝试间歇禁食 / 体检指标刚越线",
+      "one_line": "每周两三次只吃非淀粉类蔬菜加一汤匙橄榄油，日摄入不超过约 500 千卡，等效每周约 20%–23% 能量缺口。",
+      "chapter": "第5章",
+      "page": "约p.041",
+      "confidence": 8,
+      "boundary": "禁食日后的补偿性进食会抵消缺口；不推荐低于 800 千卡/日；孕期、用药者不适用。"
+    },
+    {
+      "slug": "yao-wei-xian-yu-ti-zhong",
+      "name": "腰围优先于体重",
+      "en": "Waist Before Weight",
+      "trigger": "体重正常但肚子大 / 想判断自己算不算胖 / 减重前先定指标",
+      "one_line": "先量腰围再谈体重：BMI 无法区分脂肪与肌肉，内脏脂肪才是风险的来源。",
+      "chapter": "第4章",
+      "page": "约p.030",
+      "confidence": 8,
+      "boundary": "腰围阈值因人群而异；不能靠掉肌肉把腰围做小。"
+    },
+    {
+      "slug": "xian-ding-jin-shi-chuang-kou",
+      "name": "限时进食窗口",
+      "en": "Time-Restricted Eating",
+      "trigger": "早餐不吃、晚饭很晚 / 想试 16:8 / 白天注意力差",
+      "one_line": "把进食压到 8–10 小时窗口，优先前移晚餐而不是砍掉早餐；窗口内仍要讲究质量。",
+      "chapter": "第5章",
+      "page": "约p.041",
+      "confidence": 8,
+      "boundary": "窗口内吃超加工食品则收益抵消；用药者与孕期不适用；长期人体证据仍不足。"
+    },
+    {
+      "slug": "dan-bai-zhi-liang-pan-ding",
+      "name": "蛋白质量判定",
+      "en": "Protein Quantity and Quality",
+      "trigger": "在补蛋白粉 / 想增肌 / 纠结要不要多吃肉",
+      "one_line": "总量约 0.8–1.0 克/公斤/日、单餐不超过约 30 克，并优先植物来源；增肌靠抗阻不靠蛋白粉。",
+      "chapter": "第7章",
+      "page": "约p.064",
+      "confidence": 8,
+      "boundary": "高龄、肌少症、术后与高强度训练者需更高摄入，作者未给出调整表。"
+    },
+    {
+      "slug": "jia-ting-kang-zu-shi-wu-fen-zhong",
+      "name": "家庭抗阻十五分钟",
+      "en": "Home Resistance Routine",
+      "trigger": "没时间去健身房 / 只做有氧 / 上楼越来越吃力",
+      "one_line": "每周两三次、每次 15 分钟的七个自重动作，覆盖全部大肌群并给骨骼加载。",
+      "chapter": "第14章",
+      "page": "约p.168",
+      "confidence": 8,
+      "boundary": "姿势错误与憋气有风险；严重骨质疏松或近期骨折者需医生评估；不能替代有氧。"
+    },
+    {
+      "slug": "chao-jia-gong-qing-chang",
+      "name": "超加工清场",
+      "en": "Ultra-Processed Purge",
+      "trigger": "想少吃但不知道从哪下手 / 家里零食很多 / 包装上写着低脂无糖",
+      "one_line": "按「是否工业配方组装」判定，清空家中超加工食品并用最低加工食物替换。",
+      "chapter": "第10章",
+      "page": "约p.135",
+      "confidence": 8,
+      "boundary": "低脂无糖标签不改变加工等级；完全清场在社交场景不可行，作者主张偶尔而非绝对。"
+    }
+  ]
+}

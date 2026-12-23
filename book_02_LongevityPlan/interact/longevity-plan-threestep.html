@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>三步计划怎么排进一周 · 《Manual of Healthy Longevity &amp; Wellbeing》交互学习页</title>
+<style>
+:root{
+  --bg:#fbfaf7;--surface:#fff;--ink:#1f2328;--muted:#5f6b76;--line:#e5e1d8;
+  --accent:#1f5c8b;--accent-soft:#eaf1f7;--gold:#a9762f;--green:#2f7d5d;--red:#b4423a;
+  --radius:12px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);line-height:1.75;font-size:15px;
+  font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",Georgia,serif}
+header{padding:22px 24px 14px;border-bottom:3px double var(--line);background:linear-gradient(180deg,#fbf7ee,#fbfaf7)}
+header .eyebrow{font-size:12px;color:var(--accent);letter-spacing:1px}
+header h1{font-size:22px;margin:6px 0}
+header .meta{font-size:13px;color:var(--muted)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:10px 24px;background:var(--surface);
+  border-bottom:1px solid var(--line);position:static}
+.bar button{font-family:inherit;font-size:13.5px;padding:6px 14px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);border-radius:18px;cursor:pointer}
+.bar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+main{max-width:1040px;margin:0 auto;padding:22px 24px 60px}
+h2{font-size:18px;margin:26px 0 10px;padding-left:10px;border-left:5px solid var(--accent)}
+h3{font-size:15.5px;margin:16px 0 6px;color:var(--accent)}
+p{margin:8px 0}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px;margin:12px 0}
+.note.lead{border-left:4px solid var(--accent)}
+.note.warn{border-left:4px solid var(--red);background:#fff5f5}
+.note.tip{border-left:4px solid var(--green)}
+.src{font-size:12px;color:var(--muted);margin-top:8px;padding-top:6px;border-top:1px dotted var(--line);display:none}
+body.show-src .src{display:block}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--surface);margin:10px 0}
+th{background:var(--accent-soft);color:var(--accent);padding:8px 10px;text-align:left}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.hi td{background:#fffdf3}
+.tl{position:relative;margin:14px 0 6px;padding-left:18px;border-left:3px solid var(--accent-soft)}
+.tl .item{position:relative;margin:0 0 14px 8px;padding:10px 14px;background:var(--surface);
+  border:1px solid var(--line);border-radius:10px}
+.tl .item:before{content:"";position:absolute;left:-20px;top:16px;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff}
+.tl .when{font-size:12px;color:var(--gold);font-weight:bold}
+.tree{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:12px 0}
+.tree .q{font-weight:bold;margin-bottom:8px}
+.tree .opts{display:flex;gap:8px;flex-wrap:wrap}
+.tree .opts button{font-family:inherit;font-size:13.5px;padding:7px 14px;border-radius:8px;
+  border:1px solid var(--line);background:#f7f7f5;cursor:pointer}
+.tree .out{margin-top:12px;padding:12px 14px;background:#f4f8f4;border-left:4px solid var(--green);border-radius:8px;font-size:14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:bold}
+details p{font-size:14px;color:var(--ink)}
+.badge{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:var(--accent-soft);color:var(--accent)}
+footer{padding:14px 24px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-align:center}
+@media (max-width:880px){main{padding:16px}.bar{padding:8px 16px}header{padding:16px}}
+@media (max-width:520px){header h1{font-size:18px}table{font-size:12.5px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">R3 · 交互学习页 · 主题：三步计划怎么排进一周</div>
+  <h1>把营养、运动、睡眠排进同一张周表</h1>
+  <p class="meta">《Manual of Healthy Longevity &amp; Wellbeing》Luigi Fontana · 主题取材第01、04、05、06、07 单元 · 全量原文已读，本页为重组叙事</p>
+  <p class="meta">🎛️ 定制声明：主题=周计划编排 · 范围=三步计划的时间结构 · 是否全量=否（只取与排程相关的段落）</p>
+</header>
+
+<div class="bar">
+  <button id="btn-src" type="button">显示出处</button>
+  <button id="btn-matrix" type="button" class="on">周计划矩阵</button>
+  <button id="btn-time" type="button">24 周时间线</button>
+  <button id="btn-tree" type="button">入口决策树</button>
+  <button id="btn-quiz" type="button">自检 6 题</button>
+</div>
+
+<main>
+
+<section id="sec-intro">
+  <div class="note lead" data-source="第08单元 一步一个脚印 · 约 p.222">
+    <p><strong>为什么先排一周，而不是先改饮食。</strong>作者在全书最后承认：改变吃什么、加运动、变正念、找幸福，"看起来像一笔巨大的投资，足以把人吓退"。他的解法不是降低目标，而是缩小步幅。所以这一页不按章节讲，而按<strong>时间</strong>讲：先看一周怎么排，再看 24 周怎么长，最后看不同起点的人从哪一格进入。</p>
+    <p class="src">第08单元 · 约 p.222</p>
+  </div>
+</section>
+
+<section id="sec-matrix">
+  <h2>一、一周矩阵：每天有氧，四天力量，五天柔韧</h2>
+  <div class="note tip" data-source="第06单元 周计划表 · 约 p.205">
+    <p>原书在第二步末尾给出一张七天表，是全书唯一一张把有氧、力量、柔韧／平衡合在一起的排程。下表按原表结构重排，"我的备注"一列标明初学者需要调整的地方。</p>
+    <p class="src">第06单元 · 周计划表 · 约 p.205</p>
+  </div>
+  <table>
+    <tr><th>日</th><th>有氧</th><th>力量</th><th>柔韧／平衡</th><th>我的备注（初学者）</th></tr>
+    <tr class="hi"><td>第 1 天</td><td>30 分钟，自选</td><td>30–45 分钟</td><td>5–10 分钟平衡练习</td><td>第一天力量放在这里，下一次要等到第 4 天</td></tr>
+    <tr><td>第 2 天</td><td>30 分钟自选，或 20 分钟 MIIT＋10 分钟热身冷身</td><td>—</td><td>5–10 分钟拉伸</td><td>间歇放在不练力量的日子</td></tr>
+    <tr><td>第 3 天</td><td>60 分钟低至中强度</td><td>—</td><td>5–10 分钟平衡练习</td><td>这是本周最长的一次有氧</td></tr>
+    <tr class="hi"><td>第 4 天</td><td>30 分钟，自选</td><td>30–45 分钟</td><td>5–10 分钟拉伸</td><td>与第 1 天间隔 48 小时，符合恢复要求</td></tr>
+    <tr><td>第 5 天</td><td>30 分钟自选，或 20 分钟 HIIT＋10 分钟热身冷身</td><td>—</td><td>5–10 分钟平衡练习</td><td>HIIT 每周最多三次，此处只用一次</td></tr>
+    <tr><td>第 6 天</td><td>30–60 分钟步行，中等强度</td><td>30–45 分钟（可选）</td><td>—</td><td>可选力量日，不影响 48 小时规则时再加</td></tr>
+    <tr><td>第 7 天</td><td>30 分钟步行</td><td>—</td><td>30 分钟拉伸</td><td>表中没有完全休息日，累时把步行减半</td></tr>
+  </table>
+
+  <div class="note" data-source="第04单元 剂量与强度目标 · 约 p.148、p.163；第05单元 频率与总量 · 约 p.170">
+    <p><strong>把表填满之前先确认三个数。</strong>① 有氧：每周 150 分钟中等强度（或 75 分钟剧烈），理想 150–300／75–150；② 强度：多数时间 4–6 分，能安全执行者把 75–150 分钟放在 7–9；③ 力量：每周两次、每次 20–60 分钟、8–10 个动作、2–3 组×6–15 次。</p>
+    <p class="src">第04单元 · 约 p.148／p.163；第05单元 · 约 p.170</p>
+  </div>
+
+  <div class="note warn" data-source="第04单元 一天补不回一周 · 约 p.158；第05单元 48 小时恢复 · 约 p.172">
+    <p><strong>三种排法会失败。</strong>① 把力量排在连续两天，违反 48 小时恢复；② 用周末一次长走抵消工作日久坐，书中明确说无效；③ 周一就把 HIIT 与力量叠在一起，久坐者最容易在这一天受伤。</p>
+    <p class="src">第04单元 · 约 p.158；第05单元 · 约 p.172</p>
+  </div>
+</section>
+
+<section id="sec-time">
+  <h2>二、24 周时间线：哪些格子要变，什么时候变</h2>
+  <div class="note lead" data-source="第04单元 三阶段有氧计划 · 约 p.166；第05单元 24 周三段 · 约 p.173">
+    <p>周表是横截面，24 周是纵轴。把两条线叠起来看，会发现第一步（营养）在第 1 周就启动、第二步（运动）在第 3–6 周才进入适应期、第三步（睡眠）几乎要等到第 4 周才开始——这不是我的偏好，而是书里各处的起步量决定的。</p>
+    <p class="src">第04单元 · 约 p.166；第05单元 · 约 p.173</p>
+  </div>
+  <div class="tl">
+    <div class="item" data-source="第01单元 测量与契约 · 约 p.014–p.016">
+      <div class="when">第 0 周</div>
+      <p>算 BMI 与腰围，写下 10% 目标与 6–12 个月窗口。清出三类加工食品。</p>
+      <p class="src">第01单元 · 约 p.014–p.016</p>
+    </div>
+    <div class="item" data-source="第01单元 四把闸门 · 约 p.017–p.018">
+      <div class="when">第 1–2 周</div>
+      <p>取消零食位，选进食窗口（16:8 或 5:2），练慢吃与八分饱。运动只加"每小时 3–4 分钟"的碎片活动。</p>
+      <p class="src">第01单元 · 约 p.017–p.018</p>
+    </div>
+    <div class="item" data-source="第04单元 初始适应期 · 约 p.166">
+      <div class="when">第 3–6 周</div>
+      <p>有氧进入初始适应期：隔天 15–20 分钟低中强度，逐步到 30 分钟。力量只练动作、不加阻力。</p>
+      <p class="src">第04单元 · 约 p.166</p>
+    </div>
+    <div class="item" data-source="第07单元 五条助眠杠杆 · 约 p.214">
+      <div class="when">第 4 周</div>
+      <p>加睡眠这一层：睡前 1 小时关屏、早晨运动、每周 2–3 次瑜伽加冥想、粉红噪音。这一步放在这里，是因为前四周的酸痛与兴奋会先影响睡眠。</p>
+      <p class="src">第07单元 · 约 p.214</p>
+    </div>
+    <div class="item" data-source="第05单元 第二段（level 1） · 约 p.173">
+      <div class="when">第 9–16 周</div>
+      <p>力量进入第二段：10–12 次×2–3 组，动作换成单腿起立、跪姿俯卧撑、硬拉。有氧进入提高期：每 2–3 周只加一个变量。</p>
+      <p class="src">第05单元 · 约 p.173</p>
+    </div>
+    <div class="item" data-source="第05单元 第三段（level 2） · 约 p.173；第04单元 维持期 · 约 p.167">
+      <div class="when">第 17–24 周</div>
+      <p>力量进入第三段：后撤步、标准俯卧撑、宽距硬拉。有氧进入维持期：每天 30 分钟、最多 60 分钟，活动类型开始混搭。</p>
+      <p class="src">第05单元 · 约 p.173</p>
+    </div>
+    <div class="item" data-source="第01单元 维持 6 个月 · 约 p.016">
+      <div class="when">第 24 周之后</div>
+      <p>如果已达成 10% 目标，先维持六个月再设下一个目标；此时复查腰围比复查体重更重要。</p>
+      <p class="src">第01单元 · 约 p.016</p>
+    </div>
+  </div>
+</section>
+
+<section id="sec-tree">
+  <h2>三、入口决策树：你的第一格在哪</h2>
+  <div class="note lead" data-source="第08单元 小增量 · 约 p.222；第02单元 食品柜重置 · 约 p.027；第05单元 新手先练动作 · 约 p.171">
+    <p>三个问题，对应三种最常见的起点。点按钮看该从哪里切入；每条结论都给出书中依据。</p>
+    <p class="src">第08单元 · 约 p.222；第02单元 · 约 p.027；第05单元 · 约 p.171</p>
+  </div>
+  <div class="tree" id="tree">
+    <div class="q">问题 1：你现在一周有几次连续 30 分钟的运动？</div>
+    <div class="opts">
+      <button type="button" data-step="a" data-out="只有 0–1 次。入口选「碎片活动 + 有氧适应期」：每小时 3–4 分钟走动或拉伸，隔天快走 15–20 分钟，4–6 周后到 30 分钟。先不要碰间歇，也不要碰力量负重。">0–1 次</button>
+      <button type="button" data-step="b" data-out="有 2–3 次。入口选「力量优先」：周一与周四各一次 30–45 分钟抗阻，前 8 周只练动作，有氧维持每周 150 分钟即可。">2–3 次</button>
+      <button type="button" data-step="c" data-out="有 4 次以上。入口选「强度与平衡」：把部分有氧换成 MIIT（动 4 分钟缓 3 分钟），每周加两次 Hatha yoga 或平衡练习。">4 次以上</button>
+    </div>
+    <div class="out" id="tree-out">尚未选择。请先点一个答案。</div>
+    <p class="src" id="tree-src">出处：第04单元 · 约 p.166／p.158；第05单元 · 约 p.171</p>
+  </div>
+  <div class="note" data-source="第02单元 食品柜 · 约 p.027；第01单元 10% 目标 · 约 p.016">
+    <p><strong>问题 2 与问题 3 请自己回答：</strong>你的腰围是否超过阈值（欧系男 94cm／女 80cm，南亚与中国男 90cm／女 80cm）？你的食品柜里是否还有包装零食与含糖饮料？只要任一为"是"，无论运动从哪一格进入，先把第一周的饮食两件事做掉：清柜与取消零食位。原因是这两件事不需要体能基础，却是 10% 目标的前提。</p>
+    <p class="src">第02单元 · 约 p.027；第01单元 · 约 p.016</p>
+  </div>
+</section>
+
+<section id="sec-quiz">
+  <h2>四、自检 6 题</h2>
+  <div class="note lead" data-source="本页综合；各题答案要点分别标注出处">
+    <p>每题先自己回答，再展开看答案要点与出处。答案要点只写书中说法，不含我的推论。</p>
+    <p class="src">综合本页四个区块</p>
+  </div>
+
+  <details data-source="第05单元 恢复窗口 · 约 p.172">
+    <summary>1. 两次力量训练为什么必须间隔 48 小时？</summary>
+    <p>要点：肌肉需要时间恢复、生长与变强；书中的最低频率是每个主要肌群每周两次，48 小时正好对应"周一／周四"这种排法。</p>
+    <p class="src">第05单元 · 约 p.172</p>
+  </details>
+
+  <details data-source="第04单元 一天补不回一周 · 约 p.158">
+    <summary>2. 周末走五小时，能不能抵消工作日的久坐？</summary>
+    <p>要点：不能。书中的目标是每天至少 30 分钟的块，加全天 2–5 分钟的碎片活动；连续两小时静坐就开始扰乱代谢。</p>
+    <p class="src">第04单元 · 约 p.158</p>
+  </details>
+
+  <details data-source="第06单元 周计划表 · 约 p.205">
+    <summary>3. 原书周表里，一周安排了几次力量、几次柔韧？</summary>
+    <p>要点：力量四天（第 1、4、6 天，第 6 天为可选），柔韧或平衡五天（第 1、2、3、4、5 天），第 7 天是 30 分钟步行加 30 分钟拉伸。</p>
+    <p class="src">第06单元 · 约 p.205</p>
+  </details>
+
+  <details data-source="第04单元 强度目标 · 约 p.163">
+    <summary>4. 什么时候才可以用 10 分的强度？</summary>
+    <p>要点：只在已经规律有氧训练至少三个月、且项目安全（例如固定单车或划船）时才用；多数时间应落在 4–6。</p>
+    <p class="src">第04单元 · 约 p.163</p>
+  </details>
+
+  <details data-source="第07单元 运动与睡眠 · 约 p.214">
+    <summary>5. 为什么运动时间会影响睡眠？</summary>
+    <p>要点：早晨运动有助于当晚睡眠，傍晚剧烈运动可能损害睡眠质量；因此周表里把间歇放在白天更稳。</p>
+    <p class="src">第07单元 · 约 p.214</p>
+  </details>
+
+  <details data-source="第08单元 小增量 · 约 p.222">
+    <summary>6. 如果三步计划全都做不到，最先保留哪一件？</summary>
+    <p>要点：书中没有排序，只说小的增量会带来几乎立即的福祉改善。按本页的重组逻辑，最先保留的是"测量＋清柜＋每天一次走动"，因为它们不需要体能基础，却是其他所有格的判据来源。</p>
+    <p class="src">第08单元 · 约 p.222；第01单元 · 约 p.014</p>
+  </details>
+</section>
+
+<section>
+  <div class="note warn" data-source="第01单元 10% × 6–12 个月 · 约 p.016">
+    <p><strong>免责声明。</strong>本页是阅读重组，不是医疗建议。原书在多处建议有伤病或慢性病者先咨询医生；孕期、1 型糖尿病与有进食障碍史的人，书中的断食与减重节奏都不适用。</p>
+    <p class="src">第01单元 · 约 p.016</p>
+  </div>
+</section>
+
+</main>
+<footer>AI 重组是地图不是目的地，请阅读原书 · 出处开关见顶部按钮 · 锚点格式：第N步·约p.NNN</footer>
+
+<script>
+(function(){
+  var body = document.body;
+  var btnSrc = document.getElementById("btn-src");
+  if (btnSrc) {
+    btnSrc.onclick = function(){
+      if (body.className.indexOf("show-src") > -1) {
+        body.className = body.className.replace("show-src", "");
+        btnSrc.className = "";
+        btnSrc.innerHTML = "显示出处";
+      } else {
+        body.className = body.className + " show-src";
+        btnSrc.className = "on";
+        btnSrc.innerHTML = "隐藏出处";
+      }
+    };
+  }
+
+  var secs = ["sec-matrix", "sec-time", "sec-tree", "sec-quiz"];
+  var btns = [document.getElementById("btn-matrix"), document.getElementById("btn-time"),
+              document.getElementById("btn-tree"), document.getElementById("btn-quiz")];
+  function showOnly(idx){
+    for (var i = 0; i < secs.length; i++){
+      var el = document.getElementById(secs[i]);
+      if (el) { el.style.display = (i === idx) ? "block" : "none"; }
+      if (btns[i]) { btns[i].className = (i === idx) ? "on" : ""; }
+    }
+  }
+  for (var j = 0; j < btns.length; j++){
+    (function(k){
+      if (btns[k]) {
+        btns[k].onclick = function(){ showOnly(k); };
+      }
+    })(j);
+  }
+
+  var tree = document.getElementById("tree");
+  if (tree) {
+    var opts = tree.getElementsByTagName("button");
+    for (var t = 0; t < opts.length; t++){
+      opts[t].onclick = function(){
+        var out = document.getElementById("tree-out");
+        if (out) { out.innerHTML = this.getAttribute("data-out"); }
+        var src = document.getElementById("tree-src");
+        if (src) {
+          src.innerHTML = "出处：第04单元 约 p.166／p.158；第05单元 约 p.171（依据答案所对应的书中段落）";
+        }
+      };
+    }
+  }
+
+  showOnly(0);
+})();
+</script>
+</body>
+</html>

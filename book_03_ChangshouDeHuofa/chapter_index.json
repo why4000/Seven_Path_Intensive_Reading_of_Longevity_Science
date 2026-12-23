@@ -1,0 +1,63 @@
+{
+  "book": "长寿的活法（The Path to Longevity 中译本）",
+  "slug": "book_03_ChangshouDeHuofa",
+  "chapters_method": "manual_units_from_toc",
+  "total_chapters": 6,
+  "note": "阅读单元按原书章节／部结构合并，不是等分切页。",
+  "chapters": [
+    {
+      "index": 1,
+      "unit": "u01",
+      "title": "译本核对：版权页、目录与全书结构",
+      "source": "TOC p.002-261",
+      "src_file": "chapters_src/u01.txt",
+      "page": "chapters/ch01.html",
+      "status": "done"
+    },
+    {
+      "index": 2,
+      "unit": "u02",
+      "title": "第一部分 如何在长寿时代美好地生活（第1—3章）",
+      "source": "Ch1-3 p.002-029",
+      "src_file": "chapters_src/u02.txt",
+      "page": "chapters/ch02.html",
+      "status": "done"
+    },
+    {
+      "index": 3,
+      "unit": "u03",
+      "title": "第二部分 科学滋养你的身体（第4—7章）",
+      "source": "Ch4-7 p.030-081",
+      "src_file": "chapters_src/u03.txt",
+      "page": "chapters/ch03.html",
+      "status": "done"
+    },
+    {
+      "index": 4,
+      "unit": "u04",
+      "title": "第三部分 那些流行的饮食法（第8—10章）",
+      "source": "Ch8-10 p.082-147",
+      "src_file": "chapters_src/u04.txt",
+      "page": "chapters/ch04.html",
+      "status": "done"
+    },
+    {
+      "index": 5,
+      "unit": "u05",
+      "title": "第四部分 锻炼是日常良药（第11—16章）",
+      "source": "Ch11-16 p.148-189",
+      "src_file": "chapters_src/u05.txt",
+      "page": "chapters/ch05.html",
+      "status": "done"
+    },
+    {
+      "index": 6,
+      "unit": "u06",
+      "title": "第五至七部分与附录（第17—26章）",
+      "source": "Ch17-26 + Appendix p.190-261",
+      "src_file": "chapters_src/u06.txt",
+      "page": "chapters/ch06.html",
+      "status": "done"
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+【说明】本文件是英文原著对应章节的拼接，用于中译本（扫描版、无文字层）的对照写作。
+中文页码以译本目录为准（第1章 p.002 / 第2章 p.007 / 第3章 p.019 / 第4章 p.030 / 第5章 p.041 / 第6章 p.054 / 第7章 p.064 / 第8章 p.082 / 第9章 p.091 / 第10章 p.135 / 第11章 p.148 / 第12章 p.152 / 第13章 p.159 / 第14章 p.168 / 第15章 p.175 / 第16章 p.180 / 第17章 p.190 / 第18章 p.198 / 第19章 p.206 / 第20章 p.214 / 第21章 p.222 / 第22章 p.233 / 第23章 p.250 / 第24章 p.252 / 第25章 p.256 / 第26章 p.259 / 附录 p.261）。
+
+# 序言与第1章：你准备好享受人生了吗
+
+
+THE PATH TO LONGEVITY
+
+
+
+
+ABOUT THE AUTHOR
+
+
+An internationally recognised physician scientist, Professor Luigi Fontana is a world leader in the field of nutrition, physical exercise and healthy longevity in humans. His pioneering studies on the effects of dietary restriction, fasting and diet composition have opened a new area of nutrition-related research that holds tremendous promise for the prevention of age-related chronic illnesses and for the understanding of the biology of human ageing. He is credited with the foundational research that gave rise to the hugely popular 5:2 diet.
+
+
+Trained under Professor John Holloszy, a leading scientist in exercise physiology and preventative medicine, Professor Fontana has worked in some of the great medical institutions around the world. These include two Nobel-laureate producing institutions: Washington University in St Louis, one of the top medical schools in the United States, where he was Professor of Medicine and the co-director of the Longevity Research Program, and the Italian National Institute of Health in Rome, where he was Director of the Division of Nutrition and Healthy Aging. He was also a Professor of Nutrition in the Department of Clinical and Experimental Sciences at Brescia University Medical School in Italy.
+
+
+His career move to Australia came about thanks partly to the $21 million sale of a 1935 Pablo Picasso painting, Jeune fille endormie. The masterpiece was donated to the University of Sydney by an anonymous American philanthropist in 2010 on condition that it be sold, with the proceeds directed to fund four new medical research chairs. In 2018, Professor Fontana was appointed as the fourth and final Leonard P. Ullmann Chair of Translational Metabolic Health and Director of the Healthy Longevity Research and Clinical Program at the Charles Perkins Centre at the University of Sydney. He is also a Clinical Academic in the Department of Endocrinology at Royal Prince Alfred Hospital in Sydney, where he continues his clinical practice and research into health, wellbeing and disease prevention.
+
+
+Professor Fontana has published over 130 highly-cited academic papers in prestigious journals, including Science, Nature, Cell, New England Journal of Medicine, JAMA, Cell Metabolism, Circulation, Journal of the American College of Cardiology, and
+PNAS, among others. He has presented his work at more than 250 international conferences and top medical schools and research institutes around the world, including Harvard University, Cambridge University, Yale University, Université Paris ‘Pierre et Marie Curie’, Baylor College of Medicine, Spanish National Cancer Research Centre, and National University of Singapore. 
+
+
+He is the recipient of three prestigious awards: the 2009 American Federation for Aging Research (AFAR) Breakthroughs in Gerontology Award; the 2011 Glenn Award for Research in Biological Mechanisms of Aging; and the 2016 American Federation of Aging Research Vincent Cristofalo Rising Star Award. Fontana is also the Editor in Chief of the scientific journal Nutrition and Healthy Aging.
+
+
+As one of the few physician scientists active in the fields of healthy ageing, nutrition, exercise and metabolism, interacting with patients both in the clinic and in the experimental trials that he designs and conducts, Professor Fontana understands not just the practical effects of changing behaviours, but the physiological and molecular mechanisms underlying those changes. He is interested in empowering people to maximise their health and wellbeing. He also has a keen interest in the role of nutrition in promoting the ecological health of the world. In 2013, he wrote an influential article with Daniel Kammen (a coordinating lead author for the Intergovernmental Panel on Climate Change which won the 2007 Nobel Peace Prize) on the beneficial role of efficient use of food and energy in promoting human, environmental, and planetary health, and sustainable economic development.
+
+
+Professor Fontana believes that it is urgent that as a society, we begin to take a prevention-based approach to health, not a disease-based one. People can make choices that will set themselves up for long, healthy and happy lives, while contributing to the protection of the environment. Those already suffering from chronic conditions, such as obesity, hypertension, diabetes, heart disease, cancer, autoimmune and allergic disorders, and emotional and psychological distress, can also make positive changes that will have a beneficial influence on their lives now.
+
+
+In this book, Professor Fontana shares information and knowledge that has proven invaluable to him, his family and friends, and to the patients he has treated. Perhaps the changes that must be made to health and economic systems around the world could be made more easily if individuals were aware of just how much control each of us has in preventing a wide range of physical, mental and spiritual afflictions that cause so much suffering in later life. What Professor Fontana illustrates here is what each of us wants to be: disease-free, pain-free, and capable of doing what we enjoy for as long as possible, ideally for our entire lives.
+
+=== PAGE 5 ===
+THE PATH TO LONGEVITY
+
+
+
+
+
+ 
+
+PREFACE
+
+
+Every day I see people who are suffering, and who mistakenly believe that their chronic diseases and emotional distress are due to bad genes or an unlucky roll of the dice. It’s very sad, because we now know that many chronic illnesses are preventable.
+
+
+Thanks to major advances in public health and medicine, life expectancy in the Western world has nearly doubled since 1850. Improvements in sanitation, better animal health and pest control, water chlorination, national vaccination programs, and the advent of antibiotics, vitamins, insulin, cortisone and chemotherapy drugs – among many other scientific innovations – have made it possible for humans to survive illnesses that would have killed their grandparents.
+
+
+Men and women can now live longer. But, unfortunately, too many individuals are troubled by multiple chronic illnesses such as heart disease, stroke, cancer, liver and kidney diseases, dementia, frailty and a wide range of mental disorders. Modern medicine makes it possible for patients to live with these conditions for decades, but these years are characterised not by joy, freedom, action and independence, but by suffering, anxiety, depression, debility and dependence on increasingly costly medical systems.
+
+
+Of the many trillions of dollars spent on medical care in Western countries, the majority is used to treat chronic diseases. For instance, in the US, 90 per cent of the 3.3 trillion dollars spent on medical care in 2017 went to treating people after they had fallen ill.1 This extremely expensive ‘sick-care’ medical system is unsustainable and won’t last. The future will be a ‘pay for prevention’ health system that will reward care that keeps people out of hospitals in the first place. Beyond health-cost savings, preventing diseases would yield immeasurable gains in other essential aspects such as quality of life and extended access to the wisdom that comes with healthy ageing.
+
+
+In 1948, the World Health Organization (WHO) defined health as ‘a state of complete physical, mental, and social wellbeing, and not merely the absence of disease or infirmity’. Since I began to practise medicine – and, indeed, even as a youth – I have searched for ways to achieve a state of complete physical, mental and spiritual health, and deep satisfaction in life. My clinical practice and research have focused not only on increasing longevity, but also on understanding the precise mechanisms by which nutrition, exercise and other lifestyle interventions can lead to a healthy old age, and a creative, successful and fulfilling life. 
+
+
+As I will discuss in this book, studies of longevity in animal and clinical models and in human centenarians have shown that it is possible for people to live past the age of 100 without developing major chronic illnesses. I believe that this kind of healthy longevity is not a matter of genetics or chance, though those factors do play a role. The WHO estimates that by amending lifestyle factors including poor diet, physical inactivity, smoking and excess body weight, we could prevent at least 80 per cent of cases of cardiovascular disease, stroke and type 2 diabetes and more than 40 per cent of cancers.2 I think these numbers are conservative.
+
+
+It is essential that more people know how they can prevent disease, improve their quality of life and reduce suffering from the chronic conditions they have. The time has come to take control of our own health. Instead of dealing with the long-term consequences of chronic diseases, we need to modify our behaviours, because to do so will have a cascading effect on many fatal and disabling illnesses, and on ecosystems and planetary health as well.
+
+
+What I hope to show in this book is how nutrition, physical exercise and brain training can lead to a long life, free of diseases, and why these factors have the influence on health that they do. I believe that, if people can understand the physiological, biochemical and molecular mechanisms, they can make informed choices that will help them live longer, and also be happier and healthier. Additionally, I explain other practices and interventions that promote wellbeing and happiness, such as mindfulness, meditation, healthy sleeping patterns, some breathing techniques and the importance of social relationships and environmental health. These, too, have scientific backing.
+
+
+WHERE THIS ALL BEGAN
+
+
+My interest in the topic of preventive medicine, healthy longevity, mindfulness and personal empowerment started many years ago. When I was about five years old, my maternal uncle Francesco persuaded my mother to change our family’s diet. In the 1960s, Francesco was one of the first people in Italy to buy ‘organic’ whole grains and beans straight from the biodynamic farm.
+
+
+We had not been eating poorly – my family always had a garden and grew vegetables – but in Trento, in Northern Italy where I was born, the cuisine was dominated by meat, cheese, milk, refined carbohydrates and sweets. My mother did the cooking and was in charge of what my two sisters, my father, and I ate. After Francesco convinced her to modify our diet, we began eating a greater variety of leafy vegetables, minimally processed whole grains, beans, nuts, seeds, and fish and shellfish as the main sources of vitamin B12 and zinc. Now, along with my wife Laura and son Lorenzo, we eat in a similar way and we are free of maladies and take no medications. 
+
+
+Not only did my family’s diet change, but also my perception of the interrelationship of man with nature. From childhood, I have been taught to consider the body as a temple in which our mind, our inner soul can thrive, grow and empower itself. When I became a teenager, Uncle Francesco began introducing me to philosophical and traditional medicinal books from China and India, including the Tao Te Ching, the Chuang Tzu, the I Ching, the Upanishads, the Yellow Emperor’s Classic of Medicine and the Yoga Sutra of Patañjali. He also led me to more modern interpretations, such as the Manual of Zen Buddhism by DT Suzuki, Total Freedom by Jiddu Krishnamurti, and the Art of Yoga by B.K.S. Iyengar.
+
+
+I remember long discussions with my uncle, over games of ping-pong, about the importance of cultivating the whole person, an entity that is not only physical, but also affective, imaginative, intuitive, psychic and spiritual. Although I was still enjoying time with my friends, I set aside a considerable amount of time to read, think and meditate. I also began to practise hatha yoga.
+
+
+Empowered with this holistic approach, I advanced through six years of medical school, five years of residency in internal medicine, and four years of a PhD in metabolism. But it became increasingly obvious to me that the teaching, and also the standard medical practice itself, were both exclusively focused on disease diagnosis and treatment. Unfortunately, medical training was more about caring for the sick than health care. We were trained – as the great majority of physicians still are – to recognise the signs of diseases and treat established medical conditions (which normally develop over many decades of unhealthy lifestyle) with either drugs or surgery.
+
+
+During my first 11 years of medical training, we learned almost nothing about the role of nutrition, physical exercise, cognitive training, mindfulness, meditation, sleep hygiene, and the many other interventions in the prevention and treatment of the most typical chronic diseases that now overwhelm our hospitals. Nobody told us anything about the importance of emotions, compassion and warm-heartedness in dealing with our distressed and fearful patients.
+
+
+I knew I did not want to be that kind of doctor, merely spending the rest of my life prescribing the latest anticancer or antidepressant medicine, a better wheelchair or incontinence device. But at the same time, I was not interested in embracing alternative medicine either, because its scientific basis was weak on evidence, or had no science at all. So, with the support of my beloved mother Antonietta, I embarked on a scientific career to explore, with rigorous experiments, the mechanisms regulating ageing and the interventions that could promote healthy longevity.
+
+
+Over the years, I began to address some key questions that had long fascinated me:
+
+
+• What biological factors regulate ageing and longevity?
+
+
+• What are the roles of nutrition and exercise in promoting health and in preventing some of the most common chronic illnesses?
+
+
+Ageing and age-related diseases, especially in humans, are complex processes, regulated by an intricate network of metabolic and molecular mechanisms still only minimally known and understood. I realised that it was illusionary to believe that we could successfully intervene in these sophisticated metabolic and molecular networks with drugs or gene therapies, without risking disrupting a delicate balance.
+
+
+But, as I will try to illustrate, the quantity, quality and frequency of the foods we eat, in combination with a range of physical and cognitive activities, can be the key to slowing the ageing process and maintaining or regaining our health, strength and vigour. Additionally, by working with research volunteers and patients affected by various chronic medical conditions, I came to understand that knowledge does not always translate immediately into action.
+
+
+In science, we are forced to design studies analysing one intervention at the time. However, my personal experience as a physician suggested that linking nutritional and exercise interventions together with motivational, awareness and meditation exercises could bring about surprisingly positive modifications in behaviour where changes were rooted in a new mind-set.
+
+
+I also understood that to foster the creation of this new mind-set, we must learn to open our minds and our hearts. Altruism, compassion and warm-heartedness are essential tools to reduce all those negative feelings and behaviours that are so harmful for our own health and for the environment. The cultivation of these three qualities is also instrumental to building our inner strength, so we can walk with confidence and trust in this world, make many friends and fulfil our goals, whatever they are, which will bring a deep sense of satisfaction in life.
+
+
+INFORMATION IS POWER
+
+
+I understand that many readers are confused by the contradictory and potentially biased information provided by the mass media, food companies and some non-profit health organizations. For instance, the American Society for Nutrition, which is the main nutritional association in North America, acknowledges in its official scientific journal, The American Journal of Clinical Nutrition, the ‘generous support’ of many food and pharmaceutical companies. Here is a full list.* Similarly, the European Food Information Council (EUFIC), a non-profit organisation that has as one of its main goals to ‘communicate science-based information on nutrition and health, food safety and quality, to help consumers to be better informed when choosing a well-balanced, safe and healthful diet’ is governed by a Board of Directors which is elected from member companies, including Bunge, Cargill, Cereal Partners, Coca-Cola, Corteva Agriscience, DSM, Ferrero, General Mills, Mars, Nestlé, PepsiCo, Tereos, Ülker and Unilever.5
+
+
+It is little wonder people are confused and desperate to find reliable, unbiased and science-based advice on nutrition and health. One of my goals, as someone who is at the centre of Western academic medicine, is to share the latest scientific information, and clarify the biological mechanisms through which nutrition and other lifestyles can maximise health and wellbeing. This draws on knowledge I have acquired and mastered during 25 years of medical practice and scientific research studies, and primarily the interventions and techniques that I have studied, practised and experienced myself.
+
+
+In this book, I hope to empower readers to understand the immense benefits of making comprehensive changes to their lifestyle, attitude and personal growth. You will find:
+
+
+• practical suggestions on how to make positive changes to your lifestyle and behaviour
+
+
+• easy-to-understand, science-based explanations of the mechanisms that make this effective
+
+
+• specific parameters to measure your progress towards health
+
+
+• examples of interventions that have improved health and wellbeing – not just in Western cultures, but in cultures around the world
+
+
+• information on ‘whole person’ development and what aspects of your personality you should cultivate in order to boost your emotional, creative and intuitive intelligence, your self-confidence, self-esteem and life satisfaction
+
+
+• how, ultimately, improving your dietary and lifestyle choices can reduce global warming, pollution and environmental degradation.
+
+
+I hope my readers will be inspired by the stories I tell. I experience so much joy in life that it saddens me to see others suffering. I hope that you can adopt some of the practices that I have found so fulfilling. However, success in transforming your life and implementing these comprehensive lifestyle changes depends on your ability to change the way you think and live, which can be part of a profound cultural revolution.
+
+
+Luigi Fontana
+
+
+
+
+* The full list of the 2019 Sustaining Partners of the American Society for Nutrition are: Ajinomoto Health and Nutrition North America, Almond Board of California, Bayer HealthCare, Biofortis Clinical Research, California Walnut Commission, Cargill, Inc., Corn Refiners Association, Council for Responsible Nutrition, Distilled Spirits Council, DSM Nutritional Products, LLC, Dupont Nutrition & Health, Egg Nutrition Center, General Mills Bell Institute of Health and Nutrition, Hass Avocado Board, Herbalife Nutrition, Ingredion, Kellogg Company, Kyowa Hakko U.S.A., Inc., Mars Inc., Mondelez International, National Cattlemen’s Beef Association, a contractor to The Beef Checkoff, National Dairy Council, Nestle Nutrition, PepsiCo, Pfizer, Inc., Pharmavite LLC, Tate & Lyle, The Dannon Company, Inc., The Sugar Association, The Wonderful Company and Unilever.3 In the past, sustaining partners included McDonald’s, The Coca-Cola Company, Kraft Foods, The Procter & Gamble Company, Monsanto Company, GlaxoSmithKline Consumer Healthcare.4
+
+=== PAGE 6 ===
+THE PATH TO LONGEVITY
+
+=== PAGE 7 ===
+THE PATH TO LONGEVITY
+
+
+
+
+CHAPTER ONE
+
+ARE YOU READY TO ENJOY YOUR LIFE?
+
+
+Life is beautiful. Being born on this spectacular planet, and being able to travel, experience and enjoy the marvels around us and, most importantly, inside us, is a gift. The most important one!
+
+
+However, too many people do not appreciate how crucial it is to maintain or regain health in order to fully enjoy this amazing and transformative voyage in the company of our beloved relatives and dear friends. Too often, people are so busy accumulating money and material goods that they cannot find time to take care of themselves, their family and the environment around them. They forget to live and most importantly ‘to be’. The Dalai Lama says in this regard:
+
+
+
+
+Man sacrifices his health to make money. Then he sacrifices his money to treat the diseases. He is so anxious for the future that he does not enjoy the present, with the result that he does not live either in the present or in the future. He lives as if he is never going to die, and then dies having never really lived.
+
+
+
+
+The truth is that to maximise our chances of living a long, happy, creative and meaningful life, we need to address both our physical and our mental health. We need to balance and care for both. If our body is not kept in good shape, it is unlikely that we will be able to deal with life’s challenges and sometimes perils. At the same time, a healthy and resilient body without an attentive, curious, intuitive and compassionate mind would be incapable of exploring and sharing the wonders of this planet and of enjoying the rich depths of our inner selves.
+
+
+
+
+
+Are you doing everything you can to keep your body in good shape, or to regain your health?
+
+
+Do you know and understand what is required to keep your body and mind strong and healthy?
+
+
+Do you know how to empower your life and make the best of yourself?
+
+
+
+
+These are crucial questions. The art of living a long, healthy, empowered and happy life is not simple and straightforward. There are no shortcuts. No magic pills or expensive procedures that can replace the beneficial effects of a healthy diet, exercise and mindfulness, or of a regenerating night’s sleep. Moreover, we have to bear in mind that what we eat, think and do influence not only our wellbeing and degree of success in life, but also the health of the environment, which in a vicious circle impacts our risk of becoming sick and miserable. Everything is interconnected.
+
+
+Beware of snake oil salesmen who swoop in and promise to make you healthy, smart and happy with something requiring little effort and producing a ‘quick fix’. If someone were to tell you that by taking a pill or a couple of lessons, you would become an accomplished concert violinist or a black-belt Aikido Sensei, would you believe him? It’s easy to take someone’s word for it when you’re not knowledgeable.
+
+
+To guard against being taken advantage of, you need to understand the mechanisms of how things work and how you can measure the results. If you master these things, you will be in a better position to protect yourself. I hope that by reading this book, you may acquire some of this knowledge, but most importantly, you will start to examine your own rational and subconscious expectations for the future. You might discover that they are uncomfortably in conflict both in what you do and how you do it. I hope that by understanding this divergence you will unlock a profoundly felt need for transformation.
+
+
+ARE YOU READY TO EMBARK ON THE MIRACULOUS VOYAGE THAT IS YOUR LIFE?
+
+
+Typically, before we head out for a long road journey, we make sure that our car is up to the task. Nothing can ruin a trip faster than car trouble, especially if it could have been prevented. Keeping up with our regularly scheduled car maintenance, and understanding the car’s basic requirements, can help keep our journey from becoming a nightmare, complete with costly repair bills, and the disruption of our long-awaited trip.
+
+
+Would you feel safe driving a car that had not undergone its regular servicing and inspections, had not been supplied with the appropriate types of oil and fuel or had dangerously low tyre pressure? So then, shouldn’t we show the same concern for our body, that we take on a journey lasting many decades, and for some, more than a century? Are you really doing everything you can to keep your body in good shape? Do you maintain it with the best energy sources, or to keep up the analogy, do you use the cheapest fuel, lowest grade transmission oil and not bother to check that everything is running smoothly? 
+
+
+WHAT DO YOU REALLY KNOW ABOUT YOUR HEALTH?
+
+
+Are you metabolically healthy and fit? For instance, what is your body weight and waist circumference? How much weight have you gained since you were 18 years old? Do you lead a sedentary life, smoke or drink? Do you have issues with blood pressure, cholesterol, glucose, insulin, testosterone, insulin-like growth factor-1 (IGF-1) and C-reactive protein levels, a marker of systemic inflammation? All these, as I will illustrate in this book, are some of the most important predictors of our risk of developing chronic illnesses. If they are not kept in order, they will spoil our journey, and most importantly will dramatically shorten it.
+
+
+Unfortunately, due to unhealthy diets and sedentary lifestyle, the present average values for many of these risk factors in both men and women are far from optimal.1,2,3 We must also bear in mind that some of the classical risk factors for the build-up of hard ‘calcified’ plaques around the arteries that can lead to a heart attack, a stroke and heart failure do not explain the full risk. At least 25 per cent of patients with cardiovascular disorders lack any of the conventional risk factors,4 implying that other elements play a role, such as physical inactivity, abdominal obesity, insulin resistance, mental stress, and, as we will see later, the type of bacteria living in our gut. The same applies to the risk of developing cancer, dementia and many other inflammatory and autoimmune diseases.
+
+
+
+
+IT’S NEVER TOO LATE
+
+
+Adopting a healthy lifestyle can drastically improve your health at any age, even if you are already suffering from one or more diseases. Of course, the sooner you start the better, but it is never too late to turn back the clock. The benefits of improving your diet quality and engaging in regular exercise and cognitive training (keeping your mind active and engaged) don’t accrue only to people who have been doing this all along. You can make changes in your 50s, 60s and 70s that result in a healthier, longer life.
+
+
+In some of our studies, we have seen dramatic and rapid health gains in middle-aged and elderly people affected by chronic illnesses, including obesity, type 2 diabetes, cardiovascular disease, and diabetic kidney disease. Also, a growing body of evidence strongly suggests that changing lifestyle can reduce the risk of cancer recurrence, improve cognitive function in persons with early dementia, and influence mental health in people affected by depression, anxiety and other mental health conditions.
+
+
+
+
+WHO IS IN CHARGE?
+
+
+Would you ever get in a car driven by someone who is insecure, confused, or, even worse, depressed? Similarly, if you were planning an extraordinary adventure, such as climbing Mount Everest, wouldn’t you seek a guide or instructor who is not only knowledgeable about the risks, but also focused, resourceful and confident?
+
+
+It has been shown that Sherpas, who climb Everest and the tallest mountains in the world, have developed some of these unique traits, including lower levels of guilt and anxiety coupled with superior levels of mental toughness, independence and emotional stability.5 In a personality study of Sherpa climbers, it was shown that these men not only are unbelievably skilled, but also possess key qualities such as leadership, trust, loyalty, calmness, spirituality, kindness and compassion.
+
+
+Wouldn’t it be fantastic to have these Sherpa traits? The good news is we can develop and enhance our own levels of mental energy, enthusiasm and positivity and be ready to embark on new experiences with enthusiasm too. It is within our power to develop these traits, so that we can empower our life and fully enjoy our journey.
+
+
+WHO ARE YOU?
+
+
+Are you full of vigour, with high levels of mental energy, enthusiasm and positivity, or do you feel powerless, insecure, bored or awkward? Are you creative, imaginative and ready to embark with zeal on new experiences or are you confused and fearful? Are you agreeable, conscientious and kind-hearted or are you stubborn, selfish and overly competitive?
+
+
+Do you know that negative emotions have a powerful influence on health and wellbeing? If you are anxious, bored, depressed, angry or unhappy, do you know why? Is there a particular reason for these distressing feelings? Is something missing in your life? What is it? Are you aware of your emotions?
+
+
+LISTEN AND LEARN
+
+
+First, it is important to learn to ‘listen’. Very few of us really know how to listen, because we are too often caught up in our own opinions, preconceived ideas, prejudices, and dogmas. Our social, cultural and religious upbringing influences our world view, so that we cannot see our physical and psychological problems as they really are.
+
+
+Many people are also too busy seeking approval or concerned that they will attract disapproval. People think they no longer need to listen or ask questions. But, by asking some of these questions, you can discover a new path that can take you in a fresh and unexpected direction. Smart people never stop learning, because they know that this is the way to deeper insights and revolutionary changes.
+
+
+During the Japanese Meiji era (1868-1912) there was a famous Zen master, called Nan-in. One day he received a university professor who came to inquire about Zen philosophy. Nan-in started pouring tea into the professor’s cup until full, and then kept on pouring. The professor watched the tea overflowing out of the cup for a moment, until he no longer could restrain himself. ‘It is overfull. No more will go in!’ he exclaimed. Gently, Nan-in replied ‘Like this cup, you are full of your own opinions and speculations. How can I show you what is Zen, unless you first empty your cup?’6
+
+
+BE YOUR OWN LIGHT: SELF-AWARENESS IS KEY
+
+
+Our thoughts, actions and habits are critical in creating a healthy, happy and fulfilling life. What we eat and what we do shapes not only our metabolic health, but also our emotions, and how our brain processes information and creates thoughts and ideas. Our thinking and ideas influence our actions that in time become our habits. A collection of habits forms a large portion of our personality. We don’t have to reach far to see that our habits, health and personality ultimately decide our success in life and our degree of freedom and happiness.
+
+
+In the coming chapters, I will illustrate how healthy nutrition, fasting, physical exercise, cognitive training for the mind, deep sleep, and meditation can maximise our physical and mental health and wellbeing, and our performance and success in life. However, the cultivation of our inner strength and resilience should be our ultimate goal. If we can learn how to travel the paths of life with confidence, if we can master how to experience life without anxiety or fear, but with curiosity, creativity, trust, serenity, kindness and compassion we can achieve our true potential.
+
+
+The Book of Changes (better known as the I Ching), one of the oldest and most important Chinese classic texts, says:
+
+
+
+
+As long as a man’s inner nature remains stronger and richer than anything offered by external fortune, as long as he remains inwardly superior to fate, fortune will not desert him.7
+
+=== PAGE 8 ===
+THE PATH TO LONGEVITY
+
+
+
+ 
+
+
+
+
+# 第2章：健康的百岁老人
+
+
+CHAPTER TWO
+
+HEALTHY CENTENARIANS: THE QUEST FOR HEALTHY LONGEVITY
+
+
+The percentage of nonagenarians (90-year-olds) and centenarians has increased dramatically in the past few decades.
+
+
+In 1950, the chance of survival from the age of 80 to 90 years old in most developed countries was 15–16 per cent for women and 12 per cent for men. In 2002, the chance of survival improved to 37 per cent and 25 per cent, respectively, and in Japanese women today it is greater than 50 per cent.1 This is an extraordinary and unprecedented achievement in human history. Yet, even today, only 1 per cent of newborns will reach 100 years of age.
+
+
+Of these exceptionally long-lived individuals, only 19 per cent enjoy the fruits of such success in health: they do not develop any age-associated medical condition before age 100. All the rest reach 100 years of age affected by many chronic conditions: 43 per cent are what we call delayers (that is they develop age-associated disease after the age of 80 years) and 38 per cent are what we call survivors (that is they develop age-associated disease before the age of 80 years but survive).2 Similar results have been found among most centenarians.3
+
+
+Indeed, the large increase in the number of nonagenarians and centenarians is probably the consequence of medical and technological advances available to an increasing proportion of sick and frail individuals into old age. This has enormous societal and financial costs.4 In my clinical practice, I had met some of them. It is sad to see these old, tired and exhausted human beings. They have multiple chronic conditions and are taking a long list of medications that make their life painful and complicated. Some of them have severe dementia; others have had a stroke that has confined them to a wheelchair; many are frail and depressed. 
+
+
+Our goal, I hope, is not to become an old diseased, frail, sad and maybe demented nonagenarian or centenarian, but to understand how we can live a long, but most importantly healthy, creative and successful life. We should be able to fully enjoy, for as long as possible, this amazing journey in the company of our treasured family and friends.
+
+
+Observational data from happy and long-living populations are pointing us in the right direction and there are many scientific studies underway to understand this. We already know that genetics plays a small role in longevity. Analyses on identical twins (siblings that share the same DNA) clearly show that no more than 25 per cent of the probability of living a long or short life, and of the risk of developing cancer, depends on inherited genes.5,6,7 A new study published in Genetics, which analysed data from Ancestry public trees, including hundreds of millions of people, shows that the true heritability of human longevity is much lower, probably less than 10 per cent.8
+
+
+My colleagues, Professors Paola Sebastiani and Tom Perls of Boston University, estimate that even in families with a centenarian, no more than 33 to 48 per cent of longevity is due to genetic inheritance.9 The rest is due to several environmental factors that my lab and others around the world are trying to explain. Nutrition and physical activity play crucial roles, but as we will see, there are other important contributing factors as well.
+
+
+SECRETS SHARED BY WORLD’S MOST LONG-LIVING POPULATIONS
+
+
+There are a growing number of randomly distributed centenarians living predominantly in the most industrialised countries, but only a few regions of the world where populations as a whole seem to live much longer than average. Examples are the inhabitants of Okinawa in Japan and those of some areas of Sardinia, Cilento and Calabria in Italy. The observational data collected by local researchers show that the inhabitants of these regions not only enjoy the longest life expectancy on Earth, but live many of those years in excellent health. These people seem to have certain characteristics in common: a frugal diet based mainly (but not exclusively) on plant foods; constant physical activity, but without excesses; strong attachment to family, friends and community; and a noble purpose in life driven by a set of spiritual values.
+
+
+OKINAWA: ‘LAND OF THE IMMORTALS’
+
+
+The beautiful and lush island of Okinawa is located about 640 km south of mainland Japan, between the East China Sea and the Pacific Ocean. Its inhabitants are the oldest in the world: a 2006 census determined that the island had 54.4 centenarians for every 100,000 people, amounting to about 650 centenarians; this is four to five times more than in many other developed countries.10 In 2010 on mainland Japan there were 36.8 centenarians for every 100,000 people, in Italy 26.8, in France 25.8, in the UK 20.3, in Canada 17.4, in the US 17.3, in Germany 15.1, and in Russia 3.8.
+
+
+Not only do these Okinawan centenarians live much longer, but they suffer a fraction of the ailments that usually kill people. Almost two-thirds of them live independently until the age of 97. In a 1995 survey, it was estimated that the total mortality, in those older than 60 years was half that observed elsewhere in Japan.11
+
+
+Okinawan women compared with American women:
+
+
+• Death from cardiovascular disease was 12 times lower in Okinawa
+
+
+• Death from breast cancer and colon cancer was three to six times lower in Okinawa
+
+
+Okinawan men compared with American men:
+
+
+• Death from heart attack was six times lower in Okinawa
+
+
+• Death from prostate cancer was seven times lower in Okinawa
+
+
+
+
+Figure 1: Mortality from age-associated diseases in Okinawans versus Americans. Numbers represent age-adjusted mortality rate in deaths per hundred thousand persons per year for 1995. Coding was according to ICD-9 codes; populations were age-adjusted to World Standard Population. These data show markedly lower mortality risk from age-related diseases in Okinawans compared to other Japanese and Americans.12
+
+
+Food diaries collected by American researchers in 1950 at the end of World War II revealed that the inhabitants of Okinawa consumed, on average, 1785 calories per day; that is, about 14 per cent less than other Japanese back then (who consumed around 2070 calories) and 43 per cent less than the average man in the US in the 1950s (around 3100 calories).13,14 Protein intake was also much lower in Okinawa than elsewhere in Japan and the US; on average 39 g per day, which is equivalent to 9 per cent of calories from protein sources.15 In mainland Japan in 1950, the average consumption of protein was approximately 68 g per day, while in the United States it was 90 g, which corresponds to 13 per cent of total calories. This is quite the opposite of current popular fads that advocate a high-protein, low-carb diet. The source of proteins was also very different. Okinawans ate mostly beans, some whole grains and fish, while Americans’ protein source derived primarily from meat, eggs and dairy. The intake of animal products in Okinawa was on average only 19 g per day (of which 15 g was from fish).
+
+
+The dietary staple of Okinawans prior to the arrival of the Americans at the end of World War II was sweet potatoes, which provided approximately 50 per cent of daily calories. Purple (Beni Imo) or yellow orange (Satsuma Imo) sweet potatoes are extremely rich in vitamin A, vitamin C, vitamin B6, manganese and other antioxidants like anthocyanins – the same pigments that give blueberries their colour. Elsewhere in Japan, about 78 per cent of dietary calories came from cereals, especially rice.
+
+
+In 2009, I was invited by Professor Craig Willcox, who has been studying the Okinawan centenarians for many years, to visit this amazing and peaceful island. With Craig and Professor Eiji Takeda we travelled to the village of Ogimi to meet some of these centenarians, who spoke about their diet and lifestyle.
+
+
+I was told that every meal starts with a miso soup, charged with tofu and seaweed, and accompanied by enormous amounts of leafy green vegetables, cabbage, onions, bitter melon and yellow and orange roots (carrots, squash, daikon, turmeric), gathered from the large gardens that each family has in their backyards.
+
+
+When I asked if the consumption of fish was plentiful, the answer was a definite ‘no’. Although the island is surrounded by ocean, fish was eaten only once or twice a week; most proteins were from legumes and soy products like tofu and miso. Pork was a luxury dish, consumed in very small portions a few times a year. The dessert, typically, was based on local fruits, accompanied by a hot cup of jasmine tea.
+
+
+Unfortunately, even in Okinawa in recent decades, with the advent of fast food chains imported by American soldiers (who still have a large military base on the island), eating habits have become Westernised and people have gained weight. The average body mass index (BMI), a simple physical measurement of body fat, has increased from 21 to 24 kg/m2, just under the 25 considered overweight. In line with this increase, mortality from cardiovascular disease and cancer has increased dramatically.16 (Importance of BMI and how to calculate your own.)
+
+
+Their diet, however, is not the only factor that distinguishes the lifestyle of Okinawan centenarians. Because of the constantly warm and sunny weather, men and women on this marvellous island tend to spend a lot of time outdoors, walking and working in the fields. They believe that growing and harvesting the fruits of Mother Earth is important for health.
+
+
+The elderly visit their gardens, which they like to see grow and flourish, at least three times a day. I still remember this beautifully happy and serene 95-year-old Okinawan woman, still living alone and growing her own vegetables in a perfectly kept garden at the back of her house. At the end of the field, luxuriant crops of pineapples mangoes and papayas merged with the forest, populated by hundreds of joyfully singing birds.
+
+
+Most of the Okinawans I met participate regularly in a local form of dance and practise martial arts, such as karate and kobudo, which were both invented on this island. For them karate is not a simple exercise, but an art that serves to strengthen the body, mind and spirit. Gichin Funakoshi, the founder of the style of Shotokan karate, which was born in Naha, the capital of Okinawa, believed that:
+
+
+
+
+Just like the surface of a clean mirror reflects images without distortion, so the student of karate must purge himself from selfish and wicked thoughts, because only with a clear mind and conscience, can we understand the meaning of life and absorb everything that we will meet during our journey on this spectacular planet.
+
+
+
+
+Spiritual life represents a key aspect of Okinawan daily life. Everyone has a small home altar, where they pray each morning and thank the ancestors. According to Professor Makoto Suzuki, a local cardiologist and geriatrician, ‘these prayers help to reduce stress and soothe the mind’.
+
+
+Residents of Okinawa are very calm and friendly; they take life easy. One of their typical sayings, ‘Nan kuru nai’, means ‘Don’t worry, everything will be fine’. They are convinced that whatever happens in life has a positive meaning and helps us grow and become stronger and wiser. Probably, this attitude is the result of philosophical concepts that have been circulating for centuries in many Eastern societies. In the
+I Ching, which has deeply influenced the Okinawan culture, it is written:
+
+
+
+
+The superior man focuses his attention on himself, and by doing so he shapes his character. Difficulties and obstructions throw a man back upon himself. While the inferior man seeks to put the blame on other persons, bewailing his fate, the superior man seeks the error within himself, and through this introspection the external obstacle becomes for him an occasion for inner enrichment and education.17 
+
+
+
+
+Finally, in their villages you can feel a strong sense of social connection. The family comes first and the elderly are respected and protected. ‘Tusui ya takara’ in Okinawan means: ‘The elderly represent a treasure for us’. In return, the old look after the children with kindness and love. This feeling is well represented by the motto: ‘Shikinoo chui shiihii shiru kurasuru’, which means: ‘We live in this world by helping one another’. For the elders, seeing their children, grandchildren and great-grandchildren grow is one of the most rewarding experiences of life. Unlike in many Western countries, this tight-knit family and community life also helps the inhabitants to retain an active social life into old age. Solitude and isolation have been shown to impair health. Some studies suggest that loneliness is as bad as smoking 15 cigarettes a day.18
+
+
+It is said that in the village of Ogimi, in the northwest of the island, there is a stone on the beach with a medieval inscription:
+
+
+
+
+At 70 years you’re just a child, to 80 barely a youngster, and at 90, if your ancestors invite you to the Heaven, ask them to wait until you have 100 years ... only then maybe you can think about it.
+
+
+
+
+SARDINIA AND SOUTH ITALY: KINGDOM OF METHUSELAHS
+
+
+Another fascinating part of the world where the number of nonagenarians and centenarians seem to be on average much higher is South Italy, and in particular, Sardinia and the Cilento region of Campania. According to the 2015 census, there were about 50 centenarians living in the mountainous villages of Ogliastra province on the Italian island of Sardinia for every 100,000 residents; an extremely high number. These super long-lived people are residents of several villages, including Villagrande, Strisaili, Arzana, Baunei, Urzulei and Talana.
+
+
+An interesting fact is that this part of the world is home to the world’s longest-living men. Usually female centenarians outnumber male centenarians by a ratio of four to one; in Sardinia, the ratio is one to one. I met a few of them in the small town of Perfugas in Sardinia. These centenarians struck me because, despite their venerable age, each was still in excellent physical shape; lean, with sharp minds and contagious smiles – the smile of a human being who has lived a long, healthy, challenging but rewarding life. Two words well summarise the impression that talking with them has left in my heart: simplicity and harmony.
+
+
+The scientific data collected so far on the lifestyles on these ‘exceptional’ human beings have several limitations, but it would seem that the residents of these areas have certain characteristics in common:
+
+
+• a mainly plant-based diet comprising vegetables, whole grains, legumes and small quantities of local goat cheese
+
+
+• occasional consumption of meat, typically only on Sunday and special occasions
+
+
+• a very physically active outdoor life, with long walks looking after grazing sheep and manual work in the field
+
+
+• a quiet and compassionate temperament, sensitive to the natural flow of life
+
+
+• an untroubled life characterised by very strong family ties with extended families composed of great-grandparents, grandparents, parents, children and grandchildren who take care of each other.
+
+
+Longevity is not limited to Sardinia. In Southern Italy there are many other villages – such as Acciaroli in Cilento and Molochio in Calabria – where the number of ‘golden agers’ appears considerably higher than in other parts of Italy and the world. In all these picturesque small towns, for centuries people have consumed the traditional Mediterranean diet, which is predominantly plant-based.
+
+
+IS VEGETARIANISM THE MAIN SECRET TO A LONG HEALTHY LIFE?
+
+
+If a predominantly plant-based diet is one of the secrets of healthy centenarians, what happens if we take it to the extreme by eliminating meat, or even better all animal products altogether? Would this lead to a longer and illness-free life?
+
+
+To answer this question, we need to observe the populations of vegetarians and vegans around the world. Take for instance people living in the Indian subcontinent. A great percentage of them have been vegetarians for many generations, for religious reasons, of course. According to Hinduism, killing a cow – the incarnation of the divine – is equivalent to murder, but the same is true for other animals, which may be a close relative reincarnated as an animal because of wrongdoing in a previous life.
+
+
+If you look at the health status of Indians, data show that they do not fare so well. Not so much because of infectious diseases, which are still a huge problem in India, but because there is an unprecedented epidemic of abdominal obesity and type 2 diabetes mellitus.19 This preventable disease is a powerful risk factor for heart disease or kidney failure (the terrible diabetic nephropathy); leg amputation following the closure of the peripheral vessels (diabetic microangiopathy); or blindness (diabetic retinopathy). The long silent stages preceding overt diabetes also increases the risk of developing some of the most common cancers, as I will explain in Chapter 3, because of hyperinsulinemia – higher than normal levels of insulin in the blood –, systemic inflammation and other hormonal alterations. 
+
+
+In India there is a very high prevalence of type 2 diabetes, with approximately 12 people out of 100 are affected, while in the United States it is only 8 out of 100. Why? Probably because the Indian cuisine is rich in refined carbohydrates (white rice, naan, chapati, sweets and sugary drinks), and copious quantities of vegetable oil are used in cooking. Vegetarianism is not bad at all, but it depends on what foods we consume, how much exercise we do, whether we smoke or drink too much alcohol, and many other things.
+
+
+FACTS, NOT MYTHS ON VEGETARIAN DIETS: THE RESULTS OF THE SCIENTIFIC STUDIES
+
+
+There are an estimated 375 million vegetarians in the world. In Australia 12 per cent of the population are estimated to be vegetarians, in Europe 10 per cent, while in the United States only 3 per cent claim to be vegetarian.
+
+
+A 2008 survey showed that a large proportion of the vegetarians in Europe and the US are young women, who care about animal welfare. There are different kinds of vegetarians, depending on what they eat. Vegans are those that have eliminated all animal products from their diet, excluding meat, fish, milk, cheese, eggs, and the more conservative even honey. Lacto-ovo vegetarians, consume dairy products and eggs but no meat or fish. Pesco-vegetarians eat some fish.
+
+
+The American and Canadian Dietetic Associations state that vegetarian diets, if properly balanced, are nutritionally adequate and have beneficial health effects.20,21 The results of scientific studies suggest that vegetarians tend to have a lower risk of cancer and cardiovascular death compared to omnivores eating typical Western diets. Not a great surprise! Any diet is better than the usual Western diet.
+
+
+But let’s dive deeper into the data. A joint analysis of five prospective studies has shown that the mortality for ischemic heart disease in vegetarians was significantly lower than in omnivores: 34 per cent less in lacto-ovo-vegetarians and pesco-vegetarians, and 26 per cent less in vegans.22 However, subsequent studies have found that the protective effect against heart disease of vegetarian diets is almost exclusively limited to the Seventh-day Adventists, who, as we will see, don’t smoke, don’t drink alcohol, do regular physical activity and are socially connected.23
+
+
+Other studies, such as those on English and German vegetarians, show only a modest effect on cardiovascular mortality.24 The same happens for total mortality (all causes), which is lower in the Seventh-day Adventists, but not in other groups of German and British vegetarians.25 A German study on vegetarians, for instance, has shown that there is no difference in mortality among vegetarians and a control group of health-conscious individuals, eating meat from time to time. In addition, it was noted that cigarette smoking, the amount of exercise, obesity and alcohol intake explain most of the differences in cancer and cardiovascular mortality among these different groups. 
+
+
+Generally, however, well-educated vegetarians who consume balanced diets have a lower body weight than non-vegetarians26 and have lower levels of cholesterol, glucose and blood pressure.27 A recent meta-analysis has confirmed that people who eat vegetarian diets have lower levels of total cholesterol, about 14 mg/dl (0.36 mmol/L) less than omnivores. But unfortunately they also have less of the good type of cholesterol (HDL-cholesterol), which is lower by an average of 4 mg/dl (0.1 mmol/L).28
+
+
+For cancer, data are less clear and more heterogeneous. Vegetarians seem to have a reduced incidence of cancer compared to the general population, but many factors beyond the vegetarian diet probably explain this association. Lung cancer is much lower in vegetarians, but this is due almost entirely to the reduced smoking habit in this population. Vegetarians who smoke are not protected! The incidence of bowel cancer is reduced by 22 per cent among Seventh-day Adventist vegetarian community members, but not in British vegetarians. In the latter group, for example, it seems that vegans have an even higher risk of colon cancer, while in pesco-vegetarians there is a 33 per cent reduction, even after correcting for body weight.29
+
+
+Breast cancer risk is no different between vegetarian and non-vegetarian women; and some studies in the Adventist and British women suggest vegans, but not lacto-ovo vegetarians, may have an increased risk.30 The same is true for prostate cancer, with the risk no different among lacto-ovo-vegetarians and omnivores, but 34 per cent lower in the Adventists vegans.31 In these instances, the explanation could be partly linked to the consumption of dairy and milk, which seem to increase the circulating levels of the powerful growth factor IGF-1,* a risk factor for prostate cancer, breast and colon cancer.32
+
+
+THE SEVENTH-DAY ADVENTIST VEGETARIANS
+
+
+With more than 25 million adherents, Seventh-day Adventists live in many parts of the world. In Loma Linda, a town of about 23,000 inhabitants located in San Bernardino County in California, one-third of the residents are members of the Seventh-day Adventist community. Men of this religious community reportedly live an average of 7.3 years longer than other Californians, while Seventh-day Adventist women have an advantage of 4.4 years. Mortality from cardiovascular disease, lung cancer (given the smoking ban imposed by their faith) and colon cancer is much lower, but there is no difference in the risk of developing breast and prostate cancer.33 
+
+
+What is so different about these people? Their faith instructs them to treat the body as a temple. In particular, a Bible passage educates them to prefer plant to animal food. Genesis (1.29) says:
+
+
+
+
+Behold, I have given you every plant yielding seed that is on the face of all the earth, and every tree with seed in its fruit. You shall have them for food.
+
+
+
+
+The result is that about 30 per cent of the Adventists are lacto-ovo vegetarians, 8 per cent vegans, 9 per cent pesco-vegetarians, 6 per cent semi-vegetarian (eat meat three to four times a month) and only 44 per cent are omnivores.
+
+
+A larger study, which followed 73,000 American Adventists over six years, confirmed that compared to omnivores their mortality was lower by 9 per cent in lacto-ovo vegetarians, by 15 per cent in vegans and by 19 per cent in pesco-vegetarians.34 In the same cohort, the risk of developing colon cancer was 6 per cent lower in vegans, 18 per cent in lacto-ovo vegetarians, and 43 per cent in pesco-vegetarians.35
+
+
+It is important to note that nearly half of the Seventh-day Adventists practise 15 minutes or more of physical activity at least three times a week, and no one is drinking alcohol or smoking cigarettes (although some were smokers before entering this congregation). Members of the Seventh-day Adventist Church, finally, are very religious, with a strong sense of attachment to their family and community.
+
+
+To summarise, being a vegetarian in itself does not mean much to one’s health. A vegetarian can decide not to consume meat, but still overindulge in sweets, sweetened beverages, white bread, and many other energy-dense foods loaded with trans fatty acids, vegetable oil and salt, and spend all day in front of the TV in complete solitude, smoking cigarettes and drinking wine, beer and spirits.
+
+
+A recent analysis of the American Adventists found that the mean BMI of their vegans was 24.1 (the upper limit of normal), lacto-ovo-vegetarians and pesco-vegetarians were overweight with a BMI of 26, while semi-vegetarians had a BMI of 27.3 and omnivores 28.3 respectively.36 This demonstrates that most of these people, even vegans, consume far more calories than is optimal for staying healthy.
+
+
+Let’s remember that Okinawan centenarians, when they were young adults, had a BMI of 21, which is considerably lower than the 24 of vegans in this study. Excessive calorie intake, as I will explain, plays a major role in driving all sorts of chronic disease and in accelerating ageing.
+
+
+IS THE HUNTER-GATHERER LIFESTYLE THE ANSWER FOR A LONG AND HEALTHY LIFE?
+
+
+If orthodox vegetarians rank A+ in dietary fervency, ‘Paleo diet’ practitioners follow with an A-. The followers of these paleo diets claim that the transition from the nomadic life of the hunter-gatherers to that of sedentary farmers, with the introduction of cereals in the diet, marked the beginning of the decline of human health. According to their ‘unsupported’ theories, Palaeolithic men were lean, strong and healthy, because they were running all day long to hunt for game or fish, which formed the main part of their diet, complemented by some berries, fruits and roots.
+
+
+This concept was taken to the extreme by a group of individuals living in the US, a few of whom I have studied, who consume only raw meat, unpasteurised milk and cream: they claim to follow the ‘primal diet’. Those who follow this dietary regime try to imitate their ancestor’s hunter-gatherer habits, favouring the consumption of lean meats (which to be honest don’t exist anymore, unless people go hunting all year around), fish, vegetables and some low-glycaemic fruits. Carbohydrates from grains and legumes are strictly prohibited.
+
+
+Did any of these paleo proponents ever ask themselves how long the hunter-gatherers lived? Is there any evidence in recent history of a large group of nonagenarian or centenarians among indigenous people that follow these precepts? Native Americans, such as the famous Sioux or the Blackfeet, were hunters who ate plenty of healthy lean meat of free-ranging bison and venison, lived in pristine environments and did a great deal of physical activity every day. None of these individuals to my knowledge has ever approached 90 years of age, and the same goes for many other tribes of hunters who roamed Australia, Africa and Greenland before the colonisation of the white man took place.
+
+
+On the contrary, as we have already illustrated, the Okinawans and Sardinians, who lived in the same historical period (and therefore had no access to modern medical care and technology), experienced a very high rate of healthy nonagenarian and centenarians. I will explain later why a high animal fat and protein diet, especially if enriched in four essential amino acids (methionine, valine, leucine and isoleucine), is detrimental for health and longevity.
+
+
+DO ELITE ATHLETES HOLD THE KEY TO LONGEVITY?
+
+
+Physicians and scientists have been debating for centuries how important fitness and exercise training are for promoting health and longevity. Accumulating evidence indicates that exercise training is essential for maximising metabolic health and wellbeing, but does not promote exceptional longevity.
+
+
+Data collected from 19,012 Olympic athletes show that though on average they live three years longer than sedentary people, this is not sufficient to allow them to reach centenarian status.37 Most of the Olympians in this large study, born between 1900 and 1904, died aged around 80, despite the fact that they led healthier lives even after the end of their competitive career. An athlete normally does not smoke, follows a controlled diet (high in calories though) and has a good, or even excellent, quality of life.
+
+
+Let’s take, for instance, some of the cyclists who have won the Giro d’Italia or the Tour de France. None of these has ever reached 100 years of age. The famous Gino Bartali, nicknamed ‘the iron man of Tuscany’, died at 85 years, Alfredo Binda at 83, Philippe Thys at 81 and Roger Lapébie at 85. Louison Bobet and Jacques Anquetil, who won three and five Tours de France, died of cancer at 58 and 53 years old, respectively. We must remember that these were special men. Nature has been particularly generous with them.
+
+
+No normal person, even with the hardest training, can compete at the Giro d’Italia or the Tour de France, and least of all win those races. These are unique and rare men, who are born with hearts and lungs made of steel, and iron muscles. However, none of these exceptional human beings, who are part of an elite group of supermen from the genetic and physical point of view, has never approached the life expectancy of the centenarians living in Okinawa or Sardinia.
+
+
+These observations are consistent with a fantastic set of experimental data produced by John Holloszy on the effects of endurance exercise on longevity.38 As illustrated in Figure 2 below, regular endurance exercise in the form of voluntary wheel running increases average lifespan, but not maximal lifespan in rodents.
+
+
+
+
+Figure 2: Calorie restriction, but not endurance exercise, increases maximal lifespan in rodents. The survival curve for sedentary control rats is significantly different from that of runners (P < 0.02), and calorie-restricted sedentary rats (P < 0.0001). The survival curve for runners is also significantly different from that of food-restricted sedentary rats (P < 0.01).39
+
+
+In contrast, animals that had the same body weight as the exercising rats because of dietary restriction (they were eating 30 per cent less food) experienced a big increase in both average and maximal lifespan. This means that exercise improves health, but it does not slow the ageing process per se.
+
+
+John told me, in one of our long afternoon conversations in his office, that when he designed this study, he was not interested in the effects of diet on longevity; he just wanted to prove that exercise had anti-ageing effects. He decided to study calorie restriction because he needed a weight-matched control group that had similar weight to the exercising group. Indeed, rodents love to run on wheels, and thus, over time become super fit and lean. What is interesting about this study is that, despite the exercising rodents having much lower body fat and higher muscle mass and greater insulin sensitivity than calorie-restricted animals, they did not experience an increase in maximal longevity. 
+
+
+Moreover, as I will discuss later, the quantity and quality of the food that we are consuming may even interact in a detrimental way with exercise training. Data show that some elite athletes may be at higher risk of premature death, especially power athletes and overweight professional-football players. A study of 3,850 American-football athletes who died in the last century showed that offensive linemen, who are the heaviest athletes, are more than twice as likely to die before their 50th birthday as their leaner teammates.40
+
+
+Since 1985 the average body weight in US National Football League players has increased by 10 per cent, reaching 112 kg (247 lb); and the body weight of the offensive tackle linemen has increased from 127 kg to 144 kg (280–317 lb). Overweight and obesity, due to excessive calorie and protein intake, as we will see, are major risk factors for premature death and for many of the most common chronic illnesses. Powerlifting professional athletes also have a higher mortality rate, especially those who have taken anabolic drugs.41
+
+
+
+
+* Insulin-like growth factor 1 (IGF-1) is one of the most powerful growth factors. It is similar in molecular structure to insulin and participates in the growth and function of every tissue and organ of our body. Recent studies indicate that IGF-1 play a key role in cancer and ageing. Nutrition affects serum IGF-I concentrations.
+
+=== PAGE 9 ===
+THE PATH TO LONGEVITY
+
+
+
+
+
+# 第3章：健康寿命与衰老机制
+
+
+CHAPTER THREE
+
+HEALTHSPAN AND THE MECHANISMS OF AGEING
+
+
+In the last 20 years, science has made unprecedented and remarkable discoveries about the ageing pathways and processes that extend lifespan and healthspan.
+
+
+It is now important to explain some of the basic mechanisms that our cells use to control the accumulation of damage, or its repair; and how these magnificent signalling pathways interconnect to slow human ageing while extending healthspan. Without understanding these basic principles, it is difficult to appreciate how human health can be manipulated in order to prevent many painful and debilitating disorders.
+
+
+Healthspan is the term for the period of our life during which we are able to live without diseases, free of aches and pains, enabling us to remain independent and ultimately do what we want to do. It is a term I will use often.
+
+
+WHY DO WE AGE?
+
+
+Ageing is a fascinating but complex and dynamic biological process. It is characterised by progressive functional and structural deterioration of multiple cell, tissue and organ systems. As we age, the accumulation of unrepaired damage within our cells – due to the failure of the homeostatic mechanisms to completely protect or remove damage – is the key factor in the progressive decline of physical and cognitive function.1
+
+
+Even in disease-free people, some build-up of damage with advancing age is inevitable. For instance, drying and wrinkling of the skin, thinning and greying of hair, and reductions in bone and muscle mass are universal markers of ageing. Without looking, we can recognise with a touch of our hand the difference between the skin of a newborn and that of an old man. 
+
+
+
+
+Figure 3: Accumulation of metabolic and molecular damage throughout life
+
+
+Ageing is also accompanied by the replacement of normal, elastic tissue with stiffer, scar-like tissue in various organs, including the heart, arteries, lungs, and kidneys. As a consequence, cardiovascular, lung and renal function gradually decrease between the ages of 30 and 60 years, with an accelerated decline after age 70. These age-associated changes result in a reduction of physiological reserves that are not synonymous with illness but with an increased vulnerability to challenges, that may decrease the ability to survive stressful conditions.
+
+
+It’s important to understand that ageing does not itself cause chronic illnesses such as cardiovascular disease, diabetes or cancer. Instead, a persistent exposure to unhealthy lifestyles and other toxic external factors, like poor nutrition, sedentary lifestyle, psychological stress, smoking and pollution, accelerates the deterioration of organs and increases the risk of developing multiple, chronic medical conditions.
+
+
+Typically, people with unhealthy lifestyles start by developing one ailment (the type varies depending on the genetic predisposition), but if they live long enough will more than likely eventually develop other chronic diseases.
+
+
+DEATH IS UNAVOIDABLE, BUT A LIFE OF PROLONGED ILL-HEALTH IS NOT
+
+
+Unquestionably everybody has to die, but death does not need to be painful, agonizing, or premature. Extensive evidence from experimental studies has shown that it is biologically possible to live a very long life without experiencing a cumulative increase in nasty and debilitating diseases. Twenty per cent of human centenarians do not develop any chronic illness before reaching 100.2
+
+
+A friend of mine died at the venerable age of 107 years (one month prior to his 108th birthday) without having suffered from any major malady. Up to the age of 105 years, Arnold was still capable of driving and taking care of himself. A few months before he died, he was hospitalised with a twisted intestinal loop. While that was not the cause of his death (the problem was fixed without surgery), it was perhaps a sign that it was time for him to leave this world peacefully to begin a new journey. Like the sage Vasudeva, the ferryman of the novel Siddhartha by Hermann Hesse, having fully enjoyed and understood the meaning of life, Arnold began deliberately to reduce his nourishment in order to die gently in his sleep.
+
+
+CAN WE PREVENT AGEING?
+
+
+To date, we know of no intervention that can prevent, halt or reverse the ageing process. Nevertheless, over the past few decades we have discovered that we can slow the accumulation of damage and drastically increase healthspan. We have seen this across the animal kingdom: from worms and flies to mice; and also now in humans, as reported in a highly cited paper we have published in the journal Science.3
+
+
+The most studied and reproducible intervention known to increase healthspan and lifespan is dietary restriction with optimal intake of vitamins and minerals. That means eating less but selecting high-quality nutritious food. Other dietary interventions that have been shown to stave off the onset of many of the diseases associated with ageing are intermittent fasting and protein and methionine-restriction (reduction of amino acids found in high concentration in animal food products), which are selective forms of dietary restriction.4
+
+
+More recent data, collected from genetic and pharmacological studies, have confirmed that nutrition is key in slowing the accumulation of damage. Experiments in rodents, which like humans are mammals, have shown that their healthspan and lifespan can be drastically extended by inhibiting some key nutrient-sensing genes and proteins within their cells.5 These nutrient-detectors include molecules that sense how much energy and protein are available for growth and reproduction. For example, restricting calorie or protein intake in mice or introducing mutations in nutrient-sensing pathways can extend lifespans by as much as 50 per cent.
+
+
+These scientific discoveries are fantastic, because for the first time in human history we understand that ageing is not a ‘wear and tear’, but a highly regulated process, subject to manipulation by metabolic pathways that have been conserved during evolution. Changing a single gene within these nutrient-sensing pathways can extend lifespan dramatically, causing an animal to age normally, but just much more slowly.
+
+
+IS AGEING INEXTRICABLY LINKED WITH DISEASE?
+
+
+The main and striking result of these sophisticated scientific studies is that ageing and chronic diseases are not inextricably linked. Approximately 30 per cent of dietary-restricted rodents die at a very old age without any identifiable sign of disease.6 Similarly, 50 per cent of mice in which we have deleted the growth hormone (GH) receptor gene, (and that as a consequence have low blood IGF-1 levels), die very old without any evidence of organ disease severe enough to be recorded as a probable cause of death.7,8,9 They simply die of old age; probably the heart stops beating. No suffering, no pain, no medications.
+
+
+Many of the diet-restricted rodents and other long-lived mutant rats or mice look like 40-year-olds when they are actually 90 or even older (in human terms). These observations are simply breathtaking!
+
+
+
+
+
+INHIBITION OF NUTRIENT-SENSING AND INFLAMMATORY PATHWAYS PROTECTS AGAINST DAMAGE 
+
+
+For the scientifically minded, the best understood of these nutrient-sensing signalling pathways is the insulin/IGF-1/mTOR pathway. When food intake is reduced, levels of circulating insulin and bioavailable IGF-1 – both important growth factors – are also reduced. As a result, there is less binding to the insulin and IGF-1 receptors (present in all the cells of our body) and reduced activation of the insulin/IGF-1/mTOR signalling pathway. This leads to the activation of a key pro-longevity factor called FOXO.10 Many remarkable things happen when activated FOXO binds to a specific site of our DNA. Among them are that it:
+
+
+• activates the production of enzymes (e.g. SOD2 and catalase) that protect cells from oxidative stress
+
+
+• inhibits genes and proteins that control cell proliferation. Less cell proliferation equals fewer random DNA mutations, which translates into less risk of cancer and accumulation of senescent cells. The latter are cells that have stopped dividing but remain alive in tissues where they can act like disease-causing bad apples
+
+
+• triggers genes and proteins (e.g. DDB1) that increase DNA repair mechanisms, which mend the many accidental lesions that occur continually in DNA during cell division
+
+
+• activates apoptosis, the cleansing suicide and renewal of cells in which DNA damage cannot be repaired, to avoid passing on the faulty DNA
+
+
+• up-regulates genes and proteins that enhance autophagy, a key mechanism to remove garbage within cells, including dysfunctional and toxic proteins and organelles.
+
+
+In summary, our cells become healthier, younger and more efficient in preventing and removing the accumulation of damage. See Figure 4 below.
+
+
+
+
+
+
+Figure 4: Effects of nutrition and exercise on cellular damage. This simplified model shows the effects of dietary restriction and endurance exercise on the insulin/IGF-1/FOXO pathway that protects against the accumulation of molecular damage.
+
+
+
+
+
+Of course, the insulin/IGF pathway is a crucial one, but there are other signalling pathways controlled by other nutrients, for instance, the quantity and quality of protein we ingest, which interact and potentiate its anti-ageing effects. Some of these are essential to improve stress resistance or reduce inflammation that is another key factor in promoting health and longevity. All major medical conditions, including cardiovascular disease, stroke, diabetes, cancer, dementia, arthritis, and chronic liver and kidney disease, involve chronic inflammation and the activation of the immune system in the affected tissues.11
+
+
+We will see that other lifestyle choices, including exercise, cognitive training, deep sleep and meditation, can contribute to preventing the accumulation of damage and influence the progression of multiple chronic conditions too.12
+
+
+
+
+WHY DO PEOPLE DEVELOP CHRONIC DISEASES NOT LINKED TO AGEING ITSELF?
+
+
+Modern medicine focuses on diagnosing and treating chronic diseases one at a time, mainly with drugs and surgery. We are forced to treat many of the most common chronic diseases in this way because we usually intervene after major damage has already occurred.
+
+
+I use the following analogy to explain this important concept to medical students. In most cars, the timing belt, which is critical for all the internal parts of the engine to be in sync, must be replaced between 70,000 and 100,000 kilometres. If we fail to do so, the rubber belt breaks, the car stops working and we have to call a tow truck. If we are lucky, we will only need to replace a few engine valves, but in other cases the mechanic will have to partially or totally rebuild the engine. Yet simply by taking proper care of the car, we could have avoided an expensive, time-consuming operation. Unfortunately, this is how our ‘sick-care’ medical system works.
+
+
+CHRONIC ILLNESSES HAVE COMMON CAUSES
+
+
+Common, modiﬁable metabolic and molecular factors underlie the major chronic diseases. These factors explain the great majority of deaths for age-related illnesses at all ages, in females and males in every part of the world. As I have said, our medical system specialises in trying to fix maladies after they have occurred. The problem with this approach is that many age-associated chronic diseases begin early in life and progress over decades of unhealthy lifestyles. This triggers a wide range of physiologic, metabolic and molecular alterations that deeply influence the onset and progression of many medical conditions.13
+
+
+The chart in Figure 5 shows the interaction of many unhealthy lifestyles with chronic disease.
+
+
+
+
+
+Figure 5: Unhealthy lifestyles and disease risk. The unhealthy lifestyle effectors, including excessive calorie intake, poor diets, sedentary lifestyle, mental stress, and smoking, modulate important metabolic and hormonal factors associated with the development of the most common chronic illnesses. Key: SHBG, sex hormone-binding globulin; IGFBP1, insulin-like growth factor-binding protein 1; NAFLD, nonalcoholic fatty liver disease.14
+
+
+If we shift our focus from treatment of age-associated chronic illnesses to a general umbrella of lifestyle illnesses sharing a common metabolic and molecular cause, we can then begin to prevent the incremental build-up of molecular damage leading to these diseases.
+
+
+WHY WE NEED TO FOCUS FIRST ON A BETTER LIFESTYLE
+
+
+Take cardiovascular disease, for example, the leading cause of death in Western countries and now sadly also in developing ones. It takes several decades of unhealthy eating habits to develop a clinically significant build-up of a plaque in the coronary arteries, which supply oxygen and nutrients to the beating heart. Many years of high blood cholesterol and glucose, elevated blood pressure, and chronic inflammation, among other factors, are necessary before people have a heart attack or a stroke.15
+
+
+Prescribing a statin – a cholesterol-lowering medicine – or an antihypertensive drug to a 50- or 60-year old man, who has already developed significant plaque, will reduce but not reset the risk of sudden cardiac death, heart failure or stroke. These medications can slow the progression of atherosclerotic lesions, but cannot restore the health of the arteries and heart.
+
+
+Shockingly, in autopsy studies, coronary artery atherosclerotic lesions were found in three-quarters of people aged 15 to 30 years who ate a typical Western diet, and in 20 per cent of them there was a 50 per cent blockage of one or more coronary arteries. The first studies were carried out on young soldiers who died during the Korean War in 1950–53, but the results have been confirmed in road accident victims.16
+
+
+THE FRAMINGHAM HEART STUDY
+
+
+A long-term cardiovascular study of residents living in the small city of Framingham in Massachusetts, has shown that men and women with optimally low cardiovascular risk factors at 50 years of age have a very low lifetime risk of developing a heart attack and a remarkably longer survival.
+
+
+• Those who had optimal levels of cholesterol, blood pressure, and glucose, a healthy body weight and were not smokers experienced a lifetime risk of cardiovascular disease of only 5 per cent.
+
+
+• Having abnormal levels of one single risk factor increased the risk to 50 per cent.
+
+
+• In men with two or more major risk factors the probability of developing a heart attack jumped to 69 per cent.
+
+
+On average, individuals with optimally low risk factors lived more than 11 years
+longer than those with two or more abnormal risk factors.17 Yes, 11 years! Not just a few months or a couple of years, as some detractors believe.
+
+
+Unfortunately, in the Framingham study, only 4.5 per cent of women and 3.2 per cent of men had optimally low risk factors. As I will explain in this book, nutrition and exercise training have a powerful effect in optimising all these cardiometabolic risk factors.
+
+
+
+
+DO YOU HAVE OPTIMAL CARDIOMETABOLIC FACTORS?
+
+
+For your heart health, the optimal measurements should be:
+
+
+• LDL or bad cholesterol levels of approximately 50 to 70 mg/dl (1.3-1.8 mmol/L)18
+
+
+• fasting glucose levels less than 85 mg/dl (<4.7 mmol/L)19
+
+
+• blood pressure below 120/80 mmHg 20
+
+
+• serum C-reactive protein (a systemic marker of inflammation) below 0.7 mg/L (6.6 nmol/L) 21
+
+
+When is the last time your doctor measured these markers?
+
+
+
+
+HOW CANCER DEVELOPS
+
+
+Cancer and ageing are two sides of the same coin; the metabolic and molecular mechanisms that protect against cancer are also extremely important in slowing ageing and extending healthspan and lifespan. What is underappreciated is that the metabolic alterations leading to high blood glucose, high blood pressure and low-grade chronic inflammation have a great deal in common with many other highly prevalent chronic illnesses, including cancer, the second-leading cause of death in Western countries. It is well known that overweight people have a higher risk of developing chronic illnesses. What is less known is that being overweight, especially around the abdomen, causes a long list of hormonal and immune alterations that promote tumour growth.22 
+
+
+There are exceptions, but developing a clinically detectable cancer usually takes many decades. Before a normal cell can become a malignant tumour, hundreds of mutations must accumulate in the DNA, some of which must hit genes that instruct the cell to multiply chaotically. Genes that promote uncontrolled cell proliferation must be activated, while those that trigger the suicide of irreversible mutated cells must be turned off.23 For most tumours this process takes 30 to 40 years. This is why the risk of getting cancer increases exponentially with age.24 The older we become, the higher the risk that we accumulate a sufficient number of DNA mutations to generate an aggressive tumour. This is why we must act to avoid the build-up of DNA replication errors.
+
+
+The causes of mutations reside in our environment and include viruses, chemicals, radiation, carcinogens in food and the air, and excessive free radical levels formed during metabolic processes; for example, when our cells burn glucose and fatty acids to generate energy. Other factors such as insulin and IGF-1 promote cancer development not because they cause DNA mutations, but because they inhibit DNA repair and antioxidant cellular mechanisms, stimulate cell proliferation, and prevent the suicide of irreversible mutated cells.25
+
+
+In the mammary gland, for example, in situ tumours typically take six to ten years to generate an invasive tumour, and often do not progress at all; they remain silent for decades, or may even resolve spontaneously without treatment. The same goes for lung, colon, endometrial and prostate cancer. In the prostate it is common that even an invasive tumour may remain silent for decades without symptoms and without becoming deadly.
+
+
+Sometimes, however, these cancers become aggressive, and start to invade lymphatic or blood vessels, from where the malignant cells disseminate to distant organs. This is, the well-known metastasis, which accounts for up to 95 per cent of cancer-related deaths.26
+
+
+We still don’t know why metastasis sometimes happens and other times does not. There are more and more indications that our lifestyle affects the evolution of cancer in all its phases, with food, exercise, and mental stress being important factors.
+
+
+A malignant cell, or even a tumour in the initial phase, will develop into an invasive form more easily if it finds a permissive environment, a ‘fertile soil’ in which the seeds (mutations) can germinate.27 The accumulation of mutations is undoubtedly essential to cancer initiation; however, it does not appear to be sufficient for the progression of most common tumours, such as breast, colon, prostate and endometrial cancer. Although the seeds may be plentiful, they only grow if the ‘soil’ contains:
+
+
+• available metabolic substrates (glucose and certain amino acids) to feed the hungry tumour cells
+
+
+• hormones (insulin, testosterone, oestrogens, leptin), growth factors (IGF-1, TGF beta, PDFG) and inflammatory cytokines that promote cell proliferation and cancer growth
+
+
+• partial suppression of immune cells that can recognise and kill tumour cells.
+
+
+EXCESS BODY FAT AND CANCER RISK
+
+
+If we eat more than we need, the extra calories are deposited in our fat cells, which become bigger and bigger. These large fat cells (adipocytes) produce a number of hormones, called adipokines, which cause inflammation and insulin resistance. Insulin resistance is a condition in which our cells become resistant to the signal that the hormone insulin is trying to convey, which is to move glucose from the bloodstream into our cells (to avoid high blood glucose levels and development of type 2 diabetes).
+
+
+To overcome insulin resistance, the beta-cells of the pancreas produce more and more insulin. In fact, the amount of fat in our body generally correlates very well with blood insulin concentrations. The problem is that insulin is a powerful anabolic hormone that has been associated with an increased risk of developing breast, colon, pancreatic and endometrial cancers, among others.28
+
+
+Several mechanisms are responsible for the pro-cancer effects of high insulin levels:
+
+
+• High insulin levels promote cell proliferation, inhibit DNA repair and antioxidant pathways, especially in precancerous cells that express more insulin receptors than normal cells;29
+
+
+• Hyperinsulinemia increases the bioavailability of testosterone, oestradiol and IGF-1, which are powerful growth factors that promote cancer growth as well; 30,31,32
+
+
+Recent data suggest that obesity also promotes chronic inflammation and impairs the capacity of specialised immune cells, natural killer cells and T cytotoxic lymphocytes, to recognise and kill malignant cells.33 Finally, other factors that cannot be predicted from single-effect responses, like protective phytochemicals, toxic molecules in food and the environment, and gut microbial communities, impinge in combination on this abnormal metabolic profile to modulate tumour initiation and progression.
+
+=== PAGE 10 ===
+THE PATH TO LONGEVITY
+
+=== PAGE 11 ===
+THE PATH TO LONGEVITY
+
+
+
+
+

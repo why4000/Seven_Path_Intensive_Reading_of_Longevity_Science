@@ -1,0 +1,507 @@
+{
+  "batch": {
+    "title": "长寿科学七路精读 · 20261223",
+    "slug": "20261223-健康长寿科学七路精读",
+    "date": "2026-12-23",
+    "lede": "三本 Luigi Fontana 的长寿主题书：英文原著、配套实操手册、中文译本。每本书按六条产线生产，并额外用 chaiAI 的 RIA 便签法把书里的方法转成可调用技能。"
+  },
+  "books": [
+    {
+      "id": "book_01_PathToLongevity",
+      "title": "The Path to Longevity",
+      "author": "Luigi Fontana",
+      "translator": "",
+      "type": "practical",
+      "pages": 0,
+      "summary": [
+        "英文原著，2020 年出版，10 个阅读单元覆盖 26 章 + 附录。",
+        "主线：把「健康寿命」拆成可测量、可干预的四条线——饮食质量、热量与进食节奏、运动剂量、心态与环境。",
+        "作者的判断：多数慢性病的共同上游是长期过量进食与久坐，而不是单一营养素。"
+      ],
+      "hub": "book_01_PathToLongevity/index.html",
+      "reading_page": "book_01_PathToLongevity/精读.html",
+      "chai_index": "book_01_PathToLongevity/chaiAI/index.html",
+      "routes": [
+        {
+          "code": "R1",
+          "name": "分章阅读",
+          "desc": "逐章详细精读，六段骨架 + 锚点 + 术语表",
+          "status": "done",
+          "score": 8.6,
+          "page": "book_01_PathToLongevity/精读.html"
+        },
+        {
+          "code": "R2",
+          "name": "Adler 分析",
+          "desc": "检视判断、四层次分析、四类合法批判",
+          "status": "done",
+          "score": 8.3,
+          "page": "book_01_PathToLongevity/adler/analysis.html"
+        },
+        {
+          "code": "R3",
+          "name": "交互学习",
+          "desc": "单文件交互页，可点可探索，带出处开关",
+          "status": "done",
+          "score": 8.0,
+          "page": "book_01_PathToLongevity/interact/longevity-path-diet.html"
+        },
+        {
+          "code": "R4",
+          "name": "Epiplexity 拆书",
+          "desc": "三轮压缩 + 餐巾纸公式与 ASCII 图",
+          "status": "done",
+          "score": 8.2,
+          "page": "book_01_PathToLongevity/xray/xray-report.html"
+        },
+        {
+          "code": "R5",
+          "name": "三生蒸馏",
+          "desc": "5 Tab 浏览型蒸馏页 + distill.json",
+          "status": "done",
+          "score": 8.4,
+          "page": "book_01_PathToLongevity/distill/path-to-longevity.html"
+        },
+        {
+          "code": "R6",
+          "name": "多视角阅读",
+          "desc": "30 张视角卡 / 100 角度扫描",
+          "status": "done",
+          "score": 8.1,
+          "page": "book_01_PathToLongevity/perspectives/index.html"
+        }
+      ],
+      "skills": [
+        {
+          "name": "腰围优先：先量肚子再谈体重",
+          "tagline": "把腰围设为首要指标，用 8—10% 体重下降作为中期剂量，用增重史判断风险。",
+          "path": "book_01_PathToLongevity/chaiAI/skills/waist-before-weight/SKILL.md",
+          "tags": [
+            "第4章",
+            "想减重、体检 BMI 正常但腹部有肉、体重反复波动"
+          ]
+        },
+        {
+          "name": "腹八分：在饱之前停筷",
+          "tagline": "用八分饱与减慢进食速度制造约 20% 的隐性热量削减，不依赖计数。",
+          "path": "book_01_PathToLongevity/chaiAI/skills/hara-hachi-bu/SKILL.md",
+          "tags": [
+            "第5章",
+            "不愿称食物、外食多、吃到撑才停"
+          ]
+        },
+        {
+          "name": "蔬菜禁食日：每周两次的非淀粉蔬菜日",
+          "tagline": "每周 2—3 次只吃非淀粉蔬菜加一汤匙橄榄油，禁食日排除谷物、水果与动物蛋白。",
+          "path": "book_01_PathToLongevity/chaiAI/skills/vegetable-fast-day/SKILL.md",
+          "tags": [
+            "第5章",
+            "体重停滞、腰围不降、想强化胰岛素敏感性"
+          ]
+        },
+        {
+          "name": "16:8 进食窗口（10 小时起步）",
+          "tagline": "作者的最小版本是 16:8（如 7:00—14:00）；本技能把起点放宽到 10 小时窗口，稳定后再收窄。",
+          "path": "book_01_PathToLongevity/chaiAI/skills/eating-window-10h/SKILL.md",
+          "tags": [
+            "第5章",
+            "晚间零食多、夜宵习惯、睡眠质量差"
+          ]
+        },
+        {
+          "name": "单餐 30 克：蛋白重质不重量",
+          "tagline": "按 0.83 g/kg 定量、单餐不超过约 30 g，来源以豆类与全谷物互补为主。",
+          "path": "book_01_PathToLongevity/chaiAI/skills/protein-30g-plate/SKILL.md",
+          "tags": [
+            "第7章",
+            "吃蛋白粉、追求高蛋白、训练后猛补"
+          ]
+        },
+        {
+          "name": "抗阻隔天：骨与肌的最低剂量",
+          "tagline": "每周 2—3 次、间隔 48 小时，用 40—60% 强度做 12—16 次的自重或器械循环。",
+          "path": "book_01_PathToLongevity/chaiAI/skills/resistance-48h/SKILL.md",
+          "tags": [
+            "第14章",
+            "只做有氧、久坐腰背痛、担心骨质疏松"
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "index": 1,
+          "title": "序言与第1章 你准备好享受人生了吗",
+          "page": "book_01_PathToLongevity/chapters/ch01.html"
+        },
+        {
+          "index": 2,
+          "title": "第2章 健康的百岁老人",
+          "page": "book_01_PathToLongevity/chapters/ch02.html"
+        },
+        {
+          "index": 3,
+          "title": "第3章 健康寿命与衰老机制",
+          "page": "book_01_PathToLongevity/chapters/ch03.html"
+        },
+        {
+          "index": 4,
+          "title": "第4章 健康营养的科学",
+          "page": "book_01_PathToLongevity/chapters/ch04.html"
+        },
+        {
+          "index": 5,
+          "title": "第5章 热量限制与禁食的长寿效应",
+          "page": "book_01_PathToLongevity/chapters/ch05.html"
+        },
+        {
+          "index": 6,
+          "title": "第6—7章 健康的孩子 / 饮食质量",
+          "page": "book_01_PathToLongevity/chapters/ch06.html"
+        },
+        {
+          "index": 7,
+          "title": "第8—10章 地中海饮食 → 现代长寿饮食 → 应限制的食物",
+          "page": "book_01_PathToLongevity/chapters/ch07.html"
+        },
+        {
+          "index": 8,
+          "title": "第11—16章 运动作为日常药物",
+          "page": "book_01_PathToLongevity/chapters/ch08.html"
+        },
+        {
+          "index": 9,
+          "title": "第17—20章 预防、筛查、大脑与睡眠",
+          "page": "book_01_PathToLongevity/chapters/ch09.html"
+        },
+        {
+          "index": 10,
+          "title": "第21—26章与附录 正念、幸福、环境与结语",
+          "page": "book_01_PathToLongevity/chapters/ch10.html"
+        }
+      ],
+      "chapter_count": 10
+    },
+    {
+      "id": "book_02_LongevityPlan",
+      "title": "Manual of Healthy Longevity & Wellbeing",
+      "author": "Luigi Fontana",
+      "translator": "",
+      "type": "practical",
+      "pages": 226,
+      "summary": [
+        "三步计划是接力不是并列：营养降风险，运动提储备，福祉决定前两者能否长期维持。",
+        "所有指标都可测：BMI 18.5–25、腰围男 <94cm／女 <80cm、10% 体重目标用 6–12 个月。",
+        "新食物金字塔是频率工具：每天植物性食物，每周 2–3 次鱼，肉与甜食仅偶尔。",
+        "运动剂量两句话：每周 150–300 分钟中等有氧，加每周两次覆盖全身的抗阻训练。",
+        "第三步步幅最小但最难：7–8 小时睡眠、五条助眠杠杆、每天 5–15 分钟深腹式呼吸。"
+      ],
+      "hub": "book_02_LongevityPlan/index.html",
+      "reading_page": "book_02_LongevityPlan/精读.html",
+      "chai_index": "book_02_LongevityPlan/chaiAI/index.html",
+      "routes": [
+        {
+          "code": "R1",
+          "name": "分章阅读",
+          "desc": "逐章详细精读，六段骨架 + 锚点 + 术语表",
+          "status": "done",
+          "score": 8.5,
+          "page": "book_02_LongevityPlan/精读.html"
+        },
+        {
+          "code": "R2",
+          "name": "Adler 分析",
+          "desc": "检视判断、四层次分析、四类合法批判",
+          "status": "done",
+          "score": 8.2,
+          "page": "book_02_LongevityPlan/adler/analysis.html"
+        },
+        {
+          "code": "R3",
+          "name": "交互学习",
+          "desc": "单文件交互页，可点可探索，带出处开关",
+          "status": "done",
+          "score": 8.1,
+          "page": "book_02_LongevityPlan/interact/longevity-plan-threestep.html"
+        },
+        {
+          "code": "R4",
+          "name": "Epiplexity 拆书",
+          "desc": "三轮压缩 + 餐巾纸公式与 ASCII 图",
+          "status": "done",
+          "score": 8.0,
+          "page": "book_02_LongevityPlan/xray/xray-report.html"
+        },
+        {
+          "code": "R5",
+          "name": "三生蒸馏",
+          "desc": "5 Tab 浏览型蒸馏页 + distill.json",
+          "status": "done",
+          "score": 8.3,
+          "page": "book_02_LongevityPlan/distill/longevity-plan.html"
+        },
+        {
+          "code": "R6",
+          "name": "多视角阅读",
+          "desc": "30 张视角卡 / 100 角度扫描",
+          "status": "done",
+          "score": 8.1,
+          "page": "book_02_LongevityPlan/perspectives/index.html"
+        }
+      ],
+      "skills": [
+        {
+          "name": "10% 体重目标分 6–12 个月",
+          "tagline": "以现体重 10% 为目标，6–12 个月达成，维持 6 个月再设下一个目标",
+          "path": "book_02_LongevityPlan/chaiAI/skills/ten-percent-weight-goal/SKILL.md",
+          "tags": [
+            "",
+            ""
+          ]
+        },
+        {
+          "name": "取消零食位，只留进食窗口",
+          "tagline": "把零食从日程删除；用 16:8（7:00–15:00）或 5:2 重新分配进食时间",
+          "path": "book_02_LongevityPlan/chaiAI/skills/no-snack-eating-window/SKILL.md",
+          "tags": [
+            "",
+            ""
+          ]
+        },
+        {
+          "name": "盐每天约半茶匙，碘另外补",
+          "tagline": "每天半茶匙碘盐（烹饪与调味合计），碘靠干海藻、海产或少量乳制品补",
+          "path": "book_02_LongevityPlan/chaiAI/skills/salt-half-teaspoon/SKILL.md",
+          "tags": [
+            "",
+            ""
+          ]
+        },
+        {
+          "name": "红肉每周 350–500 克，买前过三问",
+          "tagline": "红肉合计每周 350–500g（约一块中等菲力），加工肉清零，买前自问三句",
+          "path": "book_02_LongevityPlan/chaiAI/skills/red-meat-weekly-cap/SKILL.md",
+          "tags": [
+            "",
+            ""
+          ]
+        },
+        {
+          "name": "抗阻训练每 8 周进阶一档",
+          "tagline": "24 周分三段：12–15 次（前 8 周）→10–12 次→10–12 次，动作同步变难；每周 2 次、间隔 48 小时",
+          "path": "book_02_LongevityPlan/chaiAI/skills/strength-8week-progression/SKILL.md",
+          "tags": [
+            "",
+            ""
+          ]
+        },
+        {
+          "name": "有氧三阶段：适应、提高、维持",
+          "tagline": "4–6 周适应（隔天 15–20 分钟）→4–5 月提高（每 2–3 周加一项）→6 月维持（150–300 分钟/周）",
+          "path": "book_02_LongevityPlan/chaiAI/skills/aerobic-three-stage-dose/SKILL.md",
+          "tags": [
+            "",
+            ""
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "index": 1,
+          "title": "导言 + 第一步营养：超越减重",
+          "page": "book_02_LongevityPlan/chapters/ch01.html"
+        },
+        {
+          "index": 2,
+          "title": "现代长寿饮食：质量优先与食物选择",
+          "page": "book_02_LongevityPlan/chapters/ch02.html"
+        },
+        {
+          "index": 3,
+          "title": "长寿食谱：可复制的日常做法",
+          "page": "book_02_LongevityPlan/chapters/ch03.html"
+        },
+        {
+          "index": 4,
+          "title": "第二步运动：为什么运动是药 + 有氧 + 体能",
+          "page": "book_02_LongevityPlan/chapters/ch04.html"
+        },
+        {
+          "index": 5,
+          "title": "力量训练：从入门到进阶的 24 周",
+          "page": "book_02_LongevityPlan/chapters/ch05.html"
+        },
+        {
+          "index": 6,
+          "title": "平衡、体态与东西方练习 + 呼吸",
+          "page": "book_02_LongevityPlan/chapters/ch06.html"
+        },
+        {
+          "index": 7,
+          "title": "第三步福祉：休息与睡眠",
+          "page": "book_02_LongevityPlan/chapters/ch07.html"
+        },
+        {
+          "index": 8,
+          "title": "正念、幸福与一步一个脚印",
+          "page": "book_02_LongevityPlan/chapters/ch08.html"
+        }
+      ],
+      "chapter_count": 8
+    },
+    {
+      "id": "book_03_ChangshouDeHuofa",
+      "title": "长寿的活法",
+      "author": "路易杰·冯塔纳（Luigi Fontana）",
+      "translator": "吕燕妮、索析",
+      "type": "practical",
+      "pages": 285,
+      "summary": [
+        "江苏凤凰科学技术出版社出版的中译本，7 部分 26 章 + 附录，印刷页码 002–261。",
+        "原件为扫描版 PDF，无文字层：本批次只核对到目录与一张样张（p.025），正文内容据英文原著同章重述。",
+        "因此本书所有页面都标注了证据限制，R2 评分相应下调。"
+      ],
+      "hub": "book_03_ChangshouDeHuofa/index.html",
+      "reading_page": "book_03_ChangshouDeHuofa/精读.html",
+      "chai_index": "book_03_ChangshouDeHuofa/chaiAI/index.html",
+      "routes": [
+        {
+          "code": "R1",
+          "name": "分章阅读",
+          "desc": "逐章详细精读，六段骨架 + 锚点 + 术语表",
+          "status": "done",
+          "score": 8.2,
+          "page": "book_03_ChangshouDeHuofa/精读.html"
+        },
+        {
+          "code": "R2",
+          "name": "Adler 分析",
+          "desc": "检视判断、四层次分析、四类合法批判",
+          "status": "done",
+          "score": 7.8,
+          "page": "book_03_ChangshouDeHuofa/adler/analysis.html"
+        },
+        {
+          "code": "R3",
+          "name": "交互学习",
+          "desc": "单文件交互页，可点可探索，带出处开关",
+          "status": "done",
+          "score": 7.8,
+          "page": "book_03_ChangshouDeHuofa/interact/changshou-huofa.html"
+        },
+        {
+          "code": "R4",
+          "name": "Epiplexity 拆书",
+          "desc": "三轮压缩 + 餐巾纸公式与 ASCII 图",
+          "status": "done",
+          "score": 7.9,
+          "page": "book_03_ChangshouDeHuofa/xray/xray-report.html"
+        },
+        {
+          "code": "R5",
+          "name": "三生蒸馏",
+          "desc": "5 Tab 浏览型蒸馏页 + distill.json",
+          "status": "done",
+          "score": 8.0,
+          "page": "book_03_ChangshouDeHuofa/distill/changshou-de-huofa.html"
+        },
+        {
+          "code": "R6",
+          "name": "多视角阅读",
+          "desc": "30 张视角卡 / 100 角度扫描",
+          "status": "done",
+          "score": 7.9,
+          "page": "book_03_ChangshouDeHuofa/perspectives/index.html"
+        }
+      ],
+      "skills": [
+        {
+          "name": "蔬菜禁食",
+          "tagline": "每周两三次只吃非淀粉类蔬菜加一汤匙橄榄油，日摄入不超过约 500 千卡，等效每周约 20%–23% 能量缺口。",
+          "path": "book_03_ChangshouDeHuofa/chaiAI/index.html",
+          "tags": [
+            "第5章",
+            "想减重但不想算热量 / 想尝试间歇禁食 / 体检指标刚越线"
+          ]
+        },
+        {
+          "name": "腰围优先于体重",
+          "tagline": "先量腰围再谈体重：BMI 无法区分脂肪与肌肉，内脏脂肪才是风险的来源。",
+          "path": "book_03_ChangshouDeHuofa/chaiAI/index.html",
+          "tags": [
+            "第4章",
+            "体重正常但肚子大 / 想判断自己算不算胖 / 减重前先定指标"
+          ]
+        },
+        {
+          "name": "限时进食窗口",
+          "tagline": "把进食压到 8–10 小时窗口，优先前移晚餐而不是砍掉早餐；窗口内仍要讲究质量。",
+          "path": "book_03_ChangshouDeHuofa/chaiAI/index.html",
+          "tags": [
+            "第5章",
+            "早餐不吃、晚饭很晚 / 想试 16:8 / 白天注意力差"
+          ]
+        },
+        {
+          "name": "蛋白质量判定",
+          "tagline": "总量约 0.8–1.0 克/公斤/日、单餐不超过约 30 克，并优先植物来源；增肌靠抗阻不靠蛋白粉。",
+          "path": "book_03_ChangshouDeHuofa/chaiAI/index.html",
+          "tags": [
+            "第7章",
+            "在补蛋白粉 / 想增肌 / 纠结要不要多吃肉"
+          ]
+        },
+        {
+          "name": "家庭抗阻十五分钟",
+          "tagline": "每周两三次、每次 15 分钟的七个自重动作，覆盖全部大肌群并给骨骼加载。",
+          "path": "book_03_ChangshouDeHuofa/chaiAI/index.html",
+          "tags": [
+            "第14章",
+            "没时间去健身房 / 只做有氧 / 上楼越来越吃力"
+          ]
+        },
+        {
+          "name": "超加工清场",
+          "tagline": "按「是否工业配方组装」判定，清空家中超加工食品并用最低加工食物替换。",
+          "path": "book_03_ChangshouDeHuofa/chaiAI/index.html",
+          "tags": [
+            "第10章",
+            "想少吃但不知道从哪下手 / 家里零食很多 / 包装上写着低脂无糖"
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "index": 1,
+          "title": "译本核对：版权页、目录与全书结构",
+          "page": "book_03_ChangshouDeHuofa/chapters/ch01.html"
+        },
+        {
+          "index": 2,
+          "title": "第一部分 如何在长寿时代美好地生活（第1—3章）",
+          "page": "book_03_ChangshouDeHuofa/chapters/ch02.html"
+        },
+        {
+          "index": 3,
+          "title": "第二部分 科学滋养你的身体（第4—7章）",
+          "page": "book_03_ChangshouDeHuofa/chapters/ch03.html"
+        },
+        {
+          "index": 4,
+          "title": "第三部分 那些流行的饮食法（第8—10章）",
+          "page": "book_03_ChangshouDeHuofa/chapters/ch04.html"
+        },
+        {
+          "index": 5,
+          "title": "第四部分 锻炼是日常良药（第11—16章）",
+          "page": "book_03_ChangshouDeHuofa/chapters/ch05.html"
+        },
+        {
+          "index": 6,
+          "title": "第五至七部分与附录（第17—26章）",
+          "page": "book_03_ChangshouDeHuofa/chapters/ch06.html"
+        }
+      ],
+      "chapter_count": 6
+    }
+  ]
+}

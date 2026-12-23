@@ -1,0 +1,1382 @@
+【说明】本文件是英文原著对应章节的拼接，用于中译本（扫描版、无文字层）的对照写作。
+中文页码以译本目录为准（第1章 p.002 / 第2章 p.007 / 第3章 p.019 / 第4章 p.030 / 第5章 p.041 / 第6章 p.054 / 第7章 p.064 / 第8章 p.082 / 第9章 p.091 / 第10章 p.135 / 第11章 p.148 / 第12章 p.152 / 第13章 p.159 / 第14章 p.168 / 第15章 p.175 / 第16章 p.180 / 第17章 p.190 / 第18章 p.198 / 第19章 p.206 / 第20章 p.214 / 第21章 p.222 / 第22章 p.233 / 第23章 p.250 / 第24章 p.252 / 第25章 p.256 / 第26章 p.259 / 附录 p.261）。
+
+# 第4章：健康营养的科学
+
+
+CHAPTER FOUR
+
+THE SCIENCE OF HEALTHY NUTRITION
+
+
+The power of nutrition for preventing chronic diseases and maximising health has been known since antiquity. Hippocrates of Kos (circa 460–370 BCE), the father of modern medicine, wrote in his book, Aphorisms:
+
+
+
+
+When more food than is proper has been taken, it occasions disease. We must consider, also, in which cases food is to be given once or twice a day, and in greater or smaller quantities, and at intervals. Something must be conceded to habit, to season, to country and to age. ... Growing bodies have the most innate heat; they therefore require the most food, for otherwise their bodies are wasted. In old persons the heat is feeble, and therefore they require little fuel, as it were, to the flame, for it would be extinguished by much.1
+
+
+
+
+Sun Simiao (581–682 BCE), the most famous clinician of the Tang dynasty wrote in his treatise Qian Jin Yao Fang (Prescriptions Worth a Thousand in Gold for Every Emergency)2 that both the young and the elderly should regularly consume ‘natural and delicate foods like grains, legumes, vegetables and fruits’. He believed that ‘vegetables should be consumed at each meal’, whereas ‘meat, fatty foods and refined flours should instead be limited to the minimum necessary’.
+
+
+Su Shi (1037–1101 BCE), a famous physician of the Chinese Song dynasty, wrote in his treatise that to stay healthy we should eat only when hungry and stop taking food well before being completely full.3
+
+
+The importance of the quantity and quality of the food we consume every day has finally returned to prominence in modern medicine. Solid scientific data indicate that to live a long and healthy life we need to prevent the accumulation of belly fat. How? Well, by performing regular exercise, but most importantly by reducing the intake of foods high in empty calories, fat and animal proteins (that are rich in sulphur and branched-chain amino acids).4 
+
+
+It is of paramount importance that we also eat far more of a wide variety of minimally processed, fibre-rich foods, such as vegetables, beans, whole grains, nuts, seeds and fruit. These foods contains a unique mixture of vegetable fibres, vitamins, oligo-elements (pure trace minerals present in tiny quantities) and phytochemicals, which after being processed by our gut microbes, release a number of metabolites crucial in protection from many common diseases.5
+
+
+In addition, the most advanced scientific research on the mechanisms of longevity suggests that for healthy people, it is important to periodically incorporate some fasting in their monthly schedule as well as to wisely distribute meals throughout the day. For instance we should ideally take in most of our calories in a limited time frame, possibly early in the day, in line with the old saying that my grandfather Natale kept repeating to me: ‘Breakfast as a king, lunch as a prince and dinner as a pauper’.6
+
+
+In the past, the main emphasis of nutrition science was the prevention of malnutrition, so establishing the recommended daily allowances for essential nutrients was the key aim. We successfully achieved this goal, as nowadays nutrient deficiencies like scurvy, pellagra and beriberi are rare in developed countries.7
+
+
+However, other forms of malnourishment have emerged like under- and over-nutrition with foods high in ‘empty’ calories and low in nutrients. These are responsible for a great deal of suffering, premature death and financial cost. Examples are obesity, type 2 diabetes, hypertension, cardiovascular disease, stroke, some of the most common types of cancer, most probably dementia, and a range of allergic and autoimmune diseases.
+
+
+In the following chapters, I will try to present what I believe is the best available evidence on what we should eat to maximise the probability of avoiding chronic illnesses and increase the chance of living a healthy, long life. Or, simply put, how to reach the age of 100 or more with the health of a 40-year-old.
+
+
+BELLY FAT: THE ENEMY WITHIN
+
+
+Around the world, scientists and physicians recognise that overweight and obese individuals are at higher risk of getting sick and ageing faster. When we habitually consume more food than what is required to move, think and maintain the basic body functions, the calorie surplus is deposited into fat cells, which become enlarged. In recent years, it has been demonstrated that these engorged fat cells are not inactive stores or passive players, but dynamic actors that produce inflammatory cytokines and a set of hormones called adipokines, which increase the risk of developing some of the most serious, debilitating and common chronic diseases.8
+
+
+There are different ways to determine if you are overweight, obese or in the normal weight range. The simplest one is the body mass index (BMI).
+
+
+
+
+DO YOU KNOW YOUR BMI?
+
+
+The BMI scores give an indirect measure of body fat. As shown in the BMI chart, if your BMI is less than 18.5 kg/m2, you are underweight. If your BMI is between 18.5 and 25, you are classified as normal weight, but if it is between 25 and 30, you are classified as overweight. If you score more than 30, you are considered to be obese.
+
+
+
+
+Table 1: Body mass index calculator
+
+
+To calculate your BMI you need to know your weight and your height. Divide your weight in kilos (kg) by your height in metres (m). Then divide the answer by your height again to get your BMI.
+
+
+For example:
+
+
+If you weigh 70 kg and you’re 1.75 m tall, divide 70 by 1.75 – the answer is 40; then divide 40 by 1.75: your BMI is 22.9 kg/m2, which is considered a normal weight for that height.
+
+
+If you are using pounds and inches, either use a metric converter or apply this formula: weight (lb) x 0.45 / height (in) x 0.025 / height (in) x 0.025.
+
+
+For example:
+
+
+If you weigh 125 lb and you’re 5’3”, multiply 125 for 0.45 (the metric conversion factor), the answer is 56.25 kg; then multiply the height 63 inches by 0.025 (the metric conversion factor), the answer is 1.575 m; now divide 56.25 by 1.575 – the answer is 35.7; then divide 35.7 by 1.575: your BMI is 22.6 kg/m2.
+
+
+
+
+WHY IS IT IMPORTANT TO HAVE A NORMAL BMI?
+
+
+As an example, the risk of developing type 2 diabetes, a silent but dangerous medical condition that damages heart, kidneys, retina and brain, rises exponentially with increasing BMI. In a study conducted at Harvard University, the risk of developing diabetes in women who are at the higher end of normal BMI (22–23.9) was 3.6 times the risk of those with BMI less than 22.9 Gaining 2 units of BMI from 22 to 24 is not that difficult! For a woman who is 1.7 metres (5 ft 6 in) tall, that means gaining an extra 5 kg (11 lb).
+
+
+However, if instead of gaining 2 units the same woman gains 9 units, and her BMI over a period of several years climbs up to 31, the risk of developing type 2 diabetes jumps an astonishing 40 times higher. For this hypothetical woman, this would mean going from 64 kg to 90 kg (141–198 lb), something unfortunately not so unusual. According to data from the 2013–2014 National Health and Nutrition Examination Survey (NHANES), approximately 40 per cent of middle-aged women in the US are obese.10 Similar figures can be found in Australia, UK, and many other countries.11
+
+
+Even in men a 5-unit increment in BMI (from 21 to 26) has been shown to be associated with a four times higher risk of diabetes.12
+
+
+Because excess fat is also associated with elevated blood pressure, cholesterol, triglycerides and glucose, it is not surprising that the risk of heart attack also rises with increasing BMI.13 Starting from a BMI of 21, the risk of heart attack increases by 10 per cent for every extra unit of BMI.14 If a 1.8 metre (5.9 feet) tall man increases his weight from 68 kg to 100 kg (149–220 lb), this becomes a 100 per cent higher risk of heart disease.
+
+
+The probability of developing a stroke, a condition with devastating consequences (e.g. paralysis of a limb, vision loss), or heart failure grows with weight gain as well.15 For example, the risk of stroke in women with a BMI greater than 27 is 75 per cent higher than in women of the same age with a BMI of less than 21.16
+
+
+Excess fat in overweight and obese men and women is also associated with a higher risk of developing most of the common cancers in industrialised countries.
+
+
+
+
+
+Figure 6: Medical complications of obesity
+
+
+But that’s not all. As shown in Figure 6, overweight and obese people have a higher risk of developing many other illnesses, including obstructive sleep apnoea, polycystic ovarian syndrome, pancreatitis, gallstones and non-alcoholic fatty liver disease.17 Once a rare medical disorder in the past, fatty liver disease is now the leading cause of chronic liver disease in obese patients, and may progress to cirrhosis and liver cancer.18 Finally, carrying excess weight markedly shortens healthy life expectancy; being overweight in midlife is associated with a reduced chance of healthy survival to age 85 or older.19
+
+
+IS BMI THE BEST INDEX TO MEASURE BODY FATNESS?
+
+
+Unfortunately, even if BMI is a good start to assessing your health status, you cannot rely on it, because this is a very crude measurement of body fatness. A sedentary office clerk may display an abundance of body fat despite being in the normal BMI range, while a body builder or a heavy construction worker may be classified as overweight, despite having very low body fat and a normal metabolic health, because of substantial muscularity.20
+
+
+Moreover, in a recent study that we conducted in collaboration with Professor Frank Hu, the Chair of the Department of Nutrition at Harvard University, we found that having a normal BMI, by itself, is not a guarantee of good health.21 Many people in our Western societies, especially as they get older, lose weight and become lean not because of healthy eating and exercise training, but because of chronic accumulation of metabolic and inflammatory damage caused by long-term exposure to smoking, a sedentary lifestyle, and unhealthy diets. Have you ever noticed those older adults with skinny arms and legs and some belly fat. These thinner people have the same higher risk of cardiovascular and cancer mortality as obese individuals do.
+
+
+In contrast, we found that slender men and women (those with a BMI between 18.5 and 22.4) who did not smoke, ate healthier diets and exercised for at least 30 minutes five days a week had a 60 per cent lower mortality risk than normal weight and overweight people with unhealthy lifestyles.
+
+
+
+
+IT IS NEVER TOO LATE TO START LIVING A HEALTHIER LIFE
+
+
+People who are currently overweight or obese should not despair. Our data indicate that even in overweight and obese individuals, eating healthier diets, exercising regularly and avoiding smoking can dramatically reduce their risk of chronic disease and premature death.22
+
+
+
+
+THE IMPORTANCE OF MONITORING OUR BODY WEIGHT
+
+
+An important habit we need to adopt is to monitor changes in our body weight, even if we have a normal BMI. Weight gain after age 18 is a strong predictor of morbidity and mortality, independent of current BMI.
+
+
+For instance, compared with women of stable weight, the risk of developing coronary heart disease increases by 25 per cent among women who gain 5 to 8 kg (11–18 lb), and doubles in those who gain 11 to 19 kg (24–42 lb).23 Moreover, for every 1 kg (2.2 lb) increase of weight gain after the age of 18, the odds of living a long and healthy life have been estimated to decrease by 5 per cent.24
+
+
+
+
+
+Figure 7: Weight gain in midlife related to healthy survival after 70 in women.26
+
+
+In another study, weight gain during adulthood was associated with decreased odds of being healthy after the age of 70 (Fig. 7). Even a moderate weight gain of 4 to 10 kg (9–22 lb) was significantly associated with lower chances of healthy survival.25 The highest risk for unhealthy survival was found among women who were overweight at age 18 and gained more than 10 kg (22 lb).
+
+
+Except for a very limited number of body builders and athletes, considerable weight gain is largely due to fat accumulation. We should keep a vigilant eye on our weight, keeping it low and similar to what we had when we were practising sport in our late teens. Whenever you gain a couple of kilograms, take immediate action to bring your body weight back to the original set point. If you wait and let it spiral out of control, it will be much more difficult to reset it to normal.
+
+
+Our body weight responds to a reduction of calorie intake slowly, especially in people who are very overweight, for whom reaching their new steady-state weight will take much longer than it would for those with lower initial body fat.27 In summary, remember that preventing weight gain is more important than weight loss because once an individual becomes overweight or obese, it is harder to achieve long-term weight loss and therefore maintain an ideal weight.
+
+
+WATCH YOUR WAIST, NOT JUST YOUR WEIGHT
+
+
+I said earlier BMI is a crude and potentially misleading measure of body fatness. It can be used as an initial assessment, but that’s all. Indeed, what is important is where fat is located. Many studies have shown that fat distribution is a much stronger predictor of metabolic health than body weight and BMI. Belly fat is the real enemy, the one that is associated with numerous detrimental metabolic conditions, including low-grade chronic inflammation.28
+
+
+
+
+Figure 8: Apple versus pear fat distribution
+
+
+You have probably noticed that typically when men eat too much and lead a sedentary life, the calorie surplus accumulates centrally as abdominal fat. In women, instead, it gets predominantly deposited in the much ‘hated’ hips and thighs (gluteal–femoral adipose tissue depots). Figure 8 shows this ‘apple’ shape and ‘pear’ shape distributions of fat. The gluteal–femoral fat is metabolically less active and may be even protective, especially in the elderly.29 
+
+
+However, this sex-specific fat distribution, for reasons that are not yet fully understood, is rapidly changing, with more and more women and girls now also developing belly fat. If you do not believe me, look around you.
+
+
+Multiple studies have shown that the accumulation of abdominal fat, especially the fat stored within the abdominal cavity – known as visceral fat – is the unhealthiest. Consistent evidence indicates that abdominal obesity significantly predicts the development of, and death from, many chronic illnesses independent of body weight. Indeed, even among normal-weight individuals, an increased waist circumference has been shown to be associated with a bigger risk of developing type 2 diabetes, and increased risk of death for both cardiovascular disease and cancer.30,31
+
+
+SIMPLE WAYS TO ASSESS WHETHER YOU HAVE ABDOMINAL OBESITY
+
+
+Measuring your waist circumference is an accurate marker of fat stored in the abdomen. But also ask yourself these questions:
+
+
+• Has the size of your pants or skirt increased since you were in your late teens?
+
+
+• How many sizes have you increased by?
+
+
+• Did you need to add new holes to your belt?
+
+
+If the answer to these questions is ‘yes’, then you have a degree of abdominal obesity.
+
+
+WHAT IS A HEALTHY WAIST CIRCUMFERENCE?
+
+
+Well, unlike for body weight (you do not want a BMI lower than 18.5), the lower your waist measurement, the better. Ideally, your abdomen should be flat. You should be able to see your abdominal muscle, or at least not be able to pinch excess fat. If this is not the case, check your waist measurement.
+
+
+Using a flexible tape, measure as shown in Figure 9 on page 38. Make sure the tape is parallel to the floor and snug around the abdomen, but not compressing the skin.
+
+
+
+
+
+Figure 9: How to position the tape to measure your waist circumference.32
+
+
+How do your numbers stack up?
+
+
+For people living in North America, the international guidelines recommend keeping waist circumference under 88 cm (34½ in) in females and 102 cm (40 in) in males. For Europeans and Asians, the criteria are much more austere. The recommended waist-size threshold for Australian and European males should be below 94 cm (37 in) and for females under 80 cm (31½ in). The cut-off for Chinese and South Asian men and women is 90 cm (35½ in) and 80 cm (31½ in) respectively.33
+
+
+The average difference in body frame between a Vietnamese and a US woman is evident, but can we justify such a wide range of threshold for waist circumference? Probably not. Data from epidemiological studies suggest that even in the US, the ideal waistline should be much lower than the one currently recommended.
+
+
+Professor Frank Hu from the Harvard School of Public Health has noted that a waist circumference of less than 71 cm (28 in) in early adulthood/midlife is associated with a very high probability of healthy survival at age 70.34 In this study, healthy survivors were defined as women who lived beyond age 70, free from major chronic conditions, and had no major impairments of cognitive or physical function, and were in good mental shape.
+
+
+In contrast, only 66 per cent of the women who at age 50 had a waistline between 76 and 80 cm (30–31½ in), and considered normal in the US, did not suffer from any illness when they reached 70 years of age. So in short, based on the available data, we should aim to keep our waist circumference as low as possible, while working hard to preserve muscle mass.
+
+
+LET’S TAKE ACTION TO REDUCE OUR WAIST CIRCUMFERENCE
+
+
+If you carry extra weight, especially around the belly, what should you do? What is the scientific evidence that losing weight and reducing the waistline will improve not only your silhouette and self-esteem, but metabolic health as well? How long will it take and what is the best way to achieve your goals? These are some of the questions asked by my patients every day.
+
+
+The first thing to do, if you have decided to take action, is to measure and record both waistline and body weight in a personal health diary. To improve accuracy, it is better to take the measurements in the morning, when you wake up, after you have emptied your bladder, wearing only your underclothing. Then, schedule on your smartphone a reminder for remeasuring them once a month. This is already a good start!
+
+
+Now you need to start to change your lifestyle. The good news is that as soon as you notice your waist shrinking, even one centimetre, you should rejoice because you have decreased the amount of harmful visceral fat trapped in the abdominal cavity. Even better, you have also increased the concentrations of a powerful anti-diabetic hormone called adiponectin, and reduced the levels of inflammatory molecules and other hormones, which increase the risk of hypertension, heart attack, stroke, cancer and, most likely, dementia. Stay on this path, reducing your waistline bit by bit, by following the advice I will give: your body will be grateful!
+
+
+WHAT WILL HAPPEN WITH A REDUCTION IN WAIST CIRCUMFERENCE?
+
+
+It has been shown that a reduction in waist circumference associated even with a modest 8–10 per cent weight loss greatly improves metabolic health and decreases the risk of developing multiple illnesses.35 In a clinical trial we carried out at Washington University with 48 middle-aged overweight men and women, we found that an 8–10 per cent weight loss induced by calorie restriction or endurance exercise training over one year resulted in a striking 37–39 per cent reduction in visceral fat mass (measured by magnetic resonance imaging) (see Figure 10).36 This reduction in abdominal fat was also associated with major improvements in multiple cardiometabolic, hormonal and inflammatory factors37,38 and cardiac function.39
+
+
+
+
+Figure 10: Body weight change throughout one year intervention. Visceral (black bars) and subcutaneous (white bars) abdominal fat by magnetic resonance imaging at baseline and after 1 year of calorie restriction, exercise training or healthy lifestyle.40
+
+
+This amount of weight loss can even ‘cure’ diabetes. In the UK DiRECT trial, two thirds of patients affected by type 2 diabetes who lost at least 10 kg (22 lb) remained in remission after two years from the beginning of the dietary weight loss program.41 Not only were their blood glucose levels normalised and all type 2 diabetes medications stopped, but their insulin levels and amount of fat in their liver and pancreas also returned to normal.
+
+
+In another large trial conducted in Havana, Cuba, 90 per cent of overweight and obese patients with non-alcoholic fatty liver disease who lost more than 10 per cent of their body weight had a complete resolution of the disease, and incredibly, 45 per cent of them even had a regression of liver fibrosis.42
+
+
+Losing 10 per cent of your body weight is not that difficult. For someone who weighs 90 kg (198 lb) that means dropping 9 kg (20 lb), which is typically associated with a substantial decrease in visceral abdominal fat.
+
+
+HOW FAST SHOULD YOU LOSE WEIGHT?
+
+
+An ideal and healthy plan for weight loss is to attain a slow and progressive 10 per cent drop in body weight over a six to 12-month period. In overweight and mildly obese individuals, a calorie restriction of 300–500 calories per day should result in weight reductions of about 0.25–0.5 kg (0.5–1.1 lb) per week.
+
+
+However, counting calories is not easy. In the following chapters, I will provide you with some tips on how to modify your diet to achieve a healthy and successful decrease in calorie intake, without the need for weighing food and counting calories. If you can achieve this goal and maintain it for at least six months, you can consider losing further weight.
+
+
+Sudden and larger drops in body weight are not associated with more favourable outcomes at the end of one year. Unless there is a medical reason to do so, I do not recommend very low-calorie diets (that is less than 800 cal/day) because there is a risk of developing serious nutritional inadequacies. Several studies have shown that rapid weight loss is almost invariably followed by regaining weight and a higher risk of serious complications, including gallstones, pancreatitis and electrolyte abnormalities.
+
+
+HOW CAN YOU STOP PUTTING THE WEIGHT BACK ON?
+
+
+For most people the real challenge is not shedding a few kilograms and reducing their waist circumference, but avoiding regaining the lost weight. Successful weight maintenance is defined as regaining less than 3 kg (7 lb) over two years and sustaining a decrease in waist circumference of at least 4 cm (1½ in).
+
+
+
+
+
+How many times have you successfully lost 10 kg (22 lb) or even 20 kg (44 lb), and then regained it with extra interest?
+
+
+Do you know why this happens?
+
+
+
+
+One of the main reasons is the diet-induced drop in a key thyroid hormone, called triiodothyronine or T3. In several studies, my research group has shown that restricting calorie intake is always associated with a reduction in circulating T3 levels, even in young non-obese individuals.43 The problem is that lower serum T3 causes a slowdown of your body’s metabolism (resting metabolic rate), which predisposes a person to weight regain.
+
+
+But there is a trick to avoid this! We have shown that similar reductions in body weight induced by endurance exercise training does not reduce T3.44,45 This explains why a well-designed endurance and resistance exercise training program should always be prescribed as an integral component of any weight loss and maintenance program.
+
+
+But that’s not all, as you will see later, both the composition of your diet and the type of bacteria living in your gut may influence the metabolic response to weight loss itself.46 From a metabolic standpoint, a calorie is not a calorie! But more on that later.
+
+
+BEYOND WEIGHT LOSS: SUCCESSFUL AGEING
+
+
+Our society has become obsessed with losing weight. Every few months there is a new diet craze: from low-fat to low-carb, the ketogenic diet, the 5:2 diet and so on; the weight-loss fad diets come and go on the internet, in magazines and on best-seller lists. Even among researchers there is an everlasting diet war, with different factions promoting high-protein, low-fat, paleo, vegan, keto, and a seemingly endless list of other diets. These conflicts have created public confusion and a mistrust of nutrition science.
+
+
+The concept of successful ageing or healthy longevity goes well beyond weight loss alone. As we will see, people can lose weight without any metabolic benefit or, in some cases, with detrimental health consequences. So, in this book I want to divert your attention from diets to lose weight to adopting an integrated and comprehensive healthy lifestyle to maximise health and longevity. The real question we should ask is not ‘How can I drop some extra kilos’, but ‘How can I avoid developing chronic diseases as I age, and possible live a much longer and healthier life?’
+
+=== PAGE 12 ===
+THE PATH TO LONGEVITY
+
+
+
+
+
+# 第5章：热量限制与禁食的长寿效应
+
+
+CHAPTER FIVE
+
+LONGEVITY EFFECTS OF RESTRICTING CALORIES AND FASTING
+
+
+There is now no doubt that the most powerful intervention to slow ageing and prevent the build-up of metabolic and molecular damage is calorie restriction without malnutrition.
+
+
+My interest in calorie restriction started in 1990, when I read an article by Professors Roy Walford and Richard Weindruch on the amazing longevity benefits of limiting food intake in mice.1 I wanted to understand more about this fascinating topic, but I soon realised that no one was working on this subject where I was studying, at Verona Medical School in Italy.
+
+
+As soon as I finished my residency in internal medicine and started a PhD in metabolism, I wrote to Professor Weindruch, one of the world leading authorities on calorie restriction in mice, and asked about a postdoctoral position in his laboratory. He replied that his lab was working only on animal models, and suggested that I contact Professor John Holloszy, who had just been awarded a large government grant to study calorie restriction in humans. So, I did! Professor Holloszy invited me to join his lab, and this is how my scientific career was launched.
+
+
+CALORIE RESTRICTION IN RODENTS: THE FOUNTAIN OF YOUTH
+
+
+Since the seminal paper of Professor Charles McCay in 1935,2 hundreds of experiments have been conducted on several animal species, which have demonstrated that a 20–40 per cent reduction in calorie intake without malnutrition (i.e. with sufficient vitamins and minerals) causes a proportionate 20–50 per cent increase in lifespan.3 This is equivalent to a human lifespan of 120 years and beyond. 
+
+
+Data from studies conducted in laboratory rodents and monkeys, found that calorie restriction increases longevity by preventing or delaying the occurrence of the vast majority of chronic degenerative diseases associated with ageing.4 For instance, a 15–53 per cent reduction in calorie intake causes an equal linear 20–62 per cent reduction in incidence of cancer, the main cause of death in rodents.5 The protective effect is so powerful that it is also effective on tumours that have been induced by radiation and carcinogenic chemicals.
+
+
+
+
+Figure 11: Calorie restriction and survival. Effects of different degree of calorie restriction on lifespan in mice. The maximal lifespan (inset) is the mean survival for the longest-lived decile of each group.6
+
+
+The amazing finding is that a third of these long-lived animals do not develop any signs of disease;7 they die of old age without pain and suffering. Calorie restriction works not only in ‘normal’ disease-free animals, but also in those affected by other diseases, including progeria, a rare genetic disorder of accelerated ageing. Children born with progeria typically die in their mid-teens to early twenties. In these ‘progeria’ mice, calorie restriction increases lifespan three-fold and markedly retards numerous aspects of accelerated ageing, including the loss of neurons and motor function.8
+
+
+Professor Jan Hoeijmakers from the Erasmus Medical Centre in Rotterdam, who conducted these important studies in rodents, told me about some preliminary and encouraging data in children affected by progeria. It seems they respond very well to a moderate reduction of calorie intake, with reported drastic improvements in behaviour, neurological symptoms and cognitive function.
+
+
+CALORIE RESTRICTION IN MONKEYS: AGE RECORD-BREAKERS
+
+
+Yeast, worms, flies and mice are very useful experimental models to study longevity, because they live much shorter lives than humans. However, the physiological differences between them and us are extensive. A better model is non-human primates, in particular rhesus monkeys, which share 93 per cent of our genetic heritage and undergo many of the same age-related adaptations in anatomy, physiology and behaviour, while exhibiting a shorter lifespan. A rhesus monkey lives on average 26 years, and has a maximum lifespan in captivity of about 40 years.9
+
+
+In the late 1980s, two trials began in the US to determine the effect of 30 per cent calorie restriction with adequate intake of vitamins and minerals in rhesus monkeys.
+
+
+
+
+
+Figure 12: Effects of 30% calorie restriction in Rhesus monkeys.10
+
+
+The results are striking. They show that moderate calorie restriction significantly extends the lifespan of monkeys, with some of the subjects breaking all known records for macaques’ longevity. One-third of the calorie-restricted monkeys in the National Institute of Aging trial have lived beyond 40 years of age, which is equivalent to more than 120 years in humans.
+
+
+Not only did these monkeys live much longer, but they were also much healthier. They experienced a drastic decline in the incidence of cancer and cardiovascular diseases, and were free of type 2 diabetes and even prediabetes.11
+
+
+Most extraordinary was a monkey, named Sherman, who lived to 43 years – a longevity record for his species in captivity, and comparable to 129 years for humans.12 Sherman lived the equivalent of seven years longer than Jeanne Louise Calment, the oldest human whose age has ever been recorded, who died at 122 years and 164 days.
+
+
+While younger monkeys fed as much as they liked (or ad-libitum from Latin ‘at one’s pleasure’) started to develop diseases and died, Sherman and many other calorie-restricted monkeys seemed to be immune to ageing. They looked remarkably younger – with less sagging skin and more hair that remained brown instead of grey.
+
+
+In addition, these animals exhibited a slower decline of their brain and muscle mass, as well as reduced hearing loss with age.13,14 A new study from Prof Weindruch’s group shows that weakness, poor endurance, slowness and frailty were significantly lower in old calorie-restricted monkeys than in ad-libitum fed monkeys.15 It disproves the scientifically unsupported claim of many physicians and scientists that calorie restriction increases the risk of muscle loss and frailty.
+
+
+DOES CALORIE RESTRICTION WORK IN HUMANS?
+
+
+That the calorie intake of a human could have a key role in health and longevity was an empirical observation already made in antiquity, although the ancient physicians did not understand the mechanisms. An inscription dated 3800 BCE found at the Egyptian pyramids reads:
+
+
+
+
+Men may live with a quarter of what they eat; with the other three quarters live the doctors.
+
+
+
+
+The politician Lu Buwei, who lived in China during the last years of the Warring States period (453–221 BCE), wrote in his book that ‘an indulgence in food and drink brings the ills in a swarm’ and the Chinese scholar Zhang Hua of the Jin dynasty (265–420 CE) said that:
+
+
+
+
+The less one eats, the broader his mind and the longer his life span; the more one eats the narrower his mind and the shorter his life span.16
+
+
+
+
+Eighteen years of clinical studies that I have conducted in my laboratory at Washington University have confirmed the importance of moderating the intake of calories in maximising health in both men and women.17 A 20–30 per cent reduction of calorie intake, but with an optimal supply of all the necessary vitamins and minerals, radically improves multiple cardiovascular risk factors in people who were accustomed to eating typical Western diets. Blood pressure, for instance, even in those in their late 70s, is 110/70 mm of mercury: comparable to that of a child! It is simply not true that with passing years the systolic pressure will inevitably rise. It is just an unfortunate and avoidable consequence of a Western lifestyle.18
+
+
+Similarly, it is not true that elevated cholesterol is determined primarily by genetic factors. In fact, total cholesterol in these people practising calorie restriction with optimal nutrition is very low, averaging 160 mg/dl, while the HDL-cholesterol (the ‘good’ cholesterol), is very high, averaging 65 mg/dl; and the latter in some of these people went from 35 mg/dl to 120 mg/dl.19 This is fantastic, because we have found that in centenarians, a high HDL-cholesterol is one of the most reliable markers of longevity.20 Their blood glucose is very low (average 80 mg/dl) and C-reactive protein is almost undetectable.21
+
+
+Based on these numbers and the absence of atherosclerotic plaques in their carotid arteries, we know that the odds of these calorie-restricted practitioners having a heart attack or a stroke are virtually zero.22 These findings have been recently confirmed by a two-year randomised clinical trial that we conducted in the US on 218 slightly overweight men and women. We found that a mild 13 per cent reduction of calorie intake markedly improved all cardiometabolic risk factors beyond normal levels even in young 20- to 50-year old individuals.23 In addition, with a series of more sophisticated tests, we demonstrated that long-term calorie restriction prevents the age-dependent stiffening of heart and arteries.24,25 The heart function of these individuals who decreased their average daily calorie intake to about 1800 calories is similar to that of people 15 to 20 years younger.26 
+
+
+There is no drug with similar effects across such a wide range of cardiovascular factors. We should remember that our hospitals are full of patients with vascular diseases, which are the leading cause of mortality; 35–40 per cent of deaths are due to these almost preventable illnesses.
+
+
+
+
+CALORIE RESTRICTION FACTS FOR THE SCIENTIFICALLY MINDED
+
+
+In humans the benefits of calorie restriction are not limited to the cardiovascular system but extend to a wide range of factors implicated in the development and progression of several common tumours and in the biology of ageing itself. For instance, we discovered that, as in long-lived calorie restricted animals, blood levels of insulin, free IGF-1, oestradiol, testosterone and T3 are low, while adiponectin and cortisol are high.27-30 Some of these favourable adaptations have been confirmed in a series of clinical trials, including a drastic reduction in several markers of inflammation and oxidative stress.31,32
+
+
+Finally, we have found that the improvement in these metabolic parameters are mirrored in cellular and molecular biomarkers that previous research in cells and animals has linked with slowing of ageing and prevention of cancer. These improvements include:
+
+
+• an inhibition of multiple inflammatory pathways33
+
+
+• an activation of cellular pathways that help recycle molecular debris and remove toxic misfolded proteins and malfunctioning organelles34
+
+
+• an elevation of enzymes that protects cells against the damage of free radicals35,36
+
+
+• an increased level of genes that repair DNA damage and chromosomal flaws37 • a drastic reduction in markers of cell senescence.38
+
+
+Many factors can drive cells into senescence, including high levels of blood glucose and unrepaired DNA damage. Senescent cells, also referred to as ‘zombie’ cells, can accumulate in many tissues where they secrete inflammatory, protein-destroying, stem-cell-poisoning, and other cancer-promoting factors.
+
+
+
+
+The incredible thing is that none of these individuals in our study, even those who were already 80 years old, take any drugs; they are all free of disease. It might surprise you that they eat huge amounts of food, and not tiny portions, as you might expect. Every day they consume many varieties of vegetables, some beans and whole grains, with the addition of nuts, seeds, fish or sometime pastured raised organic poultry. All of them have cut refined and processed foods from their diets. No sweets, sugary drinks, white bread or rice, and canned or pre-packaged foods are allowed in their diet. As we will discuss later, their high-quality diets may explain, at least in part, some of the beneficial effects on metabolic and cardiovascular health.
+
+
+TOO MUCH CALORIE RESTRICTION CAN BE DANGEROUS
+
+
+We need to be careful not to overdo calorie restriction; it can be dangerous, especially if you don’t know what you are doing. Excessive calorie restriction can cause side effects, such as increased cold sensitivity, lower libido, menstrual irregularities and excessive loss of bone mass. It is also likely the calorie requirements needed to maximise health vary from person to person, and by factors like age, gender, levels of physical activity and genetic constitution.
+
+
+In fact, recent studies have shown that in some strains of laboratory mice a calorie restriction of 40 per cent increases life expectancy in some, but in others this restriction level is too high, and 20 per cent calorie restriction is sufficient to extend lifespan.39
+
+
+Recent experiments indicate we probably don’t need to undergo a severe regimen of calorie restriction to live a long and healthy life. A combination of other less drastic interventions may lead to similar or better results.
+
+
+
+
+TRICKS TO CONTROL CALORIE INTAKE
+
+
+After many years of research, I came up with these easy tricks to control calorie intake:
+
+
+• substitute refined and processed foods with plenty of foods rich in vegetable fibre
+
+
+• stop eating before becoming full (satiated)
+
+
+• once or twice a week, eat only non-starchy raw or cooked vegetables dressed with extra-virgin olive oil;
+
+
+• consume most food within a restricted time frame, e.g. 8-10 hours
+
+
+• eat your food slowly
+
+
+
+
+WAYS TO CONTROL CALORIES, WITHOUT COUNTING
+
+
+Counting calories is not easy. It requires a kitchen scale, nutritional software and, most importantly, a lot of patience and perseverance. Very few people have the knowledge, the time or discipline to perform this task day after day, meal after meal. Moreover, these nutritional software programs wrongly assume that an apple grown in New South Wales has the same nutritional value and calorie content as an apple matured in California or Spain. 
+
+
+We need something easier, which does not disrupt our life and take away the joy of eating and cooking a variety of foods that nourish body and mind.
+
+
+THE IMPORTANCE OF REPLACING ‘JUNK’ WITH HEALTHY PLANT-BASED FOODS
+
+
+Eating away from home in restaurants, fast-food outlets and cafeterias, and getting take-out meals has increased dramatically in many developed and developing countries. At home and away-from-home people increasingly eat highly processed and animal-derived food, which comprise a growing proportion of their overall daily calorie intake. This is the primary culprit behind the epidemic of obesity and related diseases. In contrast, many of the studies we have conducted so far show that eating plenty of food rich in vegetable fibres is the best, healthiest and easiest way to control calories, lose weight and improve metabolic health.40
+
+
+This is a powerful tool, even for maintaining an ideal body weight as we age. Some studies have shown that just substituting refined with minimally processed plant food causes weight loss. For instance, during a five-month study, women following a fibre-rich Mediterranean diet lost 4 kg (almost 9 lb) without having to count calories.41
+
+
+However, this was not a study where food quantities were monitored and we do not know whether the participants who lost weight ate less food as well. In order to answer this question, I designed a study where we asked people to maintain a stable body weight, while eating a diet with the same number of calories in which meat and junk food had been removed, and substituted with minimally processed plant food and fish.
+
+
+For two months, our metabolic kitchen fed our research volunteers lunches and dinners of whole grains, whole-wheat bread, beans, nuts, and vegetables dressed with extra-virgin olive oil. Breakfast was composed of low-fat yogurt, oat porridge, nuts, and fruit. Fish was provided three times a week and poultry only once a week. Red meat and processed foods containing trans-fatty acids, refined carbohydrates and sugar – such as white bread, ice cream, snacks and soft drinks – were not allowed.
+
+
+The fibre intake of this diet was 45 g per day, which is three times higher than the average intake of the typical Western diet. By design, in the first part of this study, we asked our participants to refrain from losing weight, because I wanted to study the metabolic adaptation to a high-quality diet (similar to the traditional Mediterranean diet, which my grandparents were consuming) in the absence of weight loss. To achieve this goal, my dieticians not only had to calculate the calorie requirement at baseline and provide an adequate and individualised number of calories for each participant, but we had to overfeed them, because most of our volunteers otherwise were losing weight quite rapidly. We calculated that, on average, we had to feed them a daily surplus of 200–300 calories in order to keep their body weight stable.
+
+
+Natural fibre-rich foods, such as vegetables, whole grains and legumes induce an early feeling of satiety (because of slower gastric emptying and small bowel transit), and are also an excellent source of vitamins, phytocompounds and minerals essential to health. It’s easy to slurp a dish of white rice in a few minutes, but how much brown rice can we eat before feeling satiated? The same goes for meat or cheese. One serving of 100 g (3½ oz) of Parmesan cheese contains about 384 calories (28 g fat, 0 g carbohydrates and fibre, and 33 g protein), while the same amount of cooked chickpeas contains only 164 calories (2.6 g fat, 27 g of carbohydrates, of which 7 g is fibre and 9 g protein).
+
+
+In summary, it is important to clean up your diet; get rid of the processed and refined food products and begin eating real food.
+
+
+LEAVE THE TABLE WHEN YOU ARE 80 PER CENT FULL
+
+
+Another trick to control calorie intake (in combination with the improvement in diet quality) is to stop eating before you feel full. Many people keep eating, despite being completely satiated, because they want to empty their big plate. Instead, we should stop much earlier than that, when we start feeling gratified, but we are not satiated yet.
+
+
+Li Yu (1611–1680), a doctor of the Qing dynasty, wrote:
+
+
+
+
+Eat until you reach 70 per cent of hunger; this is the right time [to stop]. It is a little too soon before that, and a little late after this point. It is like watering: water quantity must be calibrated to the size of seedlings of cereals; just what is needed to meet demand, and nothing more. Too much water will damage the plants growing. This is the right way for preserving health.42
+
+
+
+
+Chu Renhuo, Chinese doctor and contemporary of Li Yu, added:
+
+
+
+
+Even when the lack of food exceeds the limit of 70 per cent for different and complicated reasons, it would be better to eat too little than to violate the rule of eating too much.43
+
+
+
+
+A little farther East, in Japan, traditionally home to some of the world’s longest-lived human beings, a Confucian saying ‘Hara hachi bun me’ educated people to eat until they are 80 per cent full. Literally, it means, ‘Eat your food until you are eight out of ten parts full’ or ‘Consume food until your belly is 80 per cent full’. This is an easy way to obtain a roughly 20 per cent calorie restriction without counting calories.
+
+
+INTERMITTENT FASTING
+
+
+Typically, in human clinical studies of calorie restriction, we prescribe diets that reduce, for example by 25 per cent, the number of calories at breakfast, lunch and dinner. However, in rodents it is different. In experimental facilities, mice – which typically eat at night – are fed only once a day, in the morning. But because these mice on calorie restriction are super hungry, they eat all the food within two to four hours, which means they fast for the remaining 20 to 22 hours. Thus, the effects on health and longevity that we have noticed in all the classical animal calorie restriction study conducted so far may in part be due to intermittent fasting.
+
+
+It had already been demonstrated by other researchers that intermittent fasting, or alternate-day fasting, can increase lifespan by 30 per cent in rodents, and prevent many chronic diseases, even in the absence of weight loss.44 It is therefore possible that fasting two or three times a week could induce some beneficial health effects in humans as well.
+
+
+Only recently have humans and domesticated animals had constant access to food. During their evolution, they ate only intermittently. For many organisms, lengthy periods of fasting are normal; as a result, many have evolved forms of inactivity or quiescence in response to the onset of food shortage. Interestingly, we have discovered that many of the genes that control quiescence are also important in the control of life expectancy.45
+
+
+Fasting, moreover, has been practised for centuries in many Western and Eastern religious traditions. Philip Paracelsus, one of the most eminent physicians of the Renaissance, wrote: ‘Fasting is the greatest remedy, the inner doctor’.
+
+
+OUR STUDIES ON THE EFFECTS OF FASTING
+
+
+In my lab in the US, we have studied the effects of intermittent fasting on human health. In these clinical randomised studies, we asked our volunteers to fast two or three times per week (the frequency depended on their baseline weight and metabolic profile), while keeping the calorie intake constant in the other four or five days. What we propose in our studies is not water-only fasting, but vegetable fasting. Participants can consume non-starchy raw and cooked vegetables, dressed with a single tablespoon of extra-virgin olive oil, lemon juice or vinegar, at lunch and dinner. We have calculated that by allowing unrestricted eating of different types of vegetables, daily calorie intake is never above 500 calories, which is equivalent to a weekly calorie restriction of about 20 to 23 per cent.
+
+
+The preliminary results of this experiment have been very encouraging. The volunteers enrolled in this study lost on average 7 per cent of their baseline body weight, and some 25 kg (55 lb) in only six months, without counting calories. Be careful not to compensate in the days following those of fast though.
+
+
+DIFFERENT TO THE 5:2 DIET
+
+
+However it’s not just about calories. Unlike the recommendations with the widely-known 5:2 diet (five days eating normally and two days restricting calories to approximately 500 calories), I believe that to maximise the results of fasting, we shouldn’t eat animal protein, grains or fruit. In this way, we can powerfully shut down the insulin/IGF-1/mTOR pathway that is essential in modulating ageing and the development of cancer.46,47
+
+
+Furthermore, with this diet it is not necessary to weigh the food and calculate calories. Vegetables generally have a very low calorie content, while each tablespoon of oil contains about 100 calories, so we shouldn’t use more than two tablespoons over the course of the day.
+
+
+To maximise the effects of fasting, we should also carefully select the food we consume in the non-fasting days. Preliminary data suggest that eating ‘junk’ negatively influences the metabolic response to fast-induced weight loss. It is not true that intermittent fasters can eat whatever they want on the non-fasting days, such as highly processed foods. What you eat on those days profoundly affects your gut microbiome and the metabolites that the bacteria produce, which have huge effects on your metabolic health and the risk of developing diseases, including cancer and many inflammatory and autoimmune disorders.
+
+
+BENEFITS OF ‘HEALTHY’ FASTING
+
+
+The benefits of this ‘healthy’ fasting regimen go beyond losing weight. Even lean people may benefit from fasting a few days per month. Fasting acts as a chronic mild stressor (hormetic agent) that provokes a survival response in the organism, helping it to endure adversity by activating longevity pathways. This explains why animals kept on a regime of intermittent fasting and reduced calories are also more resistant to a wide range of stresses (e.g. surgery, radiation, acute inflammation, exposure to heat, and oxidative stress).48
+
+
+In fact, reducing calories results in a moderate increase in levels of blood cortisol, a stress hormone, and enhances the activity of some ‘good’ proteins that help the organism to remove damaged proteins and cope with a broad array of noxious agents.49
+
+
+Fasting also increases the level of brain-derived neurotrophic factor or BDNF, a protein that promotes the growth and survival of nerve cells. Therefore, even if you are already lean, and do not need to lose weight, fasting can be used to strengthen your body and mind, or as a tool for compensating for a night of excessive eating and drinking. Performing a vegetable fast after a ‘heavy’ dinner can help to rebalance the metabolism and reduce the risk of weight gain.
+
+
+
+
+
+WHAT IS HORMESIS?
+
+
+Hormesis is an evolutionary process where a cell or organism exposed to a mild stressor adapts and can later resist another more intense stressor. It does this by activating an adaptive response that triggers cellular protective and anti-ageing pathways.50 For instance, exposing mice to low doses of ionising radiation shortly before irradiating them with very high levels of radiation actually decreases the likelihood of developing cancer. This is a well-known biological phenomenon.
+
+
+
+
+
+TIME-RESTRICTED FASTING: THE 16:8 DIET
+
+
+Another way to implement fasting that may better suit some people is to restrict daily food intake to between the hours of 7am and 2pm. This would result in a 16-hour fast beyond those hours. A non-starchy vegetable salad or a healthy soup might be consumed for dinner. But remember, we were not all created equal; while this might work for some, it may not for others. An intriguing thing is that experiments on animal models suggest that time-restricted feeding can produce some of the same benefits of calorie restriction, and protect animals from obesity, inflammation and diabetes. However, research on humans is still in its early stages.51
+
+
+This concept of time-restricted feeding is not new. The sixth of the eight Buddhist Precepts requires monks to abstain from eating after lunchtime. It recommends that lay-people do the same. In accordance with the rule dictated by the Buddha, we should ingest foods only during the period from sunrise to the moment when the sun reached its zenith in the sky. Cao Tingdong (1699–1785) of China’s Qing dynasty wrote in his treatise on the Gerontology Perennial Maxims:
+
+
+
+
+Sufficient nourishment must be consumed for breakfast and lunch, and less for dinner, and at night we have to keep the stomach completely empty. Old people, in particular, should consume a very light dinner.52
+
+
+
+
+Simply put, they were advising us to follow a modified time-restricted fast instead of a full fast. A fascinating, but preliminary, scientific work in Israel on obese women with polycystic ovary syndrome (PCOS) supports this hypothesis. In fact, the volunteers who consumed most of their calories early in the day (980 at breakfast, 640 at lunch and 190 at dinner) lost more weight and had an improvement in blood glucose, glucose tolerance and plasma testosterone levels greater than the group who ate the same number of calories, but most in the evening (190 for breakfast, 640 for lunch and 980 at dinner).53
+
+
+The data suggest that it would be advisable to start our day with a hearty breakfast, followed by a good lunch, whereas dinner should be early and light; for instance, just a soup or cooked and raw vegetables seasoned with a tablespoon of olive oil, lemon juice and a pinch of iodised salt. 
+
+
+This diet may be practised every day or intermittently – that is, every other day. Alternatively it can be practised for 30 consecutive days, once or twice a year, as in the most extreme form followed by Muslims. During the traditional Ramadan practised by religious Muslims, people consume a single, very abundant meal early in the morning, before sunrise, and then fast throughout the day. At dusk only a frugal supper, usually a few dates, is allowed. In summary, we are talking about an extreme time-restricted fast of about 22 hours.
+
+
+But remember, even for the 16:8 diet the quality of food we consume is of paramount importance. In an ongoing experiment, volunteers randomised to the 16:8 diet who rushed into a fast food outlet to gorge themselves with hamburgers and French fries, just before the end of the eight-hour feeding period, experienced a huge increase in blood cholesterol levels. Fasting and time-restricted feeding are not substitutes for a healthy diet!
+
+
+DANGERS OF FREQUENT EATING. DON’T SNACK. FEAST!
+
+
+The way people eat has changed significantly across the globe. In particular, eating frequency has increased without any real physiological reason. People continue to snack even if they are not hungry and sit on a chair most of the day. There has been a surge not just in snacking, but also in the consumption of highly processed snack foods.
+
+
+Our ancestors did not have the luxury of eating three meals a day and snacking all the time. People never opened the fridge (they did not exist until 1923) or the cupboard digging around for a sweet or salty snack. Kids were not used to asking for snacks from their parents between meals.
+
+
+Based on accumulating data, I would strongly discourage nibbling many small meals throughout the day, especially late at night before bedtime. By constantly snacking, we keep stimulating the insulin/IGF-1 pathway and inhibit FOXO, which results in the accumulation of cellular damage.54 The take-home message is that ‘being a little hungry is good’. It is a positive health sign. The feeling of hunger is caused by stimulation of certain hypothalamic neurons by a hormone produced by the stomach, called ghrelin, which has been shown to inhibit inflammation.55
+
+
+EAT YOUR FOOD SLOWLY
+
+
+Have you ever noticed how long it takes most thin individuals to consume their meals? It takes forever. The reason is that eating slowly seems to help a person to feel full faster. People who eat too fast consume too many calories before they realise they have eaten enough.
+
+
+This ties in with data from a new study conducted in Japan that suggests eating at speed is associated with obesity and the future development of metabolic syndrome, a cluster of risk factors that increases the risk of developing type 2 diabetes, heart attack, stroke and some forms of cancers.56 The study found that the incidence of metabolic syndrome among individuals who ate their meals slowly, normal and fast were 2.3, 6.5 and 11.6 per cent, respectively. The risk of metabolic syndrome in the fast-eating people was more than five times higher than in the people who ate their food slowly. Moreover, fast eating was also associated with higher triglyceride and lower HDL-cholesterol levels.57
+
+
+A good habit is to chew everything you eat until it turns almost into a liquid. Chewing slowly helps you eat less while improving the taste and pleasure of food as well. To master the art of slow eating, first turn off the TV and concentrate on the flavour and texture of your food. Selecting high-fibre foods that take more time to chew helps to train your mind. Put down your fork while you are chewing, relax and chat with your friends or family members.
+
+=== PAGE 13 ===
+THE PATH TO LONGEVITY
+
+
+
+
+
+# 第6—7章：健康的孩子 / 饮食质量
+
+
+CHAPTER SIX
+
+HEALTHY CHILDREN
+
+
+The choices we make concerning health and fitness in our lifetime can reverberate over the years, with the potential to influence not only our children but also our
+grandchildren’s wellbeing.1,2 A growing body of scientific data indicate that the seeds of many illnesses are already planted during pregnancy or even before.
+
+
+While every educated woman knows that smoking, drinking alcohol, and taking drugs and certain medications during pregnancy can result in long-lasting detrimental effects on her baby’s health, the consequence of poor-quality unbalanced diets and obesity before conception, during pregnancy and breast-feeding is less well appreciated.
+
+
+Women who have unhealthy diets at the time of conception have lower reproductive success (sub-fertility is a growing problem), and are more likely to have a complicated pregnancy and give birth to an unhealthy child.3 Now, new data show that father’s behaviour can also impinge on child’s health.4
+
+
+This is one of the reasons why the current medical approach, which consists of treating diseases only after they are clinically evident, is faulty.5 The message is ‘eat, drink and do whatever you want’, and then when you become sick ‘we will treat you with the most advanced and personalised drugs or surgical procedures’. This is insane!
+
+
+EPIGENETICS AND FUTURE GENERATIONS: LIFE TAKES NOTES ON OUR GENES
+
+
+Findings from experimental studies show that the quality and quantity of the food we eat (among many other things) can change how our genes are working. In other words, genes can be turned off – becoming dormant – or turned on – becoming active – by adjusting chemical tags on specific areas of the DNA. These are technically called ‘epigenetic’ modifications, that affect how cells ‘read’ genes, and which have been shown to play a key role in the development of diseases like obesity, diabetes, cancer or cardiovascular disease, among others.6 
+
+
+These epigenetic modifications do not change DNA sequence, with an analogy being the notes composing the musical score of a symphony. Instead they influence temporal and spatial control of gene activity, akin to how the conductor reads and interprets the notes.7 Epigenetic regulation essentially affects which of the 20,000 genes in the DNA are read in a specific cell, and subsequently how these activated genes produce certain specific proteins that make each single cell behave and work in a definite manner.
+
+
+Why is it important? Well, every single cell of our organism contains exactly the same information required to direct its function. This information is stored in the DNA, which is made up of approximately 3 billion nucleotide bases (basic blocks) and thousands of genes that provide instructions on how to make important proteins that trigger all the biological actions and functions.
+
+
+However, not all the 20,000 genes are expressed (turned on) in every single cell at the same time. This is why a neuron is structurally and functionally different from a liver or skin cell. The different combinations of genes that are turned on or off is what eventually drives the differentiation of embryonic stem cells into specific differentiated cell types. This is simply amazing!
+
+
+Let’s take our analogy further. We need to think of epigenetic regulation of genes as the conductor’s interpretation of a very long symphony. The cells are the musicians, critical units that make up the orchestra. DNA is the conductor’s musical score containing all the instructions for every musician of the orchestra to perform their parts. The DNA sequence is the notes on the musical score, while the genes are particular blocks of these notes that instruct when a musician is to play or pause.
+
+
+The conductor cannot delete the notes (genes) on the score, but he can make adjustments regarding tempo, phrasing, articulation, repetitions of sections, and so on, altering the musical melody for better or worse. This is why the interpretation of Mahler’s Fourth Symphony by Riccardo Muti could be drastically different from the one conducted by Simon Rattle.
+
+
+The problem is that epigenetic modifications also modulate our propensity to develop chronic diseases. What we have discovered in the last few years is that what we eat, how and when we exercise or sleep, our level of stress and many other things, remain imprinted not only in our memory, but also in our DNA, which accumulates several epigenetic marks, in essence influencing our future health and our genetic heritage.
+
+
+BEFORE CREATION: PRECONCEPTION HEALTH FOR STRONG KIDS
+
+
+What we eat and do, well before conception, exerts long-lasting health effects on the next generation and beyond. For instance, the quality and quantity of food we consume before procreation, by turning on or off key genes in reproductive cells (that is the egg and sperm cells that join to form an embryo), act as predictors of future nutritional outlook and therefore fine-tune the functioning of the body.8
+
+
+In experimental animal models, for example, modifications in the expression of specific genes induced by calorie-restricted diets persisted for at least three generations. Offspring of the third generation of their calorie restriction great-grandparents still experienced an extension of lifespan.9 Effects of lifestyle and nutrition of the father, and even the father’s grandfather, on offspring health have been reported in humans as well, possibly mediated by modification in seminal fluid and sperm quality, its epigenetic status and DNA integrity.10,11
+
+
+Accumulating data show that many women of reproductive age are not nutritionally ready for pregnancy, because they are deficient in one or more nutrients, including folic acid, iron, iodine and vitamin D. To show how important this can be, folic acid supplementation two or three months before conception can lower by 70 per cent the risk of delivering a baby with a neural-tube defect, and also the possibility of low birth weight, stillbirth or autism.12-14 Replenishing the folate store also has a positive impact on mothers’ health by reducing the risk of miscarriage and preeclampsia.15
+
+
+An adequate dietary intake of iodine before pregnancy is equally important because even a mild deficiency has been associated with a lower intelligence quotient in the child.16 These are just some of the most striking examples of how important the mother’s preconception nutrition is on the newborn’s health.
+
+
+Teenage years are a particularly sensitive period of life, because many of the healthy or unhealthy behaviours – like the habit of drinking alcohol, smoking, sedentary lifestyle or consuming junk foods – originate during adolescence and extend into adulthood. These habits influence not only the teenagers’ present and future metabolic health, but importantly also increase the risk of their children, grand- and great-grandchildren developing a long list of chronic illnesses. This is why it is so important to shape our health as early as possible in life.
+
+
+WHY HEALTH AND LIFESTYLE IN PREGNANCY MATTER
+
+
+The most crucial time of human development is the nine months that occur from conception to birth: a miraculous journey. Among millions of racing spermatozoa, only one will hit the target and successfully fertilise the female egg. The combined genetic material derived from the fusion of the maternal and paternal DNA informs the early development of the embryo.
+
+
+However, the environmental forces and epigenetic modifications dictated by the mother’s lifestyle play a crucial role in shaping the development of the rapidly growing organism as well. Believe it or not in only eight weeks, through rapid divisions and differentiations, a complex organism with a multi-level body plan is formed starting from a single cell, called a zygote. By week five, the embryo has already reached the size of a peppercorn, and the development of the circulatory, excretory and neurologic systems is well under way. At the end of the first semester, the foetus has developed all the internal organs, which will continue to mature through the rest of the pregnancy.
+
+
+Data from multiple experimental models show that an unhealthy in-utero environment can cause epigenetic and direct toxic effects in the foetus during each one of these sensitive phases of foetal development.17 Everybody knows that maternal smoking has major detrimental effects on intrauterine growth, and increases the risk of pregnancy loss or delivering a newborn with low birth weight. On a positive note, the implementation of legislation for banning smoking in public and private workplaces, in transport, hospitals and other healthcare facilities such as educational institutions has resulted in a 10 per cent reduction in preterm births.18
+
+
+While alcohol and caffeine consumption during pregnancy have been associated with a similar reduction in birth weight, alcohol intake also has negative long-term consequences on the physical, behavioural and cognitive development of the newborn.19,20 Because of its teratogenic effects, children who have been prenatally exposed to alcohol show deficiencies in associative learning, executive functioning and adaptive skills, particularly in the social domain, and emotional regulatory problems.
+
+
+
+
+FOR THE SCIENTIFICALLY MINDED
+
+
+Why metabolic changes in the foetus can have a lifelong impact?
+
+
+It is thought that several metabolic changes in the developing foetus, caused by the mother eating a low calorie and protein diet during pregnancy, are the direct consequence of a ‘survival’ response that prioritises brain development over other less essential organs.21 This results in several detrimental consequences to the child later in life, such as reduced glucose tolerance and kidney ability to remove excess sodium and toxic metabolites. This leads to a higher risk of developing obesity, type 2 diabetes, hypertension and kidney disease. These problems are greatly exacerbated by too much food and rapid catch-up growth after birth.22-24
+
+
+Of course, a reduced insulin secretion or kidney capacity to filtrate salt and protein-derived waste would not be harmful if these individuals continued to be undernourished and remained small, trim and insulin-sensitive, and would limit salt and protein intake.
+
+
+
+
+
+Less known are the effects of both under- and over- nourishment, especially unbalanced high-fat, low-protein diets, on birth weight and associated metabolic outcomes, including kidney and pancreatic function, and glucose metabolism.25,26 Epidemiological data show a consistent effect on developmental programming by unhealthy early nutrition as well.27 
+
+
+Professor Susan Ozanne, Professor of Developmental Endocrinology at the University of Cambridge in the UK, has shown that a mother’s diet low in protein and calories during pregnancy shortens the lifespan of mice, especially if after birth these are fed high-protein diets to accelerate their growth. In this study, however, lifespan was increased by more than 40 per cent in mice that were fed properly during pregnancy (and born with a normal birth weight), but received less protein during the weaning phase.28,29 This experiment well illustrates the importance of the food we consume during the very early stages of our existence on our future health and potentially life expectancy.
+
+
+This doesn’t just apply to experimental animals. It is well known that in infants born underweight (birth weight less than 2.5 kg/5½ lb), who quickly regain the weight, experience an increased risk of developing obesity, diabetes, hypertension, metabolic syndrome and cardiovascular disease.30
+
+
+We know that the Pima, Native Americans of Arizona and Mexico, who were born in environmental conditions of food scarcity and abundant physical activity, when exposed to a diet rich in calories and proteins (such as the American diet) have a much greater risk of developing diabetes, hypertension and cardiovascular diseases.
+
+
+Most people don’t realise that over-nutrition during pregnancy is just as detrimental. Excessive consumption of empty calories and animal protein during pregnancy, for example, is strongly associated with an increased risk of the offspring becoming overweight by the age of 20.31
+
+
+It is well known that obese or type 2 diabetic pregnant women, have a much higher risk of giving birth to a large baby with a birth weight greater than 4.5 kg (10 lb), but less known is that these children will have a much higher risk of becoming obese, diabetic, cardiopathic and of developing cancer.32
+
+
+Anyone born overweight has a higher probability of developing breast, colon, or prostate cancer.33-35 In contrast, there is strong evidence that moderate-intensity physical activity during pregnancy can contribute to lowering the risk of excessive gestational weight gain, gestational diabetes, and symptoms of post-birth depression.36
+
+
+HEALTHY BIRTH: HOW DELIVERY MODE AND EARLY NUTRITION CAN SHAPE THE NEWBORN’S HEALTH 
+
+
+During a natural birth, a wide range of bacteria, viruses and other microorganisms that dwell in the mother’s birth canal and vagina will colonise the gut of the newborn for the first time. Accumulating data show that the first strains of bacteria that settle in our intestine at birth remain there for the rest of our lives, heavily influencing the development of our immune system, and the risk of developing allergic, autoimmune and inflammatory disorders.37 Some studies suggest that even the child’s cognitive brain development may be influenced by the metabolites produced by gut microbiota.38 
+
+
+It is obvious that if we are born naturally by passing through the vaginal canal, the types of bacteria that will colonise our gut will be totally different from those acquired during a caesarean delivery. The operating theatre by definition is a sterile venue, while the birth canal is host to a myriad of microorganisms, whose composition changes with diet and other behavioural habits. It is also clear that if the baby at birth immediately attaches to the mother’s breast, it will be taking in a mixture of bacteria present on the breast’s skin and in the mammary gland.
+
+
+Lactobacillus bacteria, among the first to colonise the newborn’s intestine, come from the vaginal mucosa (unless the mother has taken antibiotics just before birth).39 Bifidobacteria, like Lactobacilli, is also very important in preventing allergic diseases; it originates in mother’s milk40 and thrives on the nutrients that are contained in it.41 Bacteroides, crucial for the maturation of the immune system, come from the contact of the newborn with tissues surrounding the anal mucosa of women during childbirth.42
+
+
+Of course, as we have already discussed, a mother’s diet and lifestyle are crucial in affecting which bacteria reside in the gut.43 What we eat also influences the pH of the skin and the type of bacteria that live on our bodies. Unhealthy diets rich in processed and animal foods induce an imbalance in the types of organisms present in a person’s microflora, which contributes to an increased risk of developing multiple chronic diseases.44
+
+
+In contrast, a diet rich in vegetable dietary fibre results in gut microbiota modifications which help certain immune cells, called T regulatory lymphocytes, that are important for the prevention of many allergic and autoimmune diseases.45 Recent data suggest that the bacteria living in our gut can even modulate our individual response to many medicinal drugs, both in terms of effectiveness and adverse effects.46 This is important because it means that differences in drug metabolism can be explained, at least in part, by the variations in our microbiome, which depends on the food we have consumed.
+
+
+HEALTHY EATING FOR BREASTFEEDING
+
+
+There is no doubt that infants who are breastfed are healthier than those drinking milk formula, but the quality of a mother’s diet can dramatically alter her milk’s composition and its concentration of vitamins, minerals and phytochemicals.47 For instance, data from a randomised trial have demonstrated that high fruit and vegetable consumption significantly increased total carotenoid levels in breast milk, with obvious implications for the newborn’s health.48 
+
+
+But what many people do not realise is that the early exposure of the infant to various milk flavours – which are related to the type of food consumed by the mother – will also influence the infant’s hedonistic response, that is, the drive to eat the same foods to obtain pleasure, for the rest of their life.49
+
+
+
+
+BREAST MILK: PERFECT NUTRITION FOR BABIES
+
+
+Breast milk has been designed by Mother Nature to provide the perfect combination of nutrients and antibodies essential for the growth and development of the newborn. Cow’s milk, for example, is finely tuned to meet the nutritional requirements of the calf, which has a significantly higher growth rate than a human newborn. Table 2 illustrates that the protein content in 100 ml (3½ fl oz) of human milk is 1.3 g, which is less than half that of whole cow’s milk (3.3 g). This is because the concentration of protein in milk is strictly linked to the time needed for a particular animal species to grow in size. On average a calf’s weight doubles in 47 days, while for a human newborn it takes 180 days, and therefore the calf needs more proteins and minerals such as calcium to support bone growth as well.
+
+
+
+
+
+
+
+
+
+
+
+HUMAN MILK (100 ml/3½ fl oz)
+COW’S MILK (100 ml/3½ fl oz)
+
+
+
+
+Protein (g)
+1.3
+3.3
+
+
+
+
+Casein (%)
+40
+82
+
+
+
+
+Seroproteins (%)
+60
+18
+
+
+
+
+Lipids (g)
+3.6
+3.6
+
+
+
+
+Saturated (%)
+47.5
+60
+
+
+
+
+Monounsaturated (%)
+39
+37
+
+
+
+
+Polyunsaturated (%)
+13.5
+3.7
+
+
+
+
+Carbohydrates (g)
+7
+4.8
+
+
+
+
+
+Lactose + Oligosaccharides
+Lactose
+
+
+
+
+Minerals (mg)
+210
+720
+
+
+
+
+
+Table 2. Composition of human milk versus cow’s milk
+
+
+Cow’s milk, which promotes a harmonic growth of the calf, can kill an infant due to the high concentration of proteins and minerals that damages the newborn kidney and liver. One hundred millilitres of cow’s milk contains 720 mg minerals, while human milk has just 210 mg of mineral salts.
+
+
+The structural composition of proteins, fats and carbohydrates is very different. Human milk contains less casein and more whey proteins, oligosaccharides and polyunsaturated fatty acids than cow’s milk. Some components (sialylated oligosaccharides) of human milk can improve immune function and increase bone formation.50
+
+
+
+
+IF POSSIBLE, BREASTFEED YOUR BABY, IT WILL IMPROVE YOUR HEALTH AS WELL
+
+
+The World Health Organization recommends mothers feed their babies only breastmilk for the first six months. No water, other fluids or solid food should be added, until complementary foods are introduced at six months of age.51 Formula milk is just food, while maternal milk contains, in the right proportions, protein, fat, lactose, glucose, fructose and galactose, iron, minerals, water, enzymes, hormones and most importantly antibodies (that formula powder does not have) that protect the newborn from infections.
+
+
+The immune system at birth is not fully matured, and develops slowly during the first five years of life.52 Breastfeeding started as soon as possible, ideally within the first hour of delivery, is associated with a much lower incidence of infections (like diarrhoea, otitis, bronchitis, pneumonia and urinary infections). In the ‘Millennium project’, which examined 15,890 infants, six months of exclusive breastfeeding was associated with a 50 per cent reduction in the risk of hospitalisation for diarrhoea and by 25 per cent for respiratory tract infections; this protection lasted at least up to school age.53 The early introduction (before the fourth month) of formula milk and solid foods decreases this protection.54
+
+
+Some studies suggest that babies who are breastfed also have better cognitive development and are psychologically healthier, probably thanks also to a stronger maternal-infant bond that develops because of the maternal-infant skin-to-skin contact.55,56 When the newborn attaches to the breast, a symbiotic relationship is created. The close contact with the mother’s body provides the newborn with all the biological and emotional information (heart, respiratory and circadian rhythms) that are necessary to maintain physiological harmony. Newborns use their mother to help regulate their own metabolic systems and to keep their body at ‘tempo’. Most importantly, breast milk does not need to be prepared; it is pure and is consumed by the baby at the right temperature and quantity, whenever needed.
+
+
+But that’s not all. Breastfed children also experience a reduced likelihood of developing allergic diseases (e.g. asthma, atopic dermatitis) and autoimmune diseases (type 1 diabetes mellitus).57 The risk of developing obesity and type 2 diabetes is also lower.58,59
+
+
+In two randomised clinical trials of formula-fed infants, those who were fed a higher-protein content formula at birth had a much higher BMI and body fat later in childhood (five to eight years of age) than those consuming the standard or lower-protein formula.60,61 The higher protein intake caused an increase in blood concentrations of branched-chain amino acids, which translated into insulin resistance and increased insulin levels.62
+
+
+
+
+
+BREASTFEEDING PROMOTES MOTHER’S HEALTH
+
+
+The great thing about breastfeeding is that it protects both the child and the mother.63,64
+
+
+Some of the immediate benefits of initiating breastfeeding within one hour of delivery are:
+
+
+• reduced bleeding after childbirth
+
+
+• a faster shrinking of the volume of the uterus
+
+
+• a faster return to pre-pregnancy body weight.
+
+
+The long-term benefits of breastfeeding are:
+
+
+• reduced risk of developing type 2 diabetes. Women who breastfed their infants experienced a 20–30 per cent lower risk for each year of breastfeeding.65
+
+
+• a lower risk of developing breast and ovarian cancer; reduced by 4–8 per cent for every five to 12 months of breastfeeding.66,67
+
+
+
+
+BALANCING NUTRITION IN OUR GROWING CHILDREN THROUGH PUBERTY
+
+
+We know that underfeeding our growing children results in stunted growth, however overfeeding them, especially with ultra-processed energy-dense foods and excessive animal products results in other detrimental consequences. One is overweight and obesity, the other is a rapid and excessive growth that leads to high stature and early puberty. Indeed, average adult height, which has increased markedly in many countries during recent generations, is positively associated with an elevated risk of colon, prostate and breast cancer, as shown in Figure 11.68-70
+
+
+
+
+Figure 11: Relationship between girls height at 12 years old and incidence of breast cancer 30 years later among Japanese women 40 to 44 years of age.71
+
+
+Over-nutrition during child development, which is correlated with girls’ height and weight, is also correlated with age at first menstruation.72 An early menarche is a well-established risk factor for the development of breast cancer, and in many developed countries it is now happening in girls aged around 10 to 12 years, four or five years earlier than for our grandmothers. It is estimated that for each year earlier that menarche occurs in a girl, the probability of her developing breast cancer increases by 5 per cent.73
+
+
+Not only early menarche, but also rapid growth in the period of the greatest development of the mammary gland (between eight and 14 years of age), is a powerful risk factor for breast cancer. This is because, even if DNA mutations accumulate across the entire lifespan, the most rapid build-up occurs between the first menstruation and the first pregnancy, a period in which breast cells, especially stem cells, undergo rapid proliferation and differentiation in order to develop into fully developed mammary glands that produce milk. During this crucial time the risk is higher because any mutated cell grows at a faster pace and is rapidly multiplying.74,75
+
+
+More cell proliferation translates into more random DNA mutations. Indeed, after the first breastfeeding period, when the mammary gland is fully differentiated, the breast cells seems to be more cancer-resistant.76 This is the reason why women who do not have children, or procreate later in life and do not breastfeed have a much higher risk of developing breast cancer.77
+
+
+Therefore, limiting nutrition and providing a wide range of nutritious food to maintain a healthy normal weight during early childhood and puberty not only prevents obesity, type 2 diabetes and cardiovascular disease, but also prevents accelerated growth in children and reduces the risk of cancer in adulthood.78
+
+=== PAGE 14 ===
+THE PATH TO LONGEVITY
+
+
+
+
+
+
+CHAPTER SEVEN
+
+DIET QUALITY MATTERS
+
+
+When I started to work in this field almost 20 years ago, the belief was that only the reduction of calories, regardless of nutritional quality, was responsible for the anti-ageing effects of calorie restriction. I still remember my discussions with Professors Edward Masoro and Richard Weindruch, two giants of calorie restriction research in rodents, who were adamant that the nutrients of a diet were irrelevant. They both stated with force that: ‘Only calories were important!’
+
+
+Now we know that this is not true. The types of foods our meals comprise are key, and the macronutrient composition as well.1 It is not true that ‘a calorie is a calorie’, at least from a metabolic point of view. When we practise calorie restriction or time-restricted feeding, eating just half a hamburger, half a bag of French fries and half a glass of sweetened soda is not a viable option if we are interested in healthy longevity, and not merely in shedding some extra kilos.
+
+
+The hypothesis that only calorie restriction was effective in extending lifespan was primarily based on a flawed interpretation of experimental data showing that 40 per cent calorie restriction, but not 40 per cent protein restriction, increased lifespan in rats.2 However, the protein-restricted rats were not food restricted, because their growth rate was normal, a point overlooked by the authors of the study. A subsequent series of studies in many experimental animal models has clearly demonstrated that a reduction in specific nutrients, in particular dietary protein, can preserve health and extend lifespan (even if at lesser extent), independently of calorie intake.3
+
+
+Determining the best overall intake and dietary ratios of protein, carbohydrate and fat is important, because, as I will explain, eating too much protein is not good for our health.4 However, the effects of reduced consumption of a specific macronutrient will depend partly upon the composition of the rest of the diet and the quality source of the macronutrients. If we reduce our protein intake, we must either increase the consumption of carbohydrates or fat, or both. But which type of carbohydrates? Should we eat refined flour, sugar and high-fructose corn syrup or complex wholegrain carbohydrates and legumes? Should we consume animal fat and margarine or monounsaturated-rich extra virgin olive oil, avocado and nuts? 
+
+
+HOW MUCH PROTEIN SHOULD WE EAT?
+
+
+High-protein diets and supplements are very trendy nowadays. People are obsessed with proteins and believe that eating plenty of them will be instrumental in losing weight, gaining muscle mass and staying healthy. The global protein supplements market size is expected to reach US$21.5 billion by 2025, according to a new report by Grand View Research, Inc.
+
+
+Because of this new fad (that has been smartly advertised), almost every person I know favours foods rich in animal protein and tries to avoid any type of carbohydrate. For these people, a typical breakfast might consist of milk or yoghurt, omelette with various vegetables (fried in butter or vegetable oil) or scrambled eggs and bacon; for lunch grilled chicken or salmon with vegetables; and for dinner a steak, pork chops or a cheeseburger (no bun), served with vegetables and salsa sauce. Snacking on protein-packed bars and drinks in the morning, afternoon and at bedtime is also part of this daily picture.
+
+
+At many restaurants, a typical menu consists of beef, lamb, chicken or fish as the main courses, accompanied by the usual few strips of carrots and broccoli in quantities that merely add some colour. At the gym, people are advised by their personal trainers to consume lots of meat, egg whites, high-protein bars, shakes and supplements.
+
+
+The fad started in 1972 when Dr Robert Atkins published his first book ‘Dr Atkins’ Diet Revolution’, which sold tens of millions of copies. His 2002 followup book, ‘New Diet Revolution’, made high-protein diets and fortified food products even more trendy. Since then, many other popular books on the benefits of low-carb diets for weight loss have been published, such as the Dukan diet, the South Beach diet, the Paleo and the Ketogenic cookbook, among many others. Because of this and other campaigns, high-protein foods have acquired an aura of health and goodness.
+
+
+But where are the scientific data supporting the claimed, magical effects of low-carb diets? Are these diets really healthy or potentially dangerous for your health?
+
+
+Supporters believe that high-protein diets and fortified products reduce hunger, increase the capacity of the body to burn fat, and make people lose more body weight than other diets while minimising the loss of lean body mass. However, the evidence for these statements is very weak at best.5
+
+
+Multiple observational studies, including the EPIC study (one of the largest cohort studies in the world, with more than half a million participants recruited across 10 European countries and followed for almost 15 years), have found that high-protein intake is associated with an increased risk of gaining weight and becoming obese.6 In addition, the results from the most recent randomised clinical trials revealed that high-protein intake does not result in long-term greater weight loss than standard-protein intake and has only a very small effect in preserving lean body mass (about 700 g after 10 per cent weight loss).7 
+
+
+Some small studies have found that in the short-term (first three months), dieters on the low-carb diets experience greater weight loss than those on a low-fat diet, presumably because short-term adherence to a low-carb diet is easier. Most people love meat and cheese, and they can get away with eliminating starchy foods for some time.
+
+
+However, a large multicentre clinical trial found no differences in weight, fat or bone mass between people consuming a low-carbohydrate diet (20 g of carb per day) or a calorie-restricted low-fat diet (1200 to 1800 kcal/d; ≤30 per cent calories from fat) at six, 12 or 24 months.8 Moreover, the participants who consumed the low-carb diet reported more adverse symptoms, such as bad breath, hair loss, constipation and dry mouth. A more recent large randomised clinical trial published in JAMA (
+Journal of the American Medical Association) shows there is no significant difference in weight change over a 12-month period between a healthy low-fat diet versus a healthier version of the low-carbohydrate diet.9
+
+
+DOES EATING MORE PROTEIN INCREASE MUSCLE MASS?
+
+
+The claims that high-protein diets or protein-fortified foods are important for building muscle mass and reducing muscle wasting during weight loss or ageing is also another scientifically unsupported myth. Yes, it is true that consuming a high-protein diet can reduce muscle loss during weight loss, but the effect is very small and, most importantly, can have serious detrimental effects on metabolic health.
+
+
+Data from a comprehensive systematic review show that eating a high-protein diet can preserve at the most 400 to 800 g (14–28 oz) of lean body mass in people who have lost 5–10 per cent body weight with a calorie restriction diet.10 A well-conducted clinical trial by my colleague Bettina Mittendorfer from Washington University showed that protein supplementation during 10 per cent weight loss in obese postmenopausal women resulted in a mere 200 grams (7 oz) (bilateral) sparing of thigh muscle mass without any change in muscle strength.11
+
+
+Moreover, accumulating data show that high protein intake has no proven beneficial effect on muscle mass in individuals who consume weight-maintaining or high-calorie diets. Data from the Framingham Third Generation Study show that muscle mass of arms and legs did not differ between people who consumed 1.1g of protein per kg of body weight per day and those eating 1.8 g per kilogram of bodyweight per day.12
+
+
+This finding is consistent with the results from multiple randomised clinical trials demonstrating that:
+
+
+• daily supplementation with 56 g of protein for 6 months did not increase lean mass in overweight or obese men and women13
+
+
+• daily supplementation with 30 g of protein for 24 months did not help maintain muscle mass in older women14
+
+
+• daily supplementation with 22 g protein per day for three months or 40g for six months did not increase the exercise-training induced increase in the size of skeletal muscle, even in healthy young adults15–17
+
+
+• consuming a high-protein diet (25 per cent of energy from protein) did not induce more gain in lean body mass than a diet containing 15 per cent of energy from protein.18
+
+
+
+
+WHAT IS A HEALTHY PROTEIN INTAKE?
+
+
+Proteins are essential nutrients. We need them to maintain health. But how much? According to the Institute of Medicine, a non-profit organisation affiliated to the National Academies of Science in the United States, the estimated average protein requirement (EAR) for adults is 0.6 g per kilogram of body weight a day. It has proposed that the recommended daily intake (RDI) for protein needed to meet the requirements of 97.5 per cent of the population is 0.8 g per kilogram of body weight a day.19 The FAO/ WHO/UNU and European Food Safety Authority Population Reference Intake (PRI), which is considered adequate for all adults, is 0.83 g per kilogram of bodyweight a day.20
+
+
+
+
+
+
+Figure 12: Optimal protein intake21
+
+
+What this means is that if your body weight is 70 kg (154 pounds), you should consume about 58 g (2 oz) of protein per day in terms of the PRI. By the way, this value is more or less what the centenarians of Okinawa had been consuming for centuries. This means that too many people in Western countries, and now even in many developing countries, eat much more than they need – on average 1.3 g of protein per kg of bodyweight every day. In a 70-kg man that means 90 g (3.17 oz) per day.
+
+
+
+
+These and many other studies clearly show that protein supplementation is essentially ineffective for increasing muscle mass22-26 and strongly suggest that the marked effect of weight-bearing exercise alone is mostly responsible for maintaining and increasing muscle mass when consuming an adequate intake of protein.
+
+
+Well-conducted clinical studies show that the synthesis of new skeletal muscle protein reaches a plateau when we consume about 30 g of protein at each meal.27,28 All the excess is oxidised and at the same time activates the pro-ageing IGF/mTOR pathway.29 Eating more protein than what is needed, therefore, will not increase muscle mass, but will accelerate ageing and increase the risk of developing many chronic diseases.
+
+
+HIGH-PROTEIN DIETS PROMOTE DISEASE AND AGEING
+
+
+A growing body of data demonstrates that high protein intake in humans is unhealthy, correlating with an increased risk of diabetes and cardiovascular disease.30-34 The risk of developing type 2 diabetes has been estimated to increase by 20–40 per cent for every 10 g of protein consumed in excess of 64 g (2.25 oz) per day.35-37
+
+
+In contrast, reducing protein intake seems to be beneficial for metabolic health.38 Our group, in collaboration with Dudley Lamming of the University of Wisconsin, has found that a moderate reduction in protein intake (close to the intake consumed by the centenarians of Okinawa) improves metabolic health in both humans and mice. Humans fed isocaloric 7–9 per cent protein diets, lost 2.6 kg (5.7 lb) in only four weeks and experienced a significant decrease in fasting blood glucose levels.39 We also observed a doubling of the levels of an important pro-longevity hormone, called FGF21,40 in subjects fed this lower protein diet. In the parallel study, the mice fed the 7 per cent protein diet gained less weight than mice on the standard 21 per cent protein control diet over the course of two months.41 This was despite the low-protein diet mice consuming more food.
+
+
+In another clinical trial, Bettina Mittendorfer showed that in obese individuals high protein intake (1.3 g of protein per kg of body weight), but not a normal protein diet (0.8 g per kg of body weight), prevents the usual improvement in insulin sensitivity induced by 10 per cent weight loss, which is one of the main metabolic goals of weight loss.42 This means that despite these obese women on the high-protein diet having lost 10 per cent of their body weight (and a considerable amounts of visceral and liver fat), they were still insulin resistant and therefore at increased risk of developing type 2 diabetes. As explained, insulin resistance and compensatory high levels of insulin trigger the activation of the insulin/IGF pathway that promotes accelerated ageing and cancer.
+
+
+Some epidemiological studies even suggest that high protein intake may increase overall mortality. In one study of 6381 adults from the National Health and Nutrition Examination Survey, men and women aged 50 to 65 who consumed a high-protein diet had a 75 per cent increase in overall mortality and a four-fold increase in cancer and diabetes mortality during the 18-year follow-up.43 Studies in multiple experimental animal models support these data. 
+
+
+Among the three macronutrients, protein has been found to be the most likely to influence ageing and mortality. Across many species of animals, the greatest longevity is generated by diets that are lower in protein and higher in carbohydrates, where the optimum ratio of protein to carbohydrates is about 1:10, with the protein content of the diet as low as 10 per cent or less.44
+
+
+In mice, the median lifespan progressively increased up to 30 per cent as the dietary protein-to-carbohydrate ratio was decreased.45 Interestingly, the longest-living population in the world, the people of the Japanese island of Okinawa, have traditionally eaten a diet where the protein intake is 9 per cent.
+
+
+These experimental animal and human studies are very important because they demolish two misconceptions:
+
+
+1. A calorie is simply a calorie.
+
+
+2. High-protein diets are good for health and important to avoid obesity, build muscle and live a long and healthy life.
+
+
+The data available are clear: we must avoid consuming too much protein on a daily basis, especially animal protein (rich in branched-chain and sulphur amino acids), because it increases our risk of getting fat, developing diabetes, cardiovascular diseases and cancer and, most likely, dying prematurely.
+
+
+THE QUALITY OF PROTEIN IS MORE IMPORTANT THAN QUANTITY
+
+
+Many thousands of different proteins exist, each one formed by long and convoluted strings of peptides. The building blocks of proteins are amino acids. There are 20 different types of amino acids; nine of them (leucine, isoleucine, methionine, phenylalanine, valine, threonine, tryptophan, lysine and histidine) are essential, which means they cannot be made by our bodies, and therefore must be supplied with diet.
+
+
+ANIMAL PROTEIN
+
+
+Meat, eggs and cheese do contain all the required amino acids. However, when we eat animal products we are also consuming:
+
+
+• excessive amounts of saturated fat, which drives hypercholesterolemia46
+
+
+• choline and l-carnitine, which when fermented by gut bacteria produce a substance (called TMAO) that accelerates the formation of coronary atherosclerotic plaques47
+
+
+• excess iron, which drives oxidation and colon cancer48
+
+
+• high levels of methionine and branched-chain amino acids, which by activating the IGF/mTOR pathway can promote insulin resistance, type 2 diabetes, cancer and accelerated ageing.49
+
+
+Consistently, data from randomised controlled trials demonstrate that consuming high-protein diets (comprising dairy and meat products and whey protein supplements) causes a drastic reduction in insulin sensitivity and an associated increase in blood insulin levels.50,51 In an another trial of patients with type 2 diabetes, high consumption of chicken, fish, eggs, low-fat milk and cheeses prevented the expected improvements in glucose metabolism and insulin sensitivity induced by a two-month weight loss intervention.52
+
+
+These data support findings from epidemiological studies, where the association between total protein consumption and type 2 diabetes was largely explained by animal protein intake, whereas there was no association, or even an inverse association between plant protein consumption and type 2 diabetes.53,54
+
+
+
+
+Is it true that only animal foods contain the right and complete proportion of all the essential and non-essential amino acids, and that without consuming an adequate amount of animal protein daily we cannot build muscle mass and function well?
+
+
+Have you ever noticed the impressive muscle mass of a Shire horse, or a Holstein bull? They are herbivores; they eat only grass, hay and some whole grains such as oats. Typically, most adult horses require only 8–10 per cent protein in their diet. The same is true for African elephants, which can weigh up to 10.4 tons and are the largest and heaviest animals on earth, and for the silverback male gorillas, which can weigh up to 260 kg (580 lb).
+
+
+This is because plant foods contain all the essential amino acids, even if in different proportions. Legumes, for instance, are high in lysine, but low in tryptophan and methionine. In contrast, whole grains are low in lysine but high in tryptophan and methionine. A meal of brown rice and lentils or durum wheat pasta with chickpeas, therefore, provides a complete protein – no different from the protein found in eggs or meat. That is why it’s important to combine whole grains and legumes some time during the day.
+
+
+
+
+PLANT PROTEIN
+
+
+Why the metabolic effects of plant proteins differ from those of animal proteins is unclear. It may be due, at least in part, to the differences in their amino acid profile. In a recent study, we found that feeding mice a diet specifically with less branched-chain amino acids (found in dairy products, meat, chicken, fish and eggs) is sufficient to reduce body weight (and fat) and blood glucose levels.55 Dietary branched-chain amino acids have also been shown to play a crucial role in promoting insulin resistance and cancer development, and in humans, predict cancer mortality risk.56,57 Consistently, in another study we found substituting plant for animal proteins markedly inhibited prostate and breast cancer growth in human xenograft animal models of cancer.58 In these xenograft models, human tumour cells are transplanted into immunocompromised mice that do not reject human cells. 
+
+
+It is also possible that the neutral or protective effect of plant protein consumption on type 2 diabetes and cancer risk may be due to increased consumption of beneficial bioactive substances that are associated with dietary plant proteins. Finally, epidemiological data suggest that substituting plant protein for animal protein is also associated with lower mortality.59
+
+
+In particular, the risk of death from all causes among participants of Harvard’s Physician and Nurse Health Studies was 34 per cent lower when 3 per cent of energy from plant protein was substituted for an equivalent amount of protein from processed red meat, 12 per cent lower for unprocessed red meat, and 19 per cent lower for egg.60
+
+
+These epidemiological data are in line with those of animal studies showing that in rodents restriction of methionine, a key essential amino acid found in high concentrations in meat and dairy, extends average and maximal lifespan.61 Restricting methionine to about 65–80 per cent of standard intake increased the lifespan of rats and mice by up to 30 per cent and reduced their glucose, IGF-1 and insulin levels.62 Plant-based proteins are lower in methionine than animal proteins, which may explain, at least in part, their health and anti-ageing benefits, which have been documented in some human populations eating predominantly plant-based diets.
+
+
+
+
+Figure 13: Relationship between dietary saturated fat intake and blood LDL-cholesterol levels.63
+
+
+FAT: IS DIETARY FAT OUR REAL ENEMY?
+
+
+The nutritional gridlock so many Americans, European and Australians are now in is largely a result of a misinterpretation of dietary recommendations that created phobias of fat and then carbohydrate. It began at the end of World War II, when US and North European newspapers began reporting on a drastic increase in deaths from heart attack in relatively young and apparently healthy men.
+
+
+Several observational studies were put in place (including the famous Seven Countries study), which showed a direct correlation between dietary animal fat intake, in particular saturated fat, and blood cholesterol levels, a major risk factor for heart disease. For every 1 per cent increase in calories from saturated fat, blood LDL-cholesterol rises by 2 per cent.64 
+
+
+Because of these findings, doctors and nutritionists started to recommend their patients substitute food rich in animal fat with alternatives rich in carbohydrates and vegetable fat, such as exchanging butter with the newly developed margarines prepared with trans fatty acids. We now know margarines are worse than butter and cream in increasing blood cholesterol, inflammation and the risk of heart attack.65
+
+
+The result of this over-simplistic approach was the explosion of an unprecedented epidemic of obesity and related chronic diseases. The real problem was that dietary fat was not substituted with healthy sources of carbs, but with highly processed foods such as white bread, polished rice, sugar, all kind of sweets, fruit juice, sweetened yogurts, and plenty of soft drinks.
+
+
+Then, because of the obesity crisis, in the early 2000s a new fad began focusing on reducing carbs and consuming high-protein diets and, more recently, high-fat diets (the ketogenic diet). The enemy, the ‘bad guy’, is now carbohydrate. But the words ‘carbohydrate’ or ‘fat’ are generic and potentially misleading. It is, instead, essential to distinguish between healthy fats and bad fats, and healthy carbs and bad carbs.
+
+
+NOT ALL FAT IS CREATED EQUAL
+
+
+Vast differences exist in the composition of fats from plant and animal origin. In the case of animal fats, what the animal eats also influences the final fatty acid composition. Saturated fats, for example, found in meats and dairy products, raise blood levels of cholesterol. But extra-virgin olive oil, avocado, nuts and fish, which contain primarily monounsaturated and polyunsaturated fatty acids, do not increase cholesterol and protect the heart.
+
+
+Data from the Nurses’ Health Study and other observational studies suggest that fats from olive oil and other monounsaturated fats can even reduce the risk of coronary heart disease.66 Substituting monounsaturated fat for saturated fat reduces low-density lipoprotein (LDL)-cholesterol without affecting the good HDL-cholesterol.67
+
+
+Another set of data suggest that monounsaturated fats, unlike carbohydrate, reduce blood sugar and triglycerides in adult onset diabetes.68 Even the word ‘monounsaturated’ fat does not mean much, unless we know the source of it. A recent study found that monounsaturated fatty acids from plant origins, such as olive oil and avocado, are associated with lower cardiovascular and cancer death rate, but monounsaturated fatty acids from animal sources are related to higher mortality.69
+
+
+What about polyunsaturated fat intake? Should we increase the consumption of oils rich in these fats, such as corn or sunflower oil? Multiple animal studies show that high intake of oils rich in omega-6 polyunsaturated fat promotes inflammation, coronary thrombosis and cancer.70,71 These results have not been confirmed yet in human studies, but I recommend limiting the consumption of vegetable oils rich in polyunsaturated fatty acids (PUFA); also, they quickly become rancid if left at room temperature and are often extracted with chemical solvents.72 I advise using cold-pressed extra-virgin olive oil, in moderation, as the main condiment for our food, because it is an excellent source of vitamin E and other precious phytochemicals.73 
+
+
+CARBS: HEALTHY VERSUS UNHEALTHY CARBOHYDRATES
+
+
+There are many legends about the consumption of carbohydrates, the main one being that they make you fat and must be avoided as much as possible. But this belief is based on false premises, as well as a misunderstanding of the scientific literature.
+
+
+Foods rich in carbohydrates are cereals (wheat, rice, maize, barley, millet, oats, rye, triticale and sorghum), starchy vegetables (potatoes, corn, rice), fruits, beans, sweets, soft drinks, honey and, of course, brown and white table sugars. Sugars are simple and starches are complex carbohydrates, but ultimately all of them are broken down into glucose and absorbed into our blood. This occurs faster for free sugars (e.g. table sugar and corn syrup, which are added to soft drinks and jams, biscuits and sweets) and a bit slower for starch found primarily in potatoes, rice, corn and all other cereals.
+
+
+The problem is that starchy foods from highly processed grains, such as white bread and white rice, which have been stripped of their fibre, behave just like simple sugar. They are quickly digested and absorbed, causing steep spikes of blood glucose, which in turn trigger big rises of insulin. The high amount of insulin released by the pancreas to lower blood glucose can overshoot the mark and result in rapid and sharp declines in blood glucose, which in turn induces appetite, creating a vicious circle of hunger, fat deposition and obesity.
+
+
+The food matrix and the fibre properties found in whole foods are mostly lost when whole grains are milled into refined flours74,75 or when fruit or vegetables, such as apples, oranges or carrots, are juiced.76 And adding fibre supplements does not reintroduce the lost structural food matrix properties found in unprocessed plant foods.
+
+
+In unrefined or minimally refined whole grains, the fibre-rich cell wall restricts the rate at which starch and sugars are digested and absorbed in our small intestine. Slow-releasing carbohydrate foods have multiple beneficial health effects.
+
+
+Carbohydrates that slowly release glucose and have a low glycaemic index* induce satiety and decrease hunger, therefore reducing the risk of obesity.77 Both low-glycaemic foods and whole grains offer protection from the risk of developing type 2 diabetes, coronary heart disease and colorectal cancer. For example, regular consumption of whole grains induces a 20–40 per cent reduction in the risk of cardiovascular disease and a 20–30 per cent decrease in the risk of diabetes.78-80
+
+
+As always things are a bit more complicated than we would like them to be, because the rate of glucose absorption and its concentration in our blood is influenced by many other factors, such as:
+
+
+• the total carbohydrate content of the food, also called glucose load
+
+
+• the fat and protein content of the added meal components
+
+
+• the type of food processing
+
+
+• the volume and frequency of our meals
+
+
+• the timing since our last bout of physical exercise
+
+
+• our body weight and metabolic health.
+
+
+These factors modify the levels of circulating insulin in our blood and the clearance of glucose from blood into our muscles, liver and fat cells. For example, white bread and carrots have similar glycaemic index values, but carrots have much lower carbohydrates. But you would not eliminate carrots from your diet, because (despite their high glycaemic index) they provide only a small percentage of the total carbohydrate load and, more importantly, lots of healthy vitamins and other phytochemicals.
+
+
+In contrast, foods like baked potatoes and French fries, white bread (especially the sugar-enriched buns used for burgers), white rice, rice cakes, cornflakes, pretzels and instant oatmeal should be eliminated or drastically reduced from our diet because they possess both a very high glycaemic index and a very high glucose load. At the other end of the spectrum, whole grains (brown rice, farro, barley), legumes (chickpeas, lentils, fava beans, black beans), and some fruits (berries, apples, prunes) have a smaller effect on blood glucose. Most green vegetables (lettuce, cabbage, broccoli, spinach, arugula, chard, kale) have so little an effect as to be almost undetectable.
+
+
+How we process and cook our carbohydrates is also very important. For instance, food should not be overcooked, as this changes the starch’s structure, and modifies how fast carbohydrates are digested and absorbed. For example, when rice – especially white rice – is overcooked in water, the starch granules get disrupted and gelatinised into a form easily available to pancreatic amylases, the enzymes that break up starch into simple sugar units.81
+
+
+Spaghetti cooked ‘al dente’ behaves differently because of the dense food matrix of the durum wheat flour, which is digested more slowly than white rice and induces a much lower glycaemic spike.82,83 A trick to help lower the absorption of carbs is to add extra-virgin olive oil to our meal, because this is known to slow the absorption of carbohydrates into our intestine.84 
+
+
+FIBRE
+
+
+Beneficial effects of dietary fibre
+
+
+A heathy diet should contain lots of dietary fibre. For instance, people consuming a traditional Mediterranean diet consume at least 45 g (1.6 oz) of dietary fibre per day, particularly insoluble fibre. This is more than triple what is in the usual Western diet (on average 14 g/day). A cup of cooked brown rice, for example, contains 3 g of fibre, while a cup of white rice has only 1g. In 100 g (3½ oz) of cooked lentils there is 8 g of fibre, while 100 g (3½ oz) of beef has no fibre at all. To illustrate further, Table 3 shows the major differences in dietary fibre and other key nutrients in different processed and unprocessed foods.
+
+
+
+
+Table 3. Fibre and total nutrition content of 100 g (3½ oz) of different foods
+
+
+If we eat 2 cups of organic brown rice, 1 cup of lentils, 20 almonds, 1 cup of green cabbage, 1 cup of spinach, 2 medium carrots, 1 apple, 1 orange, 2 tablespoons of olive oil, the juice of 1 lemon and 1 tablespoon of flax seeds in one day, we will obtain 73 g of fibre in only 1886 kcal, 76 g of proteins, 64 g of fat (with only 4 per cent saturated fat) and more than 100 per cent of the recommended daily intake for each nutrient with the exception of vitamins D and B12.
+
+
+Data from a large European epidemiological study suggest that people who consume only 14 g of fibre per day have a 30 per cent higher risk of mortality than those consuming 30 or more grams per day.85 Other epidemiological studies suggest that individuals who consume at least 25–29 g of fibre per day have a reduced risk of dying of diabetes, heart attack, and colorectal and breast cancer.86 In these studies, for each increase of 10 g of fibre per day there was a 10 per cent reduction in mortality risk;87 and consuming 35 g of fibre per day reduced the risk of colon cancer by 40 per cent compared to those who consumed only 15 g a day.88 Data from clinical trials have demonstrated that people who consume more fibre have significantly lower body weight, systolic blood pressure and total cholesterol.89 
+
+
+The healthiest fibres seem to be those from whole grains, cereals and non-starchy vegetables. In the prospective NIH-AARP Diet and Health Study, which followed 367,442 men and women for 14 years, the individuals with the highest intake of wholegrain fibre had a 19 per cent lower risk of mortality from all causes and 15–34 per cent lower risk of mortality from specific diseases, such cancer or respiratory infections.90
+
+
+The ways in which higher dietary fibre intake protects against several metabolic, inflammatory and autoimmune disorders and cancer are multiple:
+
+
+1. Dietary fibre increases stool weight and bulk. Larger, softer stools dilute colonic content of potential carcinogens and move through the intestine faster so that the colon mucosa is exposed to food-derived carcinogens for less time.91
+
+
+2. Dietary soluble fibre reduces the pH of our gut,92 and increases bile acid excretion.93 This is beneficial as bile acids can be converted into cancer-causing molecules.
+
+
+3. Foods high in fibre are typically lower in fat, which may also help protect against colon cancer by reducing bile acid production.
+
+
+4. Insoluble fibre alters the colonic flora94 and serves as a substrate for the generation of short-chain fatty acids that are the preferred substrate for the lining cell of our colon mucosa and the local immune cells.95
+
+
+However, don’t take the short cut of using fibre supplements. Data from a three-year randomised clinical trial show that individuals taking 3.5 g of fibre supplements (ispaghula husk) had a significant increase in the risk of small and larger tumour recurrence, especially in the presence of high calcium intake.96 There are a number of possible explanations for these unexpected results, but they emphasise the complexity of interactions among nutritional factors and strongly suggest caution before taking supplements.
+
+
+
+
+POTENTIAL HEALTH RISKS OF VEGETARIAN AND VEGAN DIETS
+
+
+Well-balanced and planned vegetarian diets offer many positive nutritional benefits, including lower consumption of saturated fat, cholesterol and animal protein, and higher levels of complex carbohydrates, soluble and insoluble fibre, mono- and polyunsaturated fatty acids, magnesium, boron, carotenoids, folic acid, vitamin C, vitamin E and many other phytocompounds.
+
+
+However, some vegetarians, especially those who avoid all animal products for ethical reasons, are at greater risk of developing certain vitamin-deficiency illnesses.97 Vitamin B12 is an essential vitamin, produced by certain strains of soil bacteria that animals ingest when grazing grass. During digestion large amounts of vitamin B12 are formed and incorporated in the animal’s meat, milk and eggs. Fish and shellfish also contain considerable amount of vitamin B12; for instance 100 g (3½ oz) of clams contain up to 49 μg of vitamin B12. We humans are unable to produce it, and because we wash vegetables before eating – to reduce the risk of contracting parasites – we must consume foods of animal origin in order to obtain this substance essential for the proper functioning of our cells.
+
+
+An alternative nowadays for vegetarians is to consume foods supplemented with vitamin B12, including B12-fortified nutritional yeast, which has a nutty, cheesy flavour and can be used as a cheese substitute. Many of these enriched foods can be found on the market, and orthodox vegans need to consume them, or alternatively take vitamin B12 tablets. Note that vitamin B12 in spirulina or other algae is not bioavailable and may even inhibit B12 metabolism.98 Lacto-ovovegetarians should be able to obtain the recommended allowance of vitamin B12 by regularly eating eggs and cheese.
+
+
+Be careful, because vegan diets rich in folic acid can mask anaemia induced by vitamin B12 deficiency for long periods. Some studies suggest that chronic vitamin B12 deficiency could also accelerate cognitive decline. Therefore, vegans should regularly check their blood levels of vitamin B12.99
+
+
+Other potential deficiencies that vegetarians may develop are those from iron, zinc, calcium and occasionally riboflavin.100 These deficiencies are especially important in vegan children, pregnant women and those who experience heavy periods. Many plant foods contain iron and zinc, but they are less absorbable than those from meat, because of substances that inhibit absorption, such as fibre, phytate and calcium.
+
+
+One way to increase iron and zinc absorption is to add vitamin C. Even in nonvegetarians it is always a good idea to use lemon juice to cook and season vegetables, legumes and grains, because it helps to increase the absorption of iron and other minerals.101,102 Organic acids present in fruits and some vegetables increase absorption of iron as well.103
+
+
+Another helpful trick is to sprout or ferment beans, cereals and seeds, because this destroys phytates.104 Slow-fermented bread (where sourdough is used as a starter) can also reduce phytate levels and increase the absorption of both iron and zinc.105 Conversely, we should avoid consuming tea, coffee and cocoa during meals because they reduce the absorption of these and other minerals.106
+
+
+Calcium deficiency might be another potential problem if vegans do not eat plenty of calcium-rich vegetables and other foods. Many plant foods contain calcium, and in some of these, calcium bioavailability is very high. For instance, 40–60 per cent of the calcium contained in cabbage, broccoli or broccoli sprouts is absorbed (because these vegetables are low in oxalates), against only 31–32 per cent of the calcium in cow’s milk.107 Legumes, soy products (especially tofu made with calcium sulphate) and figs provide further dietary calcium.108
+
+
+However, certain vegetables rich in oxalate, such as spinach, chards and beets, hinder calcium absorption. Diets high in salt increase calcium loss from bones, while vitamin D facilitates its absorption. In lacto-ovo vegetarians, there is no problem with the calcium balance, but in strict vegans deficiency may arise.109
+
+
+In a study I conducted in St Louis, we found that people following a raw food vegan diet had significantly low bone mass at clinically important skeletal regions, but without evidence of increased bone turnover or impaired vitamin D status.110
+
+
+Finally and most importantly, vegetarians should pay close attention to the composition of their diet and the quality of the foods they eat. For example, data from a recent epidemiological study suggest that men and women consuming plant-based diets rich in healthier plant foods (whole grains, fruits, vegetables, nuts, legumes, oils, tea, coffee) have a 25 per cent lower risk of coronary heart disease. In contrast people eating plant-based diets that emphasise less-healthy foods (juices, sweetened beverages, refined grains, potatoes, fried goods and sweets) had a 32 per cent higher risk of coronary heart disease.111 Similar results have been found for type 2 diabetes.112
+
+
+Consistently, in some clinical studies that I conducted at Washington University, we observed that many ‘ethical’ lacto-ovo vegetarians and vegans consume excessive amounts of refined and processed high-glycaemic foods, rich in empty calories, trans-fatty acids and salt. In these studies, we found many of them were overweight (mean BMI 27.8 with excessive abdominal fat accumulation), had low blood HDL-cholesterol, high blood LDL-cholesterol and abnormal inflammatory markers. Some had frank hypertension or abnormal blood glucose levels.
+
+
+Like many people in North America, they often consumed pre-packaged foods such as ‘vegan’ pizzas, vegetarian lasagne, ice cream and desserts that were full of preservatives, refined carbohydrates, simple sugars and trans-fatty acids.113 Trans-fats are worse than animal-derived saturated fatty acids in promoting formation of atherosclerotic plaques. Some ’ethical vegetarians’ also consumed lots of sugary drinks, candy, white bread and rice, and vegetable oils rich in polyunsaturated fats; whereas the lacto-ovo-vegetarians often ate excessive amounts of cheese and eggs.
+
+
+To summarise, being a vegetarian in itself does not mean much. Vegetarians can decide not to consume meat, but instead overindulge in sweets, cakes and many other energy-dense foods loaded with trans-fatty acids, vegetable oil and salt.
+
+
+
+
+
+
+* The glycaemic index (GI) measures how fast and how much a certain food increases blood glucose concentration. Foods with higher GI values raise blood sugar more rapidly and intensily than those with lower GI values do. Examples of high GI foods are: potatoes, white rice, white bread, cookies, cakes, candies and sweet drinks; those with lower GI, include whole grains, nuts, legumes, fruits, non-starchy vegetables.
+
+=== PAGE 15 ===
+THE PATH TO LONGEVITY
+
+=== PAGE 16 ===
+THE PATH TO LONGEVITY
+
+
+
+
+

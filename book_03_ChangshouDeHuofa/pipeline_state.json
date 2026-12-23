@@ -1,0 +1,53 @@
+{
+  "book": "长寿的活法（The Path to Longevity 中译本）",
+  "slug": "book_03_ChangshouDeHuofa",
+  "profile": {
+    "type": "practical",
+    "purpose": "understand",
+    "depth": "study",
+    "routes": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "perspectives": 3,
+    "source": "partial"
+  },
+  "routes": {
+    "R1": {
+      "status": "done",
+      "page": "精读.html",
+      "score": 8.2
+    },
+    "R2": {
+      "status": "done",
+      "page": "adler/analysis.html",
+      "score": 7.8
+    },
+    "R3": {
+      "status": "done",
+      "page": "interact/changshou-huofa.html",
+      "score": 7.8
+    },
+    "R4": {
+      "status": "done",
+      "page": "xray/xray-report.html",
+      "score": 7.9
+    },
+    "R5": {
+      "status": "done",
+      "page": "distill/changshou-de-huofa.html",
+      "score": 8.0
+    },
+    "R6": {
+      "status": "done",
+      "page": "perspectives/index.html",
+      "score": 7.9
+    }
+  },
+  "updated_at": "2026-12-23T00:00:00",
+  "notes": "扫描版无文字层：仅目录与样张可核对，正文据英文原著同章重述；R2 因原文不可逐字核对降至 7.8。"
+}

@@ -1,0 +1,99 @@
+{
+  "book": "The Path to Longevity: The Secrets to Living a Long, Happy, Healthy Life",
+  "slug": "book_01_PathToLongevity",
+  "chapters_method": "manual_units_from_toc",
+  "total_chapters": 10,
+  "note": "阅读单元按原书章节／部结构合并，不是等分切页。",
+  "chapters": [
+    {
+      "index": 1,
+      "unit": "u01",
+      "title": "序言与第1章 你准备好享受人生了吗",
+      "source": "Preface + Ch1",
+      "src_file": "chapters_src/u01.txt",
+      "page": "chapters/ch01.html",
+      "status": "done"
+    },
+    {
+      "index": 2,
+      "unit": "u02",
+      "title": "第2章 健康的百岁老人",
+      "source": "Ch2",
+      "src_file": "chapters_src/u02.txt",
+      "page": "chapters/ch02.html",
+      "status": "done"
+    },
+    {
+      "index": 3,
+      "unit": "u03",
+      "title": "第3章 健康寿命与衰老机制",
+      "source": "Ch3",
+      "src_file": "chapters_src/u03.txt",
+      "page": "chapters/ch03.html",
+      "status": "done"
+    },
+    {
+      "index": 4,
+      "unit": "u04",
+      "title": "第4章 健康营养的科学",
+      "source": "Ch4",
+      "src_file": "chapters_src/u04.txt",
+      "page": "chapters/ch04.html",
+      "status": "done"
+    },
+    {
+      "index": 5,
+      "unit": "u05",
+      "title": "第5章 热量限制与禁食的长寿效应",
+      "source": "Ch5",
+      "src_file": "chapters_src/u05.txt",
+      "page": "chapters/ch05.html",
+      "status": "done"
+    },
+    {
+      "index": 6,
+      "unit": "u06",
+      "title": "第6—7章 健康的孩子 / 饮食质量",
+      "source": "Ch6-7",
+      "src_file": "chapters_src/u06.txt",
+      "page": "chapters/ch06.html",
+      "status": "done"
+    },
+    {
+      "index": 7,
+      "unit": "u07",
+      "title": "第8—10章 地中海饮食 → 现代长寿饮食 → 应限制的食物",
+      "source": "Ch8-10",
+      "src_file": "chapters_src/u07.txt",
+      "page": "chapters/ch07.html",
+      "status": "done"
+    },
+    {
+      "index": 8,
+      "unit": "u08",
+      "title": "第11—16章 运动作为日常药物",
+      "source": "Ch11-16",
+      "src_file": "chapters_src/u08.txt",
+      "page": "chapters/ch08.html",
+      "status": "done"
+    },
+    {
+      "index": 9,
+      "unit": "u09",
+      "title": "第17—20章 预防、筛查、大脑与睡眠",
+      "source": "Ch17-20",
+      "src_file": "chapters_src/u09.txt",
+      "page": "chapters/ch09.html",
+      "status": "done"
+    },
+    {
+      "index": 10,
+      "unit": "u10",
+      "title": "第21—26章与附录 正念、幸福、环境与结语",
+      "source": "Ch21-26 + Appendix",
+      "src_file": "chapters_src/u10.txt",
+      "page": "chapters/ch10.html",
+      "status": "done"
+    }
+  ]
+}

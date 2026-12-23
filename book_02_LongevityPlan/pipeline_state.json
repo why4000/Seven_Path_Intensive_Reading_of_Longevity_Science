@@ -1,0 +1,53 @@
+{
+  "book": "Manual of Healthy Longevity & Wellbeing (The Path to Longevity Plan)",
+  "slug": "book_02_LongevityPlan",
+  "profile": {
+    "type": "practical",
+    "purpose": "understand",
+    "depth": "study",
+    "routes": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "perspectives": 3,
+    "source": "full"
+  },
+  "routes": {
+    "R1": {
+      "status": "done",
+      "page": "精读.html",
+      "score": 8.5
+    },
+    "R2": {
+      "status": "done",
+      "page": "adler/analysis.html",
+      "score": 8.2
+    },
+    "R3": {
+      "status": "done",
+      "page": "interact/longevity-plan-threestep.html",
+      "score": 8.1
+    },
+    "R4": {
+      "status": "done",
+      "page": "xray/xray-report.html",
+      "score": 8.0
+    },
+    "R5": {
+      "status": "done",
+      "page": "distill/longevity-plan.html",
+      "score": 8.3
+    },
+    "R6": {
+      "status": "done",
+      "page": "perspectives/index.html",
+      "score": 8.1
+    }
+  },
+  "updated_at": "2026-12-23T00:00:00",
+  "notes": "实操手册 8 个阅读单元（含食谱抽样）；chaiAI 6 技能；锚点 36 条。"
+}

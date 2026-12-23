@@ -1,0 +1,265 @@
+# 第3章：健康寿命与衰老机制
+
+
+CHAPTER THREE
+
+HEALTHSPAN AND THE MECHANISMS OF AGEING
+
+
+In the last 20 years, science has made unprecedented and remarkable discoveries about the ageing pathways and processes that extend lifespan and healthspan.
+
+
+It is now important to explain some of the basic mechanisms that our cells use to control the accumulation of damage, or its repair; and how these magnificent signalling pathways interconnect to slow human ageing while extending healthspan. Without understanding these basic principles, it is difficult to appreciate how human health can be manipulated in order to prevent many painful and debilitating disorders.
+
+
+Healthspan is the term for the period of our life during which we are able to live without diseases, free of aches and pains, enabling us to remain independent and ultimately do what we want to do. It is a term I will use often.
+
+
+WHY DO WE AGE?
+
+
+Ageing is a fascinating but complex and dynamic biological process. It is characterised by progressive functional and structural deterioration of multiple cell, tissue and organ systems. As we age, the accumulation of unrepaired damage within our cells – due to the failure of the homeostatic mechanisms to completely protect or remove damage – is the key factor in the progressive decline of physical and cognitive function.1
+
+
+Even in disease-free people, some build-up of damage with advancing age is inevitable. For instance, drying and wrinkling of the skin, thinning and greying of hair, and reductions in bone and muscle mass are universal markers of ageing. Without looking, we can recognise with a touch of our hand the difference between the skin of a newborn and that of an old man. 
+
+
+
+
+Figure 3: Accumulation of metabolic and molecular damage throughout life
+
+
+Ageing is also accompanied by the replacement of normal, elastic tissue with stiffer, scar-like tissue in various organs, including the heart, arteries, lungs, and kidneys. As a consequence, cardiovascular, lung and renal function gradually decrease between the ages of 30 and 60 years, with an accelerated decline after age 70. These age-associated changes result in a reduction of physiological reserves that are not synonymous with illness but with an increased vulnerability to challenges, that may decrease the ability to survive stressful conditions.
+
+
+It’s important to understand that ageing does not itself cause chronic illnesses such as cardiovascular disease, diabetes or cancer. Instead, a persistent exposure to unhealthy lifestyles and other toxic external factors, like poor nutrition, sedentary lifestyle, psychological stress, smoking and pollution, accelerates the deterioration of organs and increases the risk of developing multiple, chronic medical conditions.
+
+
+Typically, people with unhealthy lifestyles start by developing one ailment (the type varies depending on the genetic predisposition), but if they live long enough will more than likely eventually develop other chronic diseases.
+
+
+DEATH IS UNAVOIDABLE, BUT A LIFE OF PROLONGED ILL-HEALTH IS NOT
+
+
+Unquestionably everybody has to die, but death does not need to be painful, agonizing, or premature. Extensive evidence from experimental studies has shown that it is biologically possible to live a very long life without experiencing a cumulative increase in nasty and debilitating diseases. Twenty per cent of human centenarians do not develop any chronic illness before reaching 100.2
+
+
+A friend of mine died at the venerable age of 107 years (one month prior to his 108th birthday) without having suffered from any major malady. Up to the age of 105 years, Arnold was still capable of driving and taking care of himself. A few months before he died, he was hospitalised with a twisted intestinal loop. While that was not the cause of his death (the problem was fixed without surgery), it was perhaps a sign that it was time for him to leave this world peacefully to begin a new journey. Like the sage Vasudeva, the ferryman of the novel Siddhartha by Hermann Hesse, having fully enjoyed and understood the meaning of life, Arnold began deliberately to reduce his nourishment in order to die gently in his sleep.
+
+
+CAN WE PREVENT AGEING?
+
+
+To date, we know of no intervention that can prevent, halt or reverse the ageing process. Nevertheless, over the past few decades we have discovered that we can slow the accumulation of damage and drastically increase healthspan. We have seen this across the animal kingdom: from worms and flies to mice; and also now in humans, as reported in a highly cited paper we have published in the journal Science.3
+
+
+The most studied and reproducible intervention known to increase healthspan and lifespan is dietary restriction with optimal intake of vitamins and minerals. That means eating less but selecting high-quality nutritious food. Other dietary interventions that have been shown to stave off the onset of many of the diseases associated with ageing are intermittent fasting and protein and methionine-restriction (reduction of amino acids found in high concentration in animal food products), which are selective forms of dietary restriction.4
+
+
+More recent data, collected from genetic and pharmacological studies, have confirmed that nutrition is key in slowing the accumulation of damage. Experiments in rodents, which like humans are mammals, have shown that their healthspan and lifespan can be drastically extended by inhibiting some key nutrient-sensing genes and proteins within their cells.5 These nutrient-detectors include molecules that sense how much energy and protein are available for growth and reproduction. For example, restricting calorie or protein intake in mice or introducing mutations in nutrient-sensing pathways can extend lifespans by as much as 50 per cent.
+
+
+These scientific discoveries are fantastic, because for the first time in human history we understand that ageing is not a ‘wear and tear’, but a highly regulated process, subject to manipulation by metabolic pathways that have been conserved during evolution. Changing a single gene within these nutrient-sensing pathways can extend lifespan dramatically, causing an animal to age normally, but just much more slowly.
+
+
+IS AGEING INEXTRICABLY LINKED WITH DISEASE?
+
+
+The main and striking result of these sophisticated scientific studies is that ageing and chronic diseases are not inextricably linked. Approximately 30 per cent of dietary-restricted rodents die at a very old age without any identifiable sign of disease.6 Similarly, 50 per cent of mice in which we have deleted the growth hormone (GH) receptor gene, (and that as a consequence have low blood IGF-1 levels), die very old without any evidence of organ disease severe enough to be recorded as a probable cause of death.7,8,9 They simply die of old age; probably the heart stops beating. No suffering, no pain, no medications.
+
+
+Many of the diet-restricted rodents and other long-lived mutant rats or mice look like 40-year-olds when they are actually 90 or even older (in human terms). These observations are simply breathtaking!
+
+
+
+
+
+INHIBITION OF NUTRIENT-SENSING AND INFLAMMATORY PATHWAYS PROTECTS AGAINST DAMAGE 
+
+
+For the scientifically minded, the best understood of these nutrient-sensing signalling pathways is the insulin/IGF-1/mTOR pathway. When food intake is reduced, levels of circulating insulin and bioavailable IGF-1 – both important growth factors – are also reduced. As a result, there is less binding to the insulin and IGF-1 receptors (present in all the cells of our body) and reduced activation of the insulin/IGF-1/mTOR signalling pathway. This leads to the activation of a key pro-longevity factor called FOXO.10 Many remarkable things happen when activated FOXO binds to a specific site of our DNA. Among them are that it:
+
+
+• activates the production of enzymes (e.g. SOD2 and catalase) that protect cells from oxidative stress
+
+
+• inhibits genes and proteins that control cell proliferation. Less cell proliferation equals fewer random DNA mutations, which translates into less risk of cancer and accumulation of senescent cells. The latter are cells that have stopped dividing but remain alive in tissues where they can act like disease-causing bad apples
+
+
+• triggers genes and proteins (e.g. DDB1) that increase DNA repair mechanisms, which mend the many accidental lesions that occur continually in DNA during cell division
+
+
+• activates apoptosis, the cleansing suicide and renewal of cells in which DNA damage cannot be repaired, to avoid passing on the faulty DNA
+
+
+• up-regulates genes and proteins that enhance autophagy, a key mechanism to remove garbage within cells, including dysfunctional and toxic proteins and organelles.
+
+
+In summary, our cells become healthier, younger and more efficient in preventing and removing the accumulation of damage. See Figure 4 below.
+
+
+
+
+
+
+Figure 4: Effects of nutrition and exercise on cellular damage. This simplified model shows the effects of dietary restriction and endurance exercise on the insulin/IGF-1/FOXO pathway that protects against the accumulation of molecular damage.
+
+
+
+
+
+Of course, the insulin/IGF pathway is a crucial one, but there are other signalling pathways controlled by other nutrients, for instance, the quantity and quality of protein we ingest, which interact and potentiate its anti-ageing effects. Some of these are essential to improve stress resistance or reduce inflammation that is another key factor in promoting health and longevity. All major medical conditions, including cardiovascular disease, stroke, diabetes, cancer, dementia, arthritis, and chronic liver and kidney disease, involve chronic inflammation and the activation of the immune system in the affected tissues.11
+
+
+We will see that other lifestyle choices, including exercise, cognitive training, deep sleep and meditation, can contribute to preventing the accumulation of damage and influence the progression of multiple chronic conditions too.12
+
+
+
+
+WHY DO PEOPLE DEVELOP CHRONIC DISEASES NOT LINKED TO AGEING ITSELF?
+
+
+Modern medicine focuses on diagnosing and treating chronic diseases one at a time, mainly with drugs and surgery. We are forced to treat many of the most common chronic diseases in this way because we usually intervene after major damage has already occurred.
+
+
+I use the following analogy to explain this important concept to medical students. In most cars, the timing belt, which is critical for all the internal parts of the engine to be in sync, must be replaced between 70,000 and 100,000 kilometres. If we fail to do so, the rubber belt breaks, the car stops working and we have to call a tow truck. If we are lucky, we will only need to replace a few engine valves, but in other cases the mechanic will have to partially or totally rebuild the engine. Yet simply by taking proper care of the car, we could have avoided an expensive, time-consuming operation. Unfortunately, this is how our ‘sick-care’ medical system works.
+
+
+CHRONIC ILLNESSES HAVE COMMON CAUSES
+
+
+Common, modiﬁable metabolic and molecular factors underlie the major chronic diseases. These factors explain the great majority of deaths for age-related illnesses at all ages, in females and males in every part of the world. As I have said, our medical system specialises in trying to fix maladies after they have occurred. The problem with this approach is that many age-associated chronic diseases begin early in life and progress over decades of unhealthy lifestyles. This triggers a wide range of physiologic, metabolic and molecular alterations that deeply influence the onset and progression of many medical conditions.13
+
+
+The chart in Figure 5 shows the interaction of many unhealthy lifestyles with chronic disease.
+
+
+
+
+
+Figure 5: Unhealthy lifestyles and disease risk. The unhealthy lifestyle effectors, including excessive calorie intake, poor diets, sedentary lifestyle, mental stress, and smoking, modulate important metabolic and hormonal factors associated with the development of the most common chronic illnesses. Key: SHBG, sex hormone-binding globulin; IGFBP1, insulin-like growth factor-binding protein 1; NAFLD, nonalcoholic fatty liver disease.14
+
+
+If we shift our focus from treatment of age-associated chronic illnesses to a general umbrella of lifestyle illnesses sharing a common metabolic and molecular cause, we can then begin to prevent the incremental build-up of molecular damage leading to these diseases.
+
+
+WHY WE NEED TO FOCUS FIRST ON A BETTER LIFESTYLE
+
+
+Take cardiovascular disease, for example, the leading cause of death in Western countries and now sadly also in developing ones. It takes several decades of unhealthy eating habits to develop a clinically significant build-up of a plaque in the coronary arteries, which supply oxygen and nutrients to the beating heart. Many years of high blood cholesterol and glucose, elevated blood pressure, and chronic inflammation, among other factors, are necessary before people have a heart attack or a stroke.15
+
+
+Prescribing a statin – a cholesterol-lowering medicine – or an antihypertensive drug to a 50- or 60-year old man, who has already developed significant plaque, will reduce but not reset the risk of sudden cardiac death, heart failure or stroke. These medications can slow the progression of atherosclerotic lesions, but cannot restore the health of the arteries and heart.
+
+
+Shockingly, in autopsy studies, coronary artery atherosclerotic lesions were found in three-quarters of people aged 15 to 30 years who ate a typical Western diet, and in 20 per cent of them there was a 50 per cent blockage of one or more coronary arteries. The first studies were carried out on young soldiers who died during the Korean War in 1950–53, but the results have been confirmed in road accident victims.16
+
+
+THE FRAMINGHAM HEART STUDY
+
+
+A long-term cardiovascular study of residents living in the small city of Framingham in Massachusetts, has shown that men and women with optimally low cardiovascular risk factors at 50 years of age have a very low lifetime risk of developing a heart attack and a remarkably longer survival.
+
+
+• Those who had optimal levels of cholesterol, blood pressure, and glucose, a healthy body weight and were not smokers experienced a lifetime risk of cardiovascular disease of only 5 per cent.
+
+
+• Having abnormal levels of one single risk factor increased the risk to 50 per cent.
+
+
+• In men with two or more major risk factors the probability of developing a heart attack jumped to 69 per cent.
+
+
+On average, individuals with optimally low risk factors lived more than 11 years
+longer than those with two or more abnormal risk factors.17 Yes, 11 years! Not just a few months or a couple of years, as some detractors believe.
+
+
+Unfortunately, in the Framingham study, only 4.5 per cent of women and 3.2 per cent of men had optimally low risk factors. As I will explain in this book, nutrition and exercise training have a powerful effect in optimising all these cardiometabolic risk factors.
+
+
+
+
+DO YOU HAVE OPTIMAL CARDIOMETABOLIC FACTORS?
+
+
+For your heart health, the optimal measurements should be:
+
+
+• LDL or bad cholesterol levels of approximately 50 to 70 mg/dl (1.3-1.8 mmol/L)18
+
+
+• fasting glucose levels less than 85 mg/dl (<4.7 mmol/L)19
+
+
+• blood pressure below 120/80 mmHg 20
+
+
+• serum C-reactive protein (a systemic marker of inflammation) below 0.7 mg/L (6.6 nmol/L) 21
+
+
+When is the last time your doctor measured these markers?
+
+
+
+
+HOW CANCER DEVELOPS
+
+
+Cancer and ageing are two sides of the same coin; the metabolic and molecular mechanisms that protect against cancer are also extremely important in slowing ageing and extending healthspan and lifespan. What is underappreciated is that the metabolic alterations leading to high blood glucose, high blood pressure and low-grade chronic inflammation have a great deal in common with many other highly prevalent chronic illnesses, including cancer, the second-leading cause of death in Western countries. It is well known that overweight people have a higher risk of developing chronic illnesses. What is less known is that being overweight, especially around the abdomen, causes a long list of hormonal and immune alterations that promote tumour growth.22 
+
+
+There are exceptions, but developing a clinically detectable cancer usually takes many decades. Before a normal cell can become a malignant tumour, hundreds of mutations must accumulate in the DNA, some of which must hit genes that instruct the cell to multiply chaotically. Genes that promote uncontrolled cell proliferation must be activated, while those that trigger the suicide of irreversible mutated cells must be turned off.23 For most tumours this process takes 30 to 40 years. This is why the risk of getting cancer increases exponentially with age.24 The older we become, the higher the risk that we accumulate a sufficient number of DNA mutations to generate an aggressive tumour. This is why we must act to avoid the build-up of DNA replication errors.
+
+
+The causes of mutations reside in our environment and include viruses, chemicals, radiation, carcinogens in food and the air, and excessive free radical levels formed during metabolic processes; for example, when our cells burn glucose and fatty acids to generate energy. Other factors such as insulin and IGF-1 promote cancer development not because they cause DNA mutations, but because they inhibit DNA repair and antioxidant cellular mechanisms, stimulate cell proliferation, and prevent the suicide of irreversible mutated cells.25
+
+
+In the mammary gland, for example, in situ tumours typically take six to ten years to generate an invasive tumour, and often do not progress at all; they remain silent for decades, or may even resolve spontaneously without treatment. The same goes for lung, colon, endometrial and prostate cancer. In the prostate it is common that even an invasive tumour may remain silent for decades without symptoms and without becoming deadly.
+
+
+Sometimes, however, these cancers become aggressive, and start to invade lymphatic or blood vessels, from where the malignant cells disseminate to distant organs. This is, the well-known metastasis, which accounts for up to 95 per cent of cancer-related deaths.26
+
+
+We still don’t know why metastasis sometimes happens and other times does not. There are more and more indications that our lifestyle affects the evolution of cancer in all its phases, with food, exercise, and mental stress being important factors.
+
+
+A malignant cell, or even a tumour in the initial phase, will develop into an invasive form more easily if it finds a permissive environment, a ‘fertile soil’ in which the seeds (mutations) can germinate.27 The accumulation of mutations is undoubtedly essential to cancer initiation; however, it does not appear to be sufficient for the progression of most common tumours, such as breast, colon, prostate and endometrial cancer. Although the seeds may be plentiful, they only grow if the ‘soil’ contains:
+
+
+• available metabolic substrates (glucose and certain amino acids) to feed the hungry tumour cells
+
+
+• hormones (insulin, testosterone, oestrogens, leptin), growth factors (IGF-1, TGF beta, PDFG) and inflammatory cytokines that promote cell proliferation and cancer growth
+
+
+• partial suppression of immune cells that can recognise and kill tumour cells.
+
+
+EXCESS BODY FAT AND CANCER RISK
+
+
+If we eat more than we need, the extra calories are deposited in our fat cells, which become bigger and bigger. These large fat cells (adipocytes) produce a number of hormones, called adipokines, which cause inflammation and insulin resistance. Insulin resistance is a condition in which our cells become resistant to the signal that the hormone insulin is trying to convey, which is to move glucose from the bloodstream into our cells (to avoid high blood glucose levels and development of type 2 diabetes).
+
+
+To overcome insulin resistance, the beta-cells of the pancreas produce more and more insulin. In fact, the amount of fat in our body generally correlates very well with blood insulin concentrations. The problem is that insulin is a powerful anabolic hormone that has been associated with an increased risk of developing breast, colon, pancreatic and endometrial cancers, among others.28
+
+
+Several mechanisms are responsible for the pro-cancer effects of high insulin levels:
+
+
+• High insulin levels promote cell proliferation, inhibit DNA repair and antioxidant pathways, especially in precancerous cells that express more insulin receptors than normal cells;29
+
+
+• Hyperinsulinemia increases the bioavailability of testosterone, oestradiol and IGF-1, which are powerful growth factors that promote cancer growth as well; 30,31,32
+
+
+Recent data suggest that obesity also promotes chronic inflammation and impairs the capacity of specialised immune cells, natural killer cells and T cytotoxic lymphocytes, to recognise and kill malignant cells.33 Finally, other factors that cannot be predicted from single-effect responses, like protective phytochemicals, toxic molecules in food and the environment, and gut microbial communities, impinge in combination on this abnormal metabolic profile to modulate tumour initiation and progression.
+
+=== PAGE 10 ===
+THE PATH TO LONGEVITY
+
+=== PAGE 11 ===
+THE PATH TO LONGEVITY
+
+
+

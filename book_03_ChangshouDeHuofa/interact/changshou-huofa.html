@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>用中文读者的方式做一年计划 · 《长寿的活法》交互页</title>
+<style>
+:root{
+  --bg:#fbfaf7;--surface:#fff;--ink:#1f2328;--muted:#5f6b76;--line:#e5e1d8;
+  --accent:#1f5c8b;--accent-soft:#eaf1f7;--gold:#a9762f;--green:#2f7d5d;--red:#b4423a;--radius:12px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);line-height:1.8;font-family:"Source Han Serif SC","Noto Serif SC",Georgia,serif;font-size:15px}
+.head{padding:28px 24px 18px;background:linear-gradient(180deg,#fbf7ee,#fbfaf7);border-bottom:3px double var(--line)}
+.head .eyebrow{font-size:12px;letter-spacing:1px;color:var(--accent)}
+.head h1{font-size:23px;margin:6px 0}
+.head .meta{font-size:13px;color:var(--muted)}
+.declare{margin:14px 24px 0;padding:12px 16px;background:#fff5f5;border-left:4px solid var(--red);border-radius:8px;font-size:13.5px}
+.wrap{max-width:960px;margin:0 auto;padding:20px 24px 70px}
+h2{font-size:19px;margin:26px 0 10px;padding-left:12px;border-left:5px solid var(--accent)}
+h3{font-size:15.5px;margin:16px 0 6px;color:var(--accent)}
+p{margin:8px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.src{display:none;margin-top:10px;font-size:12.5px;color:var(--gold);border-top:1px dashed var(--line);padding-top:6px}
+body.show-src .src{display:block}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:10px 0}
+.node{flex:1 1 130px;min-width:130px;background:var(--accent-soft);border:1px solid #cddbe7;border-radius:10px;padding:10px 12px;cursor:pointer;font-size:13.5px;transition:.15s}
+.node:hover{border-color:var(--accent);transform:translateY(-2px)}
+.node b{display:block;font-size:13px;color:var(--accent)}
+.node.active{background:#fff;border-color:var(--accent);box-shadow:0 2px 8px rgba(31,92,139,.15)}
+.node span{font-size:12px;color:var(--muted)}
+.arrow{flex:0 0 18px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:bold}
+.panel{margin-top:12px;padding:14px 16px;background:#fffdf7;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;min-height:70px}
+.panel h4{font-size:14.5px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.q .tag{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:9px;background:var(--accent-soft);color:var(--accent);margin-bottom:6px}
+.q ul{margin:4px 0 4px 18px;font-size:13.5px}
+.tbl{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--surface);border-radius:8px;overflow:hidden;margin:10px 0}
+th{background:var(--accent-soft);color:var(--accent);padding:8px 10px;text-align:left}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+.quiz .no{color:var(--gold);font-weight:bold;margin-right:6px}
+.ans{display:none;margin-top:8px;padding:8px 12px;background:#f3f8f5;border-left:3px solid var(--green);border-radius:0 8px 8px 0;font-size:13.5px}
+.ans.on{display:block}
+button{font-family:inherit;font-size:13px;padding:5px 12px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:8px;cursor:pointer}
+button:hover{background:var(--accent);color:#fff}
+.toggle{position:fixed;right:16px;bottom:16px;z-index:9;background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:22px;box-shadow:0 3px 12px rgba(0,0,0,.18);font-size:13px;cursor:pointer}
+.toggle:hover{background:#17496e;color:#fff}
+.foot{text-align:center;color:var(--muted);font-size:12px;padding:22px 10px}
+.warn{background:#fff5f5;border-left:4px solid var(--red);padding:12px 16px;border-radius:8px;margin:12px 0;font-size:13.5px}
+@media (max-width:880px){
+  .chain{flex-direction:column}
+  .arrow{transform:rotate(90deg);height:18px}
+  .wrap{padding:16px 14px 70px}
+  .head h1{font-size:19px}
+}
+@media (max-width:520px){
+  body{font-size:14.5px}
+  .node{min-width:100%}
+  .tbl{font-size:12.5px}
+}
+</style>
+</head>
+<body>
+<div class="head">
+  <div class="eyebrow">R3 · 交互学习页 · 主题：用中文读者的方式做一年计划</div>
+  <h1>把《长寿的活法》排成十二个月：一条因果链、三档起步与八道自检</h1>
+  <p class="meta">路易杰·冯塔纳《长寿的活法》（吕燕妮、索析 译）· 范围：全书 26 章 + 附录的规则，重排为可执行年度计划 · 编排属重构，非原书结构 · 置信度 7.2/10</p>
+</div>
+<div class="declare">🎛️ 定制声明：主题=年度计划编排 · 范围=第二至七部分的可执行规则（不含第 1、2、8、22 章的叙事与观念章）· 是否全量=否，按主题抽取 · 原文可得性=partial（扫描版无文字层，正文据英文原著同章重述，不含中译本逐字引文）</div>
+
+<div class="wrap">
+
+<h2>这块页面怎么用</h2>
+<div class="card" data-source="第9章 · 约p.091；附录 · 约p.261">
+  <p>右下角的按钮可以随时打开或关闭「出处」。打开后，每个内容块下方会出现一行金色小字，写明这条内容来自译本的哪一章、约第几页。页码取自译本目录页，只能到章级；唯一例外是样张页 p.025（页脚明印）。这条限制是扫描版造成的，不是省略。</p>
+  <p>页面的主线是一条因果链：先看作者的机制，再把它翻译成四个季度的动作，最后用八道自检确认自己有没有做错。所有编排都是我按书中规则重组的，原书没有年度计划这个结构。</p>
+  <div class="src">出处：第9章 · 约p.091（结构与剂量）；附录 · 约p.261（测量原则）</div>
+</div>
+
+<h2>一、因果链：点每一个环节看它在说什么</h2>
+<div class="card" data-source="第3章 · 约p.019；第4章 · 约p.030；第12章 · 约p.152">
+  <p>下面六个环节是全书机制的压缩版。点任意一个格子，上方没有跳转、也没有新页面，只在下方展开那一段的解释。设计意图是让你看清「为什么第一格和最后一格之间隔了四格」——这正是这本书区别于清单式健康书的地方。</p>
+  <div class="chain" id="chain">
+    <div class="node" data-k="0"><b>① 能量与腰围</b><span>起点</span></div>
+    <div class="arrow">→</div>
+    <div class="node" data-k="1"><b>② 胰岛素/IGF-1</b><span>信号</span></div>
+    <div class="arrow">→</div>
+    <div class="node" data-k="2"><b>③ FOXO 与自噬</b><span>修复</span></div>
+    <div class="arrow">→</div>
+    <div class="node" data-k="3"><b>④ 炎症与衰老细胞</b><span>损伤</span></div>
+    <div class="arrow">→</div>
+    <div class="node" data-k="4"><b>⑤ 可测指标</b><span>证据</span></div>
+    <div class="arrow">→</div>
+    <div class="node" data-k="5"><b>⑥ 健康寿命</b><span>目标</span></div>
+  </div>
+  <div class="panel" id="panel"><h4>先选一个环节</h4><p>六个环节合起来是一句话：能量与腰围决定信号强度，信号强度决定修复能力，修复能力决定炎症与损伤，损伤决定指标，指标决定你还剩多少年能自理。</p></div>
+  <div class="src">出处：第3章 · 约p.019（通路与 FOXO）；第4章 · 约p.030（腰围与内脏脂肪）；第12章 · 约p.152（运动提高 GLUT4 与胰岛素敏感性）</div>
+</div>
+
+<h2>二、四个季度：把规则排进日历</h2>
+<p>这一节的编排原则是「每次只改一件事」。作者的优先级是先清除超加工与含糖饮料，再压缩进食窗口，最后才谈禁食与训练强度；把它摊到十二个月，就得到下面四张卡。</p>
+
+<div class="grid">
+  <div class="q" data-source="第10章 · 约p.135；第4章 · 约p.030">
+    <span class="tag">第 1—3 月 · 清场</span>
+    <ul>
+      <li>清空超加工食品与含糖饮料，不补货</li>
+      <li>量腰围与体重，设每月 1 日复测</li>
+      <li>把蛋白来源从加工肉换成豆类、全谷物与鱼</li>
+    </ul>
+    <p style="font-size:12.5px;color:#5f6b76">判据：腰围下降即可，不必等体重。</p>
+    <div class="src">出处：第10章 · 约p.135；第4章 · 约p.030</div>
+  </div>
+  <div class="q" data-source="第5章 · 约p.041；第13章 · 约p.159">
+    <span class="tag">第 4—6 月 · 收紧</span>
+    <ul>
+      <li>进食窗口从 12 小时压到 9–10 小时</li>
+      <li>开始每周 3 次 30 分钟快走，靶心率 55%–70%</li>
+      <li>先打断久坐：每小时起身 3 分钟</li>
+    </ul>
+    <p style="font-size:12.5px;color:#5f6b76">判据：能说话但微喘；窗口稳定两周不反弹。</p>
+    <div class="src">出处：第5章 · 约p.041（限时进食）；第13章 · 约p.159（心率与两步走）</div>
+  </div>
+  <div class="q" data-source="第14章 · 约p.168；第15章 · 约p.175">
+    <span class="tag">第 7—9 月 · 加力</span>
+    <ul>
+      <li>每周 2 次、每次 15 分钟家庭抗阻</li>
+      <li>每天单腿站立各 1 分钟；每周拉伸累计 60 分钟</li>
+      <li>饭后不立即坐下，先走 10 分钟</li>
+    </ul>
+    <p style="font-size:12.5px;color:#5f6b76">判据：靠墙站立时后脑能触墙；单腿站立不晃。</p>
+    <div class="src">出处：第14章 · 约p.168（抗阻参数）；第15章 · 约p.175（姿势与平衡）</div>
+  </div>
+  <div class="q" data-source="第5章 · 约p.041；第18章 · 约p.198；附录 · 约p.261">
+    <span class="tag">第 10—12 月 · 复测与加禁食</span>
+    <ul>
+      <li>查一次血压、血脂、空腹血糖、C 反应蛋白</li>
+      <li>若前九个月稳定，再尝试每周两次蔬菜禁食</li>
+      <li>按年龄与家族史补筛查，与医生共同决定</li>
+    </ul>
+    <p style="font-size:12.5px;color:#5f6b76">判据：三项以上指标改善；无怕冷、月经紊乱等边界症状。</p>
+    <div class="src">出处：第5章 · 约p.041（蔬菜禁食）；第18章 · 约p.198（筛查）；附录 · 约p.261（指标表）</div>
+  </div>
+</div>
+
+<h2>三、三档起步：先找到自己那一档</h2>
+<div class="card" data-source="第4章 · 约p.030；第13章 · 约p.159；第14章 · 约p.168">
+  <p>同一个计划不能套给所有人。按书中给出的判据，把读者分成三档，起步动作不同。</p>
+  <table class="tbl">
+    <thead><tr><th>档位</th><th>判据</th><th>第一个月只做这件事</th><th>不要做</th></tr></thead>
+    <tbody>
+      <tr><td>A · 代谢正常但久坐</td><td>腰围在推荐线内、血糖血脂正常、每周运动少于 1 次</td><td>每小时起身 3 分钟 + 每周 3 次 30 分钟快走</td><td>不要一上来就间歇禁食</td></tr>
+      <tr><td>B · 腰围超标</td><td>腰围超过推荐阈值，或 18 岁后增重超过 5 公斤</td><td>清空超加工食品 + 记录腰围 + 每周 2 次抗阻</td><td>不要靠极低热量速减</td></tr>
+      <tr><td>C · 已有代谢异常</td><td>空腹血糖、血压或血脂任一越线</td><td>先补齐检查、与医生确认方案，再压缩进食窗口</td><td>不要自行加码禁食或停药</td></tr>
+    </tbody>
+  </table>
+  <div class="src">出处：第4章 · 约p.030（腰围与增重）；第13章 · 约p.159（久坐者的两步走）；第14章 · 约p.168（抗阻）</div>
+</div>
+
+<h2>四、八道自检：确认你没有把书读反</h2>
+<p>每题下面有「看答案要点」，答案都指向书中一处具体规则。答错不要紧，重点是把错的那一条改回正轨。</p>
+
+<div class="quiz" data-source="第9章 · 约p.091">
+  <p><span class="no">1</span>「地中海饮食很健康，所以橄榄油可以多放。」这句话错在哪？</p>
+  <button onclick="showAns(this)">看答案要点</button>
+  <div class="ans">错在忽略总量。一汤匙橄榄油约 120 千卡，每天 10 汤匙就多出约 1200 千卡，足以抵消它带来的全部益处。<span class="src">出处：第9章 · 约p.091</span></div>
+</div>
+
+<div class="quiz" data-source="第2章 · 约p.007">
+  <p><span class="no">2</span>冲绳老人每天约 1785 千卡、蛋白约 39 克，我可以直接照这个吃吗？</p>
+  <button onclick="showAns(this)">看答案要点</button>
+  <div class="ans">不可以直接照搬。那组数据形成于极高体力活动与食物稀缺的条件下；照搬份量而不照搬活动量，会先掉肌肉再反弹。<span class="src">出处：第2章 · 约p.007</span></div>
+</div>
+
+<div class="quiz" data-source="第4章 · 约p.030">
+  <p><span class="no">3</span>我 BMI 21，是不是就不用管了？</p>
+  <button onclick="showAns(this)">看答案要点</button>
+  <div class="ans">不是。BMI 只是初筛，作者明确说它粗陋；四肢细、肚子大的正常体重者，心血管与癌症死亡风险与肥胖者相当。要看腰围与脂肪分布。<span class="src">出处：第4章 · 约p.030</span></div>
+</div>
+
+<div class="quiz" data-source="第5章 · 约p.041">
+  <p><span class="no">4</span>禁食日之后特别饿，吃回来一点可以吗？</p>
+  <button onclick="showAns(this)">看答案要点</button>
+  <div class="ans">可以吃，但不能补偿。补偿性进食会抵消全部能量缺口；正确调整是减少禁食频次，而不是加大禁食强度，更不要长期低于 800 千卡/日。<span class="src">出处：第5章 · 约p.041</span></div>
+</div>
+
+<div class="quiz" data-source="第7章 · 约p.064">
+  <p><span class="no">5</span>想增肌，是不是要把蛋白吃到每公斤体重 2 克？</p>
+  <button onclick="showAns(this)">看答案要点</button>
+  <div class="ans">不是。每餐约 30 克蛋白即达肌肉合成平台，超出部分被氧化并激活促衰老通路；增肌的关键是抗阻训练，不是蛋白粉。<span class="src">出处：第7章 · 约p.064</span></div>
+</div>
+
+<div class="quiz" data-source="第13章 · 约p.159；第14章 · 约p.168">
+  <p><span class="no">6</span>有氧已经每周五次，还需要练力量吗？</p>
+  <button onclick="showAns(this)">看答案要点</button>
+  <div class="ans">需要。有氧不阻止肌肉与骨量流失；抗阻训练维持肌肉量、提高静息代谢，并通过单腿支撑类动作给骨骼加载。两类训练不能互相替代。<span class="src">出处：第13章 · 约p.159；第14章 · 约p.168</span></div>
+</div>
+
+<div class="quiz" data-source="第18章 · 约p.198">
+  <p><span class="no">7</span>体检项目越多越好，肿瘤标志物每年都查，对吗？</p>
+  <button onclick="showAns(this)">看答案要点</button>
+  <div class="ans">不对。筛查有代价：假阳性、过度诊断与治疗副作用都是真实伤害；PSA 每 1000 人筛查约只避免 1.3 例死亡。应按年龄、家族史与个体风险定项目与频次，与医生共同决定。<span class="src">出处：第18章 · 约p.198</span></div>
+</div>
+
+<div class="quiz" data-source="第20章 · 约p.214；附录 · 约p.261">
+  <p><span class="no">8</span>我睡够八小时，但夜里频繁醒，算睡好了吗？</p>
+  <button onclick="showAns(this)">看答案要点</button>
+  <div class="ans">不算。作者强调被破坏的是「质」：慢波睡眠被打断会急性升高淀粉样蛋白，并影响事实类记忆的固化。记录夜间觉醒次数，比只记总时长更有意义。<span class="src">出处：第20章 · 约p.214；附录 · 约p.261</span></div>
+</div>
+
+<h2>五、这个页面最容易误导你的地方</h2>
+<div class="warn" data-source="第1章 · 约p.002；quality 说明">
+  <p>这四张季度卡是我按书中规则重排的，原书没有年度计划，也没有给出「第几个月做什么」的顺序。作者本人的方式是给你一套判据，让你按自己的代谢状况调整；本页把判据固定成了时间表，好处是容易开始，坏处是它抹掉了「因人而异」这一层。若某项指标三个月毫无变化，请调整方案，不要加倍执行。</p>
+  <div class="src">出处：第1章 · 约p.002（自测与自我认知）；本页编排属重构，非原书结构</div>
+</div>
+
+<p class="foot">AI 蒸馏是地图不是目的地，请阅读原书。出处页码取自译本目录，章级定位；不含中译本逐字引文。</p>
+</div>
+
+<button class="toggle" id="srcBtn" onclick="toggleSrc()">显示出处</button>
+
+<script>
+var STEPS = [
+  {h: "① 能量与腰围：起点", p: "作者把腹部脂肪当作真正的敌人。腰围比体重更能预测代谢风险，因为内脏脂肪代谢活跃、持续释放炎症信号。第一步不是算热量，而是把腰围量出来并按月复测。"},
+  {h: "② 胰岛素/IGF-1：信号", p: "能量与蛋白摄入偏高时，胰岛素与生物可利用 IGF-1 上升，营养感知通路被持续激活。这条通路是全书的中枢，吃、动、睡都在改它的活性。"},
+  {h: "③ FOXO 与自噬：修复", p: "通路活性降低后 FOXO 被激活，同时发生五件事：抗氧化酶上调、细胞增殖受抑、DNA 修复启动、无法修复的细胞走凋亡、自噬增强。这一步决定了损伤能不能被清掉。"},
+  {h: "④ 炎症与衰老细胞：损伤", p: "清除不掉的损伤细胞会变成衰老细胞，持续分泌促炎与促癌因子，形成低度慢性炎症。作者把这条炎症线视为心血管病、糖尿病、癌症与痴呆的共同底层。"},
+  {h: "⑤ 可测指标：证据", p: "机制最终要落到数字上：腰围、LDL、甘油三酯、糖化血红蛋白、胰岛素、C 反应蛋白越低越好；BMI、血糖、IGF-1 在区间内；瘦体重、胰岛素敏感性、HDL 越高越好。"},
+  {h: "⑥ 健康寿命：目标", p: "终点不是活得更久，而是把带病的时间压到生命末端。作者反复强调：只延长寿命不延长健康寿命的方案，在他看来是失败的。"}
+];
+var chainEl = document.getElementById("chain");
+var panelEl = document.getElementById("panel");
+function bindNodes(){
+  var nodes = document.querySelectorAll(".node");
+  var i;
+  for (i = 0; i < nodes.length; i++) {
+    nodes[i].onclick = function(){
+      var k = parseInt(this.getAttribute("data-k"), 10);
+      renderNode(k, this);
+    };
+  }
+}
+function renderNode(k, el){
+  if (!panelEl) { return; }
+  var nodes = document.querySelectorAll(".node");
+  var i;
+  for (i = 0; i < nodes.length; i++) { nodes[i].className = "node"; }
+  if (el) { el.className = "node active"; }
+  var item = STEPS[k];
+  if (!item) { return; }
+  var html = "";
+  html += "<h4>" + item.h + "</h4>";
+  html += "<p>" + item.p + "</p>";
+  panelEl.innerHTML = html;
+}
+function toggleSrc(){
+  var b = document.body;
+  var btn = document.getElementById("srcBtn");
+  if (!b || !btn) { return; }
+  if (b.className.indexOf("show-src") >= 0) {
+    b.className = "";
+    btn.innerHTML = "显示出处";
+  } else {
+    b.className = "show-src";
+    btn.innerHTML = "隐藏出处";
+  }
+  try { localStorage.setItem("cshf_src", b.className); } catch (e) {}
+}
+function showAns(btn){
+  if (!btn) { return; }
+  var box = btn.parentNode.querySelector(".ans");
+  if (!box) { return; }
+  if (box.className.indexOf("on") >= 0) {
+    box.className = "ans";
+    btn.innerHTML = "看答案要点";
+  } else {
+    box.className = "ans on";
+    btn.innerHTML = "收起答案";
+  }
+}
+function boot(){
+  bindNodes();
+  var saved = "";
+  try { saved = localStorage.getItem("cshf_src") || ""; } catch (e) { saved = ""; }
+  if (saved && saved.indexOf("show-src") >= 0) {
+    document.body.className = "show-src";
+    var btn = document.getElementById("srcBtn");
+    if (btn) { btn.innerHTML = "隐藏出处"; }
+  }
+}
+boot();
+</script>
+</body>
+</html>

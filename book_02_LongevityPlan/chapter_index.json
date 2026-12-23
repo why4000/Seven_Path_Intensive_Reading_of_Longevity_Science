@@ -1,0 +1,81 @@
+{
+  "book": "Manual of Healthy Longevity & Wellbeing (The Path to Longevity Plan)",
+  "slug": "book_02_LongevityPlan",
+  "chapters_method": "manual_units_from_toc",
+  "total_chapters": 8,
+  "note": "阅读单元按原书章节／部结构合并，不是等分切页。",
+  "chapters": [
+    {
+      "index": 1,
+      "unit": "u01",
+      "title": "导言 + 第一步营养：超越减重",
+      "source": "Introduction + Step1",
+      "src_file": "chapters_src/u01.txt",
+      "page": "chapters/ch01.html",
+      "status": "done"
+    },
+    {
+      "index": 2,
+      "unit": "u02",
+      "title": "现代长寿饮食：质量优先与食物选择",
+      "source": "Modern Longevity Diet",
+      "src_file": "chapters_src/u02.txt",
+      "page": "chapters/ch02.html",
+      "status": "done"
+    },
+    {
+      "index": 3,
+      "unit": "u03",
+      "title": "长寿食谱：可复制的日常做法",
+      "source": "Recipes",
+      "src_file": "chapters_src/u03.txt",
+      "page": "chapters/ch03.html",
+      "status": "done"
+    },
+    {
+      "index": 4,
+      "unit": "u04",
+      "title": "第二步运动：为什么运动是药 + 有氧 + 体能",
+      "source": "Step2 Aerobic/Fitness",
+      "src_file": "chapters_src/u04.txt",
+      "page": "chapters/ch04.html",
+      "status": "done"
+    },
+    {
+      "index": 5,
+      "unit": "u05",
+      "title": "力量训练：从入门到进阶的 24 周",
+      "source": "Strength Training",
+      "src_file": "chapters_src/u05.txt",
+      "page": "chapters/ch05.html",
+      "status": "done"
+    },
+    {
+      "index": 6,
+      "unit": "u06",
+      "title": "平衡、体态与东西方练习 + 呼吸",
+      "source": "Balance / East meets West / Breath",
+      "src_file": "chapters_src/u06.txt",
+      "page": "chapters/ch06.html",
+      "status": "done"
+    },
+    {
+      "index": 7,
+      "unit": "u07",
+      "title": "第三步福祉：休息与睡眠",
+      "source": "Step3 Rest",
+      "src_file": "chapters_src/u07.txt",
+      "page": "chapters/ch07.html",
+      "status": "done"
+    },
+    {
+      "index": 8,
+      "unit": "u08",
+      "title": "正念、幸福与一步一个脚印",
+      "source": "Mindfulness / Happiness / Closing",
+      "src_file": "chapters_src/u08.txt",
+      "page": "chapters/ch08.html",
+      "status": "done"
+    }
+  ]
+}

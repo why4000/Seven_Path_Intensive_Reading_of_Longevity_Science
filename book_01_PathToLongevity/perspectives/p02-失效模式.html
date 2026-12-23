@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>失效模式与影响分析审计报告 · 《The Path to Longevity》</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-route="R6">
+<header class="page-head">
+  <div class="eyebrow">视角：可靠性工程师 · 族：质量/风险 · 体裁：失效模式与影响分析（FMEA）审计报告 · 置信度 8/10</div>
+  <h1>失效模式与影响分析审计报告</h1>
+  <p class="meta">受审对象：书中给出的生活方式方案（非作者本人）· 方法：S（严重度）×O（发生度）×D（可检出度），各 1—10 分</p>
+</header>
+<nav class="page-nav">
+  <a href="index.html">← 视角目录</a>
+  <a href="../quality.html">质量报告</a>
+</nav>
+<main>
+
+<h2>0. 审计范围与免责</h2>
+<p>本报告审计的是<strong>方案的可执行性</strong>，不是作者的学术诚信。审计对象为读者按书执行时可能出现的失效，包括误读、执行偏差与预期错配。评级为定性判断，不构成医疗建议。</p>
+
+<h2>1. 失效模式清单</h2>
+<table>
+<thead><tr><th>#</th><th>失效模式</th><th>影响</th><th>S</th><th>O</th><th>D</th><th>RPN</th></tr></thead>
+<tbody>
+<tr><td>F1</td><td>把「少吃」执行成长期极低热量</td><td>肌肉流失、怕冷、月经紊乱、骨量下降</td><td>8</td><td>6</td><td>4</td><td>192</td></tr>
+<tr><td>F2</td><td>腰围目标压过体成分</td><td>高龄者减掉肌肉，跌倒风险上升</td><td>8</td><td>7</td><td>6</td><td>336</td></tr>
+<tr><td>F3</td><td>只做有氧不做抗阻</td><td>骨密度与肌肉量不改善，减重期损失瘦体质量</td><td>7</td><td>7</td><td>3</td><td>147</td></tr>
+<tr><td>F4</td><td>把蔬菜禁食做成「之后随便吃」</td><td>周热量不降反升，代谢指标无改善</td><td>6</td><td>6</td><td>4</td><td>144</td></tr>
+<tr><td>F5</td><td>蛋白一刀切压到 0.6 g/kg</td><td>老年肌少、免疫下降、伤口愈合慢</td><td>7</td><td>5</td><td>5</td><td>175</td></tr>
+<tr><td>F6</td><td>照抄日照建议而不防晒</td><td>晒伤与皮肤癌风险上升</td><td>9</td><td>4</td><td>7</td><td>252</td></tr>
+<tr><td>F7</td><td>把「概率几乎为零」当作保证</td><td>放弃必要筛查与随访</td><td>8</td><td>5</td><td>8</td><td>320</td></tr>
+<tr><td>F8</td><td>用周末集中运动替代日常分布</td><td>GLUT4 机制长期关闭，血糖控制不改善</td><td>6</td><td>8</td><td>3</td><td>144</td></tr>
+<tr><td>F9</td><td>把素食标签当质量保证</td><td>B12 缺乏、精制碳水过量</td><td>7</td><td>6</td><td>6</td><td>252</td></tr>
+<tr><td>F10</td><td>依从性崩溃后归因于意志力</td><td>反复失败、放弃方案</td><td>7</td><td>8</td><td>8</td><td>448</td></tr>
+</tbody>
+</table>
+<p class="muted">S 严重度、O 发生度、D 可检出度（数值越高越难发现）；RPN 为三者乘积，仅用于排序。</p>
+
+<h2>2. 三项高优先级失效</h2>
+<h3>F10（RPN 448）：依从性崩溃被归因于个人品质</h3>
+<p><strong>机制：</strong>方案需要备餐、记录、稳定作息与购买力。作者在书中从未讨论这些前置条件的分布，唯一相关的句子是「清理你的饮食」，属于指令而非分析。<strong>后果：</strong>执行失败的人得到「我不够自律」的解释，而这个解释无法改进任何环节。<strong>建议：</strong>把方案的推行改为「先选一件阻力最小的事」，例如只做 10 小时进食窗口，两周后再评估。书中第4章的「可持续的中等削减」其实支持这个做法，只是没有写成操作顺序。<span class="anchor" data-anchor="第4章·第9节" data-anchor-type="text" data-confidence="8">（可持续的中等削减）</span></p>
+
+<h3>F2（RPN 336）：腰围目标压过体成分</h3>
+<p><strong>机制：</strong>第4章把「腰围越低越好」与「保住肌肉」并列，未给年龄与体成分的分界；老年人减重时肌肉流失比例更高，而书中把补偿手段（蛋白、抗阻）分散在第7、14章。<strong>后果：</strong>体重下降但握力、步速与瘦体质量同步下降，跌倒风险上升。<strong>建议：</strong>60 岁以上每减 3 kg 复测一次体成分或握力；若瘦体质量下降超过减重量的三分之一，暂停减重。<span class="anchor" data-anchor="第4章·第6节" data-anchor-type="text" data-confidence="8">（腰围与保肌并列）</span></p>
+
+<h3>F7（RPN 320）：「概率几乎为零」被当作保证</h3>
+<p><strong>机制：</strong>该表述是从替代终点推出的，而读者缺少区分替代终点与硬终点的训练。<strong>后果：</strong>读者可能跳过第18章建议的筛查，或忽略家族史。<strong>建议：</strong>把该句改写为「风险因素全优，硬终点未验证」，并保留筛查决策流程。<span class="anchor" data-anchor="第5章·第5节" data-anchor-type="text" data-confidence="6">⚠️ 该句为作者推断，非结局数据</span></p>
+
+<h2>3. 可检出度（D）的系统性问题</h2>
+<p>本方案最危险的失效模式不是发生率高，而是<strong>难以发现</strong>。F7 与 F10 的 D 值都达到 8，意味着读者在数月甚至数年内不会意识到自己已经偏离。原因是缺乏即时反馈：腰围与体重有反馈，肌肉量、骨密度、胰岛素敏感性没有；依从性崩溃也不产生任何仪表读数。</p>
+<p>审计建议：把不可见的变量转成可见的代理指标——握力（肌肉）、步速（功能）、站立平衡时间（跌倒风险）、空腹胰岛素（代谢）、每季度一次的照片或腰围曲线。这与作者附录的思路一致：能被测量才能被管理。<span class="anchor" data-anchor="附录·第2节" data-anchor-type="table" data-confidence="9">（三栏指标）</span></p>
+
+<h2>4. 与作者立场的分歧点</h2>
+<p>作者会反对本报告的两处判断。第一，他认为「中等削减」已经足够温和，F1/F2 属于读者误读而非方案缺陷；本报告接受这一点，但仍主张方案应内置护栏——因为书的读者不是作者。第二，他认为附录已经提供了足够的测量工具；本报告认为附录给的是指标清单，不是决策规则（例如瘦体质量下降多少该停止减重）。这两处分歧不影响主结论，但影响方案的稳健性。</p>
+
+<h2>5. 审计结论</h2>
+<p>方案在「有效性」上评分高（多物种证据＋随机试验），在「稳健性」上评分中等（缺少护栏与失败处理），在「可维护性」上评分偏低（成本高、反馈慢）。若按 FMEA 的建议排序，应优先处理三件事：给减重设体成分护栏、把「概率几乎为零」降级、把依从性失败从个人品质问题改成设计问题。其余失效模式属于执行细节，可在第二轮处理。</p>
+
+</main>
+<footer class="page-foot">视角报告不替代原书；锚点格式：第N章·第M节。</footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+{
+  "book": "The Path to Longevity",
+  "author": "Luigi Fontana",
+  "year": 2020,
+  "generated": "2026-12-23",
+  "note": "每个技能都由书中一处原文片段长出，含 R/I/A1/A2/边界/出处六段；锚点为第N章·第M节，英文原著无印刷页码。",
+  "skills": [
+    {
+      "slug": "waist-before-weight",
+      "name": "腰围优先：先量肚子再谈体重",
+      "chapter": "第4章",
+      "anchor": "第4章·第6节",
+      "trigger": "想减重、体检 BMI 正常但腹部有肉、体重反复波动",
+      "one_line": "把腰围设为首要指标，用 8—10% 体重下降作为中期剂量，用增重史判断风险。",
+      "file": "skills/waist-before-weight/SKILL.md",
+      "source": "第4章·第6节",
+      "confidence": 9
+    },
+    {
+      "slug": "hara-hachi-bu",
+      "name": "腹八分：在饱之前停筷",
+      "chapter": "第5章",
+      "anchor": "第5章·第8节",
+      "trigger": "不愿称食物、外食多、吃到撑才停",
+      "one_line": "用八分饱与减慢进食速度制造约 20% 的隐性热量削减，不依赖计数。",
+      "file": "skills/hara-hachi-bu/SKILL.md",
+      "source": "第5章·第8节",
+      "confidence": 8
+    },
+    {
+      "slug": "vegetable-fast-day",
+      "name": "蔬菜禁食日：每周两次的非淀粉蔬菜日",
+      "chapter": "第5章",
+      "anchor": "第5章·第10节",
+      "trigger": "体重停滞、腰围不降、想强化胰岛素敏感性",
+      "one_line": "每周 2—3 次只吃非淀粉蔬菜加一汤匙橄榄油，禁食日排除谷物、水果与动物蛋白。",
+      "file": "skills/vegetable-fast-day/SKILL.md",
+      "source": "第5章·第10节",
+      "confidence": 8
+    },
+    {
+      "slug": "eating-window-10h",
+      "name": "16:8 进食窗口（10 小时起步）",
+      "chapter": "第5章",
+      "anchor": "第5章·第11节",
+      "trigger": "晚间零食多、夜宵习惯、睡眠质量差",
+      "one_line": "作者的最小版本是 16:8（如 7:00—14:00）；本技能把起点放宽到 10 小时窗口，稳定后再收窄。",
+      "file": "skills/eating-window-10h/SKILL.md",
+      "source": "第5章·第11节",
+      "confidence": 7
+    },
+    {
+      "slug": "protein-30g-plate",
+      "name": "单餐 30 克：蛋白重质不重量",
+      "chapter": "第7章",
+      "anchor": "第7章·第3节",
+      "trigger": "吃蛋白粉、追求高蛋白、训练后猛补",
+      "one_line": "按 0.83 g/kg 定量、单餐不超过约 30 g，来源以豆类与全谷物互补为主。",
+      "file": "skills/protein-30g-plate/SKILL.md",
+      "source": "第7章·第3节",
+      "confidence": 8
+    },
+    {
+      "slug": "resistance-48h",
+      "name": "抗阻隔天：骨与肌的最低剂量",
+      "chapter": "第14章",
+      "anchor": "第14章·第4节",
+      "trigger": "只做有氧、久坐腰背痛、担心骨质疏松",
+      "one_line": "每周 2—3 次、间隔 48 小时，用 40—60% 强度做 12—16 次的自重或器械循环。",
+      "file": "skills/resistance-48h/SKILL.md",
+      "source": "第14章·第4节",
+      "confidence": 9
+    }
+  ]
+}

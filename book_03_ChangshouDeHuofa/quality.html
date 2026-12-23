@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>质量报告与跨路一致性 · 《长寿的活法》精读</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-route="R0">
+<header class="page-head">
+  <div class="eyebrow">R0 · 质量报告 · 六路评分 / 低分原因 / 跨路冲突</div>
+  <h1>质量报告与跨路一致性 · 《长寿的活法》</h1>
+  <p class="meta">六路（R1–R6）分路评分、低分归因、扫描版证据限制说明与跨路冲突清单 · 全书置信度 <span class="confidence">7.6/10</span></p>
+</header>
+<nav class="page-nav">
+  <a href="精读.html">全书精读</a>
+  <a href="chapters/ch01.html">译本核对</a>
+  <a href="glossary.html">术语表</a>
+  <a href="cheatsheet.html">决策速查</a>
+  <a href="patterns.html">论证范式</a>
+  <a href="anchors.json">锚点索引</a>
+</nav>
+<main>
+<div class="box warn">
+  <strong>⚠️ 扫描版无文字层：</strong>正文内容据英文原著同章重述，页码据译本目录核对（见 evidence/），不含中译本逐字引文。
+</div>
+
+<h2>一、先写证据限制：本批次与「读过原文」的距离</h2>
+<p>这本书的 PDF 是 285 页扫描件，无文字层，无法提取任何字符。本批次真正「看到」的中译本内容只有五类：书名页 1 页、目录 4 页、正文样张 1 页（p.025）。所有章节的论述来自英文原著同章（chapters_src/u02–u06.txt），不是译本正文。由此产生四条硬性限制，它们贯穿全部六路产物。</p>
+<ol>
+<li><strong>不能引用中译本任何句子。</strong>全部产物中不存在逐字引文；<code>distill.json</code> 的金句字段一律标注「据英文原著同章转述」，不写作原文照录。</li>
+<li><strong>页码只能到章级。</strong>除样张页 p.025（页脚明印）外，所有页码取自目录页的章首页，格式统一为「第 N 章 · 约 p.NNN」。任何「第 N 章第 M 节」都属不可核对项，本批次未使用。</li>
+<li><strong>译文质量只核到一页。</strong>p.025 在段落顺序、数字与术语三项上忠实，但「一页忠实」不能上升为「全书忠实」；反过来，本批次也没有任何证据说明译本有删改。</li>
+<li><strong>无法核对图表。</strong>原著含大量图表（食物金字塔、风险曲线、睡眠分期图等），译本是否保留、编号是否一致，本批次无从判断；产物中凡涉及图表，只写「原著第 N 章的图为……」，不声称译本有同一张图。</li>
+</ol>
+<p>这些限制不是免责声明，而是评分依据：它们直接压低了 R6 与 R5 的分数。</p>
+
+<h2>二、六路评分</h2>
+<table>
+<thead><tr><th>路线</th><th>产物</th><th>评分</th><th>主要得分点</th><th>主要失分点</th></tr></thead>
+<tbody>
+<tr><td>R1 分章阅读</td><td>chapters/ch01–ch06.html、精读.html、glossary.html、summaries.json</td><td><strong>8.2</strong><span class="score-bar"><span style="width:82%"></span></span></td><td>六单元全部达 5800–7300 字，锚点 5–7 处/章；每章保留作者原词（健康寿命、蔬菜禁食、金字塔、种子与土壤）；每章给出「最脆弱的一步」</td><td>章内论述无法标注节级页码；术语表 66 条中少数定义只到「一句」而缺适用条件</td></tr>
+<tr><td>R2 Adler 分析</td><td>adler/analysis.html、adler/one-pager.md</td><td><strong>7.4</strong><span class="score-bar"><span style="width:74%"></span></span></td><td>检视报告控制在 400 字内并给出判断；四条批判均带 (a)–(d) 标签与证据；Q4（跟我有什么关系）未省略</td><td>诠释阶段只能据原著转述，无法核对译文措辞，因此对「作者用了什么词」这类判断一律回避，批判深度受限</td></tr>
+<tr><td>R3 交互学习</td><td>interact/changshou-huofa.html</td><td><strong>7.2</strong><span class="score-bar"><span style="width:72%"></span></span></td><td>单文件、CSS/JS 内联；因果链 + 自检两组组件；每个内容块带 data-source；出处开关可一键显隐；自检 8 题</td><td>「一年计划」的时间编排是我按书中规则组合的，书中没有现成的年度方案，属推断性重构</td></tr>
+<tr><td>R4 极限压缩</td><td>xray/xray-report.html</td><td><strong>7.8</strong><span class="score-bar"><span style="width:78%"></span></span></td><td>餐巾纸三件（公式 / ASCII 图 / 一句话）互不重复；三轮压缩齐备；隐形假设与边界条件写足；跨域映射 2 个且可反推回原书</td><td>公式属我构造的压缩表达，作者本人没有给出任何数学式，须读者注意这是阅读工具而非原文主张</td></tr>
+<tr><td>R5 三生蒸馏</td><td>distill/changshou-de-huofa.html、distill/distill.json</td><td><strong>7.6</strong><span class="score-bar"><span style="width:76%"></span></span></td><td>五个 Tab 齐备；六条 narrative 均超过 800 字；每条核心观点、金句、决策规则、心智模型、自检都带 anchor；meta 写明 source_limit</td><td>没有原文摘录可用，excerpts 只能是「同章要点」而非原句；金句墙的吸引力因此下降</td></tr>
+<tr><td>R6 多视角</td><td>perspectives/p01–p03 + index.html</td><td><strong>6.8</strong><span class="score-bar"><span style="width:68%"></span></span></td><td>三份体裁互不相同（版本校勘报告 / 失效模式审计 / 迁移可行性评估）；每份 900 字以上、锚点 2 处以上；含一份专门处理译本与原著关系的报告</td><td>见下节低分原因</td></tr>
+</tbody>
+</table>
+
+<h2>三、低分原因（R6 低于 7 分，R2/R3 属边缘）</h2>
+<p><strong>R6 = 6.8 分，三条原因：</strong>其一，视角报告的价值在于「换镜头能看到新东西」，而本批次三个镜头都只能看到同一层的证据——章级论述与目录页码，无法沉到句级差异，于是「版本校勘」这一最该出彩的视角也只能停在页级观察（图注被排成正文段落）。其二，三份报告共享同一批锚点（p.007、p.019、p.025、p.041、p.091），独立性受限。其三，环境与公共健康部分（第七部分仅 12 页）不足以支撑一个独立的社会学视角，故第三个视角改为迁移评估而非「当代投影」。</p>
+<p><strong>R2 = 7.4 分的边界说明：</strong>Adler 的批判阶段要求「先读懂再批评」，而读懂的最低条件是能复述作者的用词与语气；本批次只能复述论点与数字，不能复述措辞，因此批判集中在证据结构与外推幅度，未涉及修辞与立场操纵。</p>
+<p><strong>R3 = 7.2 分的边界说明：</strong>交互页的「一年计划」是按书中规则组装的时间表，书中并无年度级方案；凡属我编排的周次与顺序，页面内均以 data-source 指向规则出处，并在文末注明「编排属重构」。</p>
+
+<h2>四、跨路一致性：合流与并列保留的分歧</h2>
+<p>按锚点逐条比对六路结论，得到 27 条合流（写入 anchors.json，status 全为 convergent）与 3 条不合并的分歧。分歧并列保留如下。</p>
+<div class="tension">
+<p><strong>分歧 1 · 第二十二章的中文标题是「改写」还是「收窄」？</strong></p>
+<p>R1 的判断：中文标题「社会联系：家庭、朋友和社区的重要性」窄于英文原题「Family, Happiness and a Future without Fear」，读者只按目录读会漏掉「如何面对死亡恐惧」这条线，实质损失了一条主题。<br>
+R6（版本校勘报告）的判断：这是出版社为降低阅读门槛而做的标题营销化处理，章内内容并未删减，属「标签替换」而非「内容收窄」，不构成版本缺陷。<br>
+<strong>处理：</strong>两者并列，不强行统一。差异根源是证据层级不同——R1 依据章题与章内篇幅推断内容范围，R6 依据原著章节结构判断译本未删。锚点：<span class="anchor" data-anchor="第22章·约p.233" data-anchor-type="text" data-confidence="7">第22章</span>、<span class="anchor" data-anchor="第26章·约p.259" data-anchor-type="text" data-confidence="7">第26章</span>。</p>
+</div>
+<div class="tension">
+<p><strong>分歧 2 · 一句话主旨该压成什么？</strong></p>
+<p>R4 的压缩：「衰老速率 = 损伤累积速率 − 修复能力」，全书是这句话的展开。<br>
+R5 的压缩：「四条腿的桌子——吃、动、心、环境，缺一条就塌」。<br>
+<strong>处理：</strong>两条并列。R4 压的是机制层，回答「为什么」；R5 压的是结构层，回答「做什么」。二者不矛盾，但不可互换：用 R5 的比喻解释不了限食为什么有效，用 R4 的公式指导不了具体行动。</p>
+</div>
+<div class="tension">
+<p><strong>分歧 3 · 「限食延长寿命」的置信度。</strong></p>
+<p>R1 与 R2 都指出这一步是从动物与生物标志物外推，属全书最弱环节；R5 在蒸馏页把「限食是最强干预」写作核心观点之一，语气更强。<br>
+<strong>处理：</strong>以 R1/R2 的限定为准，R5 页面在对应段落补注「人类寿命延长仍属外推」。这是本批次唯一一次对语气做统一，理由是它涉及事实强度而非解读角度。锚点：<span class="anchor" data-anchor="第5章·约p.041" data-anchor-type="text" data-confidence="8">第5章</span>、<span class="anchor" data-anchor="第3章·约p.019" data-anchor-type="text" data-confidence="8">第3章</span>。</p>
+</div>
+
+<h2>五、门禁自检结果</h2>
+<table>
+<thead><tr><th>门禁</th><th>判定</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>G1 结构而非摘要</td><td>通过</td><td>每单元至少一个命名框架或论证链，ch02–ch06 均给出「前提—推理—结论」</td></tr>
+<tr><td>G2 保留作者精确命名</td><td>通过</td><td>healthspan、vegetable fasting、modern healthy longevity food pyramid、seed and soil 均保留英文原词</td></tr>
+<tr><td>G3 锚点齐全</td><td>通过</td><td>六单元锚点 5–7 处，全部带 data-anchor-type 与 data-confidence（≤9）</td></tr>
+<tr><td>G4 不编造</td><td>通过</td><td>推断一律标 inferred 并加 ⚠️；页码只取目录页与样张页脚</td></tr>
+<tr><td>G5 章节完整</td><td>通过</td><td>chapters/ 下 6 个文件，与 chapter_index.json 的 total_chapters=6 一致</td></tr>
+<tr><td>G7 密度达标</td><td>通过</td><td>章节 5826–7265 字，视角报告均超 900 字</td></tr>
+<tr><td>G8 视角差异化</td><td>通过</td><td>三份报告体裁分别为校勘报告、审计报告、评估报告</td></tr>
+<tr><td>G9 空泛夸赞</td><td>通过</td><td>全站未使用无证据支撑的夸耀句式，每章收尾统一为「最脆弱的一步是……」</td></tr>
+<tr><td>G13 跨路一致</td><td>通过</td><td>3 条分歧已在本页并列保留；anchors.json 中无 divergent 未复核项</td></tr>
+<tr><td>G15 交互页零占位</td><td>通过</td><td>无未填充的模板标记，无空数据块；每个内容块带 data-source</td></tr>
+<tr><td>G17 批判可归类</td><td>通过</td><td>R2 的每条批判均带 (a)(b)(c)(d) 标签与证据</td></tr>
+</tbody>
+</table>
+
+<h2>六、这本书最该被质疑的地方（跨路共识）</h2>
+<p>六路独立工作后，唯一的共识是：这本书的<b>方法</b>比它的<b>证据</b>更可靠。方法层面——先立机制再列清单、给每个强结论配一个具体个体、把处方压成可测量项——是可以直接迁移的写作与思考范式；证据层面，真正有随机对照试验支撑的只有少数节点（限食对心血管代谢指标、抗阻对肌肉与骨、筛查对特定癌种死亡率），而「因此延长人类寿命」这一步全书没有任何一处直接证明。读者若只能记住一句警告，应当是：<b>不要把这张地图当成已经走过一遍的路线。</b></p>
+</main>
+<footer class="page-foot">AI 蒸馏是地图不是目的地，请阅读原书。本页评分为生产自查，不构成对原书的评价。</footer>
+</body>
+</html>
